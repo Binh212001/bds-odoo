@@ -1,0 +1,30 @@
+.card {
+  border-radius: 20px;
+  background: #F5F4F8;
+  padding: 6px;
+  &-image{
+      border-radius: 20px;
+  }
+}
+
+.card-image {
+  height: 200px;
+  background-repeat: no-repeat;
+}
+
+.like {
+  top: 16px;
+  right: 16px;
+}
+
+.price {
+  border-radius: 16px;
+  background-color: rgba(63, 70, 124, 0.69);
+  bottom: 16px;
+  right: 16px;
+  color: white;
+}
+
+.vt_pagination{
+ background-color: #f8f9fa;
+}

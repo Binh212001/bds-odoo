@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+  <record id="action_share_customer_wizard" model="ir.actions.act_window">
+    <field name="name">Chuyển khách hàng cho giám đốc Sale</field>
+    <field name="res_model">share.customer.wizard</field>
+    <field name="view_mode">form</field>
+    <field name="target">new</field>
+  </record>
+</odoo>

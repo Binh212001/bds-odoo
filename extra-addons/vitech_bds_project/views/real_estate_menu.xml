@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+  <data>
+    <menuitem name="Dự án BĐS" web_icon="vitech_bds_project,static/description/icon.png"
+              id="vitech_bds_project.menu_root"/>
+    <menuitem name="Dự án" id="vitech_bds_project.project" parent="vitech_bds_project.menu_root"
+              action="action_real_estate_project" sequence="1"/>
+    <menuitem name="Danh sách bảng hàng" id="vitech_bds_project.unit" parent="vitech_bds_project.menu_root"
+              action="action_real_estate_unit" sequence="2"/>
+    <menuitem name="Danh sách lock căn" id="vitech_bds_project.locking" parent="vitech_bds_project.menu_root"
+              action="action_real_estate_locking" sequence="3"/>
+    <menuitem name="Danh sách cọc căn" id="vitech_bds_project.deposit" parent="vitech_bds_project.menu_root"
+              action="action_real_estate_deposit" sequence="4"/>
+    <menuitem name="Hóa đơn" id="vitech_bds_project.invoice" parent="vitech_bds_project.menu_root"
+              action="action_real_estate_invoice" sequence="5"/>
+    <menuitem name="Báo cáo" id="vitech_bds_project.report" parent="vitech_bds_project.menu_root" sequence="6"/>
+
+    <menuitem name="Address" web_icon="vitech_bds_project,static/description/icon.png"
+              id="vitech_bds_project.address_menu_root"/>
+    <menuitem name="Danh sách lock căn" id="vitech_bds_project.locking_menu"
+              web_icon="vitech_bds_project,static/description/lock.png"
+              action="action_real_estate_locking"/>
+    <menuitem name="Danh sách cọc căn" id="vitech_bds_project.deposit_menu"
+              web_icon="vitech_bds_project,static/description/booking.png"
+              action="action_real_estate_deposit"/>
+    <menuitem name="Hóa đơn" id="vitech_bds_project.invoice_menu"
+              web_icon="vitech_bds_project,static/description/invoice.png"
+              action="action_real_estate_invoice"/>
+  </data>
+</odoo>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="action_vitech_real_estate_deposit_dashboard" model="ir.actions.client">
+            <field name="name">Thống kê cọc căn hộ</field>
+            <field name="tag">vitech.real_estate_deposit_dashboard</field>
+        </record>
+        <menuitem name="Báo cáo thống kê" id="menu_vitech_real_estate_deposit_dashboard"
+                  parent="vitech_bds_project.report" action="action_vitech_real_estate_deposit_dashboard" groups="vitech_real_estate_core.real_estate_group_admin"/>
+    </data>
+</odoo>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+    <t t-name="vitech.Notification">
+        <Dropdown autoOpen="false" class="notificationSystray.class"
+                  menuClass="notificationSystray.menuClass"
+                  onStateChanged="state => this.state.isOpen = state.open" beforeOpen.bind="beforeOpen"
+                  onScroll="() => this.onScroll()"
+                  t-on-touchmove="() => this.onScroll()"
+        >
+            <t t-set-slot="toggler">
+              <i class="fa fa-solid fa-bell" width="18" role="img" aria-label="Notification"
+                 t-on-click="() => state.activeTab = ui.isSmall and state.activeTab === 'all' ? 'all' : state.activeTab">
+
+              </i>
+
+              <span t-if="counter" class="o-mail-MessagingMenu-counter badge rounded-pill"><t t-esc="counter"/></span>
+            </t>
+          <t t-set-slot="default">
+                      <t t-call="vitech.Notification.content"/>
+                  </t>
+        </Dropdown>
+    </t>
+
+  <t t-name="vitech.Notification.content">
+    <div t-att-class="`${notificationSystray.contentClass}  o-vitech-NodificationMenu pb-2`" style="position: relative;height: fit-content;">
+        <div class="o-mail-MessagingMenu-header d-flex"
+             style="position: sticky;top: 0;z-index: 10000;"
+             t-att-class="{'border-start-0 border-end-0': ui.isSmall, 'bg-view border-bottom': !ui.isSmall, 'd-flex flex-shrink-0': !env.inDiscussApp }">
+            <t t-if="!ui.isSmall">
+                <button class="btn py-2 rounded-0"
+                        t-att-class="state.activeTab === 'all' ? 'fw-bold' : 'text-muted'" type="button"
+                        role="tab" t-on-click="() => state.activeTab = 'all'">Tất cả</button>
+              <button class="btn  py-2 rounded-0"
+                      t-att-class="state.activeTab === 'unread' ? 'fw-bold' : 'text-muted'" type="button"
+                      role="tab" t-on-click="() => state.activeTab = 'unread'">Chưa đọc</button>
+
+            </t>
+        </div>
+      <div class="d-flex flex-column flex-grow-1 list-group-flush mx-2" style="height: auto;">
+        <div class="d-flex justify-content-center py-4 px-2 text-muted" t-if="!hasNotification">
+            Không có thông báo nào...
+        </div>
+        <t t-if="state.activeTab === 'unread'">
+                <t t-foreach="unreadNotifications" t-as="notification" t-key="notification.id">
+                    <div class="o-vitech-animationNotification-box w-100">
+                        <NotificationItem
+                            body="notification.body"
+                            datetime="notification.date_time"
+                            displayName="notification.display_name"
+                            iconSrc="notification.icon_src"
+                            muted="notification.is_muted"
+                            hasMarkAsReadButton="!notification.is_muted"
+                            onClick="(isMarkAsRead) => isMarkAsRead ? console.log('read notification'): this.onClickThread(notification)"
+                            onSwipeLeft="hasTouch() ? { action: () => console.log('read notification'), icon: 'fa-times-circle', bgColor: 'bg-warning' } : undefined"
+                        />
+                        <div class="delete-icon" t-if="!ui.isSmall">
+                            <i class="fa fa-trash" t-on-click="() => this.onClickHide(notification)"/>
+                        </div>
+                    </div>
+                </t>
+                <div t-if="state.loading" class="loading">
+                    <img t-att-src="'vitech_notification/static/img/Iphone-spinner-2.gif'" alt="Animation" width="18" height="18"/>
+                    Loading...
+                </div>
+            </t>
+        <t t-if="state.activeTab === 'all'">
+            <div class="my-2 fw-bold" t-if="todayNotification.length > 0">Hôm nay</div>
+            <t t-foreach="todayNotification" t-as="notification" t-key="notification.id">
+                <div class="o-vitech-animationNotification-box w-100">
+                    <NotificationItem
+                        body="notification.body"
+                        datetime="notification.date_time"
+                        displayName="notification.display_name"
+                        iconSrc="notification.icon_src"
+                        muted="notification.is_muted"
+
+                        hasMarkAsReadButton="!notification.is_muted"
+                        onClick="(isMarkAsRead) => isMarkAsRead ? this.onClickMarkAsRead(notification): this.onClickThread(notification)"
+                        onSwipeLeft="hasTouch() ? { action: () => this.onClickHide(notification), icon: 'fa-times-circle', bgColor: 'bg-warning' } : undefined"
+                    />
+                    <div class="delete-icon" t-if="!ui.isSmall">
+                        <i class="fa fa-trash" t-on-click="() => this.onClickHide(notification)"/>
+                    </div>
+                </div>
+<!--                <div class="delete-icon" t-if="!ui.isSmall">-->
+<!--                       <i class="fa fa-trash w-100 h-100" t-on-click="() => this.onClickHide(notification)"/>&ndash;&gt;-->
+<!--                   </div>-->
+<!--                </div>-->
+
+            </t>
+            <div class="my-2 fw-bold" t-if="beforeTodayNotification.length > 0">Trước đó</div>
+            <t t-foreach="beforeTodayNotification" t-as="notification" t-key="notification.id">
+                <div class="o-vitech-animationNotification-box w-100">
+                    <NotificationItem
+                        body="notification.body"
+                        datetime="notification.date_time"
+                        displayName="notification.display_name"
+                        iconSrc="notification.icon_src"
+                        muted="notification.is_muted"
+
+                        hasMarkAsReadButton="!notification.is_muted"
+                        onClick="(isMarkAsRead) => isMarkAsRead ? this.onClickMarkAsRead(notification): this.onClickThread(notification)"
+                        onSwipeLeft="hasTouch() ? { action: () => this.onClickHide(notification), icon: 'fa-times-circle', bgColor: 'bg-warning' } : undefined"
+                    />
+                    <div class="delete-icon" t-if="!ui.isSmall">
+                        <i class="fa fa-trash" t-on-click="() => this.onClickHide(notification)"/>
+                    </div>
+                </div>
+            </t>
+            <div t-if="state.loading" class="loading">
+                <img t-att-src="'vitech_notification/static/img/Iphone-spinner-2.gif'" alt="Animation" width="18" height="18"/>
+                Loading...
+            </div>
+        </t>
+
+    </div>
+      <div t-if="ui.isSmall"
+           class="o-vitech-NodificationMenu-navbar d-flex border-top bg-view shadow-lg w-100 btn-group"
+            style="position: fixed;bottom: 0;">
+        <button t-foreach="tabs" t-key="tab.id" t-as="tab"
+                class="o-mail-vitech-NodificationMenu-tab btn d-flex flex-column align-items-center flex-grow-1 flex-basis-0 p-2 mx-0"
+                t-att-class="{
+            'text-primary fw-bolder o-active': state.activeTab === tab.id,
+            'border-end': !tab_last,
+        }" t-on-click="() => this.onClickNavTab(tab.id)">
+            <i t-attf-class="p-2 fs-4 {{ tab.icon }}"/>
+          <span class="small" t-esc="tab.label"/>
+        </button>
+    </div>
+    </div>
+</t>
+    <t t-inherit="mail.NotificationItem" t-inherit-mode="extension">
+        <xpath expr="//span[@t-ref='markAsRead']" position="attributes">
+            <attribute name="class" remove="fw-bold" separator=" "/>
+        </xpath>
+    </t>
+
+</templates>

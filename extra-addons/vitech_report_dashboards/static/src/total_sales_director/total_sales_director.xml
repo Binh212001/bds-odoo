@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates xml:space="preserve">
+    <t t-name="vitech.TotalSaleDirector">
+        <div class="col-md-4 p-0 m-2">
+             <div class="shadow-sm border rounded-3 p-2 bg-white h-100" t-attf-style="background-color: {{props.backgroundColor}} !important;">
+                 <div class="d-flex align-items-center justify-content-between">
+                     <div class="col">
+                         <div class="row">
+                             <p class="text-primary fst-normal text-center text-white m-0" style="font-size: 20px; font-family: sans-serif;">
+                                <t t-out="state.title_text"/>
+                            </p>
+                         </div>
+                         <div class="row">
+                             <div class="col align-items-center">
+                                 <h1 class="text-primary fw-bold m-0 text-center text-white" style="font-size: 18px; font-family: sans-serif;">
+                                     <t t-out="state.total"/><t t-if="state.is_price"><t t-out="state.currency_symbol"/> </t>
+                                 </h1>
+                             </div>
+                         </div>
+                     </div>
+                 </div>
+             </div>
+        </div>
+    </t>
+</templates>

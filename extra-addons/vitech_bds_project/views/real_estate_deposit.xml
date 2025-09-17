@@ -1,0 +1,153 @@
+<odoo>
+  <data>
+    <!-- explicit list view definition -->
+    <record model="ir.ui.view" id="vitech_real_estate_deposit_tree">
+      <field name="name">vitech_real_estate_deposit_list</field>
+      <field name="model">vitech.real.estate.deposit</field>
+      <field name="arch" type="xml">
+        <tree create="false" delete="false">
+          <field name="code"/>
+          <field name="customer_id"/>
+          <field name="project_id" class="column-mobile-hidden"/>
+          <field name="unit_building" class="column-mobile-hidden"/>
+          <field name="unit_code" class="column-mobile-hidden"/>
+          <field name="unit_name" class="column-mobile-hidden"/>
+          <field name="create_uid" string="Yêu cầu bởi" class="column-mobile-hidden"/>
+          <field name="state" decoration-success="state == 'approved'" decoration-danger="state == 'rejected'"
+                 decoration-info=" state == 'pending'"
+                 widget="badge"/>
+          <field name="approved_by" string="Duyệt bởi" class="column-mobile-hidden"/>
+          <field name="company_id" groups="base.group_multi_company" class="column-mobile-hidden"/>
+        </tree>
+      </field>
+    </record>
+
+    <record id="view_real_estate_deposit_form" model="ir.ui.view">
+      <field name="name">view_real_estate_deposit_form</field>
+      <field name="model">vitech.real.estate.deposit</field>
+      <field name="priority" eval="5"/>
+      <field name="arch" type="xml">
+        <form create="0" delete="false">
+          <header invisible="context.get('hide_header',False)">
+            <button name="approve" type="object" string="Phê duyệt"
+                    class="oe_highlight" invisible="state not in ['pending'] or not id"
+                    groups="vitech_real_estate_core.real_estate_group_admin"/>
+            <button name="reject" type="object" string="Từ chối"
+                    class="oe_highlight"
+                    invisible="state not in ['pending'] or not id"
+                    groups="vitech_real_estate_core.real_estate_group_admin"/>
+            <field name="state" widget="statusbar"
+                   nolabel="1"
+                   readonly="1"/>
+          </header>
+          <div class="d-flex justify-content-between mb-2 align-items-center">
+            <h3>Chỉnh sửa mục</h3>
+          </div>
+          <sheet>
+            <div class="oe_button_box" name="button_box">
+              <button name="action_open_lock" type="object" class="oe_stat_button" icon="fa-lock"
+                      groups="vitech_real_estate_core.real_estate_group_sale">
+                <div class="o_stat_info">
+                  <field name="lock_count" class=" o_stat_value"/>
+                  <span class="o_stat_text">Lock căn</span>
+                </div>
+              </button>
+              <button name="action_open_deposit" type="object" class="oe_stat_button" icon="fa-usd"
+                      groups="vitech_real_estate_core.real_estate_group_sale">
+                <div class="o_stat_info">
+                  <field name="deposit_count" class="o_stat_value"/>
+                  <span class="o_stat_text">Cọc căn</span>
+                </div>
+              </button>
+              <button name="action_open_invoice" type="object" class="oe_stat_button" icon="fa-file-text"
+                      groups="vitech_real_estate_core.real_estate_group_sale">
+                <div class="o_stat_info">
+                  <field name="invoice_count" class="o_stat_value"/>
+                  <span class="o_stat_text">Hóa đơn</span>
+                </div>
+              </button>
+            </div>
+            <group>
+              <group>
+                <field class="border rounded-3 px-2 p-1" name="code"/>
+                <field class="border rounded-3 px-2 p-1" name="unit_id"
+                     readonly="1" options="{'no_open': True}"/>
+                <field class="border rounded-3 px-2 p-1" name="unit_code"/>
+                <field class="border rounded-3 px-2 p-1" name="company_id" groups="base.group_multi_company" invisible="1"/>
+              <field class="border rounded-3 px-2 p-1" name="currency_id" options='{"no_open": True, "no_create": True}' invisible="1"/>
+              <field class="border rounded-3 px-2 p-1" name="price" widget='monetary' options="{'currency_field': 'currency_id'}"/>
+              </group>
+              <group>
+                <field class="border rounded-3 px-2 p-1" name="customer_id" readonly="id"/>
+                <field class="border rounded-3 px-2 p-1" name="unit_building"/>
+                <field class="border rounded-3 px-2 p-1" name="unit_name"/>
+                <field  name="attachment_ids" widget="many2many_image_preview"
+                     options="{'accepted_file_extensions': 'image/*,application/pdf,video/*,application/javascript,
+                application/json,
+                text/css,
+                text/html,
+                text/plain,'}" readonly="0"/>
+                  options="{'accepted_file_extensions': 'image/*'}"/>
+                <field name="active" invisible="1"/>
+              </group>
+<!--              <field class="border rounded-3 px-2 p-1" name="code" />-->
+<!--              <field class="border rounded-3 px-2 p-1" name="customer_id" readonly="1"/>-->
+<!--              <field class="border rounded-3 px-2 p-1" name="unit_id"-->
+<!--                     readonly="1" options="{'no_open': True}"/>-->
+<!--              <field class="border rounded-3 px-2 p-1" name="unit_building"/>-->
+<!--              <field class="border rounded-3 px-2 p-1" name="unit_code"/>-->
+<!--              <field class="border rounded-3 px-2 p-1" name="unit_name"/>-->
+<!--              <field class="border rounded-3 px-2 p-1" name="company_id" groups="base.group_multi_company" invisible="1"/>-->
+<!--              <field class="border rounded-3 px-2 p-1" name="currency_id" options='{"no_open": True, "no_create": True}' invisible="1"/>-->
+<!--              <field class="border rounded-3 px-2 p-1" name="price" widget='monetary' options="{'currency_field': 'currency_id'}"/>-->
+<!--              <field  name="attachment_ids" widget="many2many_image_preview"-->
+<!--                     options="{'accepted_file_extensions': 'image/*,application/pdf,video/*,application/javascript,-->
+<!--            application/json,-->
+<!--            text/css,-->
+<!--            text/html,-->
+<!--            text/plain,'}" readonly="0"/>-->
+<!--              options="{'accepted_file_extensions': 'image/*'}"/>-->
+<!--              <field name="active" invisible="1"/>-->
+            </group>
+            <div class="oe_chatter">
+              <field name="message_ids" options="{'hide_attachment': True}"/>
+            </div>
+          </sheet>
+        </form>
+      </field>
+    </record>
+
+    <record id="view_real_estate_deposit_search" model="ir.ui.view">
+        <field name="name">real_estate_deposit_search</field>
+        <field name="model">vitech.real.estate.deposit</field>
+        <field name="arch" type="xml">
+            <search string="Deposit">
+                <field name="code"/>
+                <field name="unit_code"/>
+                <field name="customer_id"/>
+                <separator/>
+                <filter string="Archived" name="inactive" domain="[('active', '=', False)]"/>
+                <group expand="1" string="Group By">
+                    <filter string="Bảng hàng" name="group_by_deposit_id" context="{'group_by':'unit_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <!-- actions opening views on models -->
+
+    <record id="action_real_estate_deposit" model="ir.actions.act_window">
+      <field name="name">Cọc căn</field>
+      <field name="type">ir.actions.act_window</field>
+      <field name="res_model">vitech.real.estate.deposit</field>
+      <field name="domain">[]</field>
+      <field name="context">{'view_id': 'action_real_estate_deposit','search_default_group_by_deposit_id': 1}</field>
+      <field name="view_mode">tree,form</field>
+      <field name="help" type="html">
+        <p>
+          Theo dõi mọi hoạt động lock căn.
+        </p>
+      </field>
+    </record>
+  </data>
+</odoo>

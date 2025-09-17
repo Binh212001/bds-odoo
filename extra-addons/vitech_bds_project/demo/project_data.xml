@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+  <data noupdate="1">
+    <!-- Sample Real Estate Projects -->
+    <record id="project_1" model="vitech.real.estate.project">
+      <field name="name">Dự án Sunshine City</field>
+      <field name="code">DA001</field>
+      <field name="type">department</field>
+      <field name="province_id" ref="vitech_vietnam_address.48"/>
+      <field name="district_id" ref="vitech_vietnam_address.497"/>
+      <field name="ward_id" ref="vitech_vietnam_address.20293"/>
+      <field name="home_number">123</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_2" model="vitech.real.estate.project">
+      <field name="name">Dự án Ecopark</field>
+      <field name="code">DA002</field>
+      <field name="type">project_house</field>
+      <field name="province_id" ref="vitech_vietnam_address.01"/>
+      <field name="district_id" ref="vitech_vietnam_address.006"/>
+      <field name="ward_id" ref="vitech_vietnam_address.00235"/>
+      <field name="home_number">456</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_3" model="vitech.real.estate.project">
+      <field name="name">Dự án Vinhomes Central Park</field>
+      <field name="code">DA003</field>
+      <field name="type">residential_house</field>
+      <field name="province_id" ref="vitech_vietnam_address.31"/>
+      <field name="district_id" ref="vitech_vietnam_address.312"/>
+      <field name="ward_id" ref="vitech_vietnam_address.11590"/>
+      <field name="home_number">789</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_4" model="vitech.real.estate.project">
+      <field name="name">Dự án Sala City</field>
+      <field name="code">DA004</field>
+      <field name="type">residential_house</field>
+      <field name="province_id" ref="vitech_vietnam_address.79"/>
+      <field name="district_id" ref="vitech_vietnam_address.767"/>
+      <field name="ward_id" ref="vitech_vietnam_address.27028"/>
+      <field name="home_number">456</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_5" model="vitech.real.estate.project">
+      <field name="name">Dự án Phú Mỹ Hưng</field>
+      <field name="code">DA005</field>
+      <field name="type">residential_house</field>
+      <field name="province_id" ref="vitech_vietnam_address.79"/>
+      <field name="district_id" ref="vitech_vietnam_address.769"/>
+      <field name="ward_id" ref="vitech_vietnam_address.26797"/>
+      <field name="home_number">1234</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_6" model="vitech.real.estate.project">
+      <field name="name">Dự án Golden River</field>
+      <field name="code">DA006</field>
+      <field name="type">project_house</field>
+      <field name="home_number">6789</field>
+      <field name="province_id" ref="vitech_vietnam_address.48"/>
+      <field name="district_id" ref="vitech_vietnam_address.493"/>
+      <field name="ward_id" ref="vitech_vietnam_address.20272"/>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_7" model="vitech.real.estate.project">
+      <field name="name">Dự án VinCity Ocean Park</field>
+      <field name="code">DA007</field>
+      <field name="type">residential_house</field>
+      <field name="home_number">3456</field>
+      <field name="province_id" ref="vitech_vietnam_address.01"/>
+      <field name="district_id" ref="vitech_vietnam_address.280"/>
+      <field name="ward_id" ref="vitech_vietnam_address.10282"/>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_8" model="vitech.real.estate.project">
+      <field name="name">Dự án Times City</field>
+      <field name="code">DA008</field>
+      <field name="type">residential_house</field>
+      <field name="home_number">5678</field>
+      <field name="province_id" ref="vitech_vietnam_address.31"/>
+      <field name="district_id" ref="vitech_vietnam_address.313"/>
+      <field name="ward_id" ref="vitech_vietnam_address.11656"/>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_9" model="vitech.real.estate.project">
+      <field name="name">Dự án Gamuda Gardens</field>
+      <field name="code">DA009</field>
+      <field name="type">residential_house</field>
+      <field name="province_id" ref="vitech_vietnam_address.31"/>
+      <field name="district_id" ref="vitech_vietnam_address.317"/>
+      <field name="ward_id" ref="vitech_vietnam_address.11914"/>
+      <field name="home_number">9012</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_11" model="vitech.real.estate.project">
+      <field name="name">Dự án Lakeview City</field>
+      <field name="code">DA009</field>
+      <field name="type">residential_house</field>
+      <field name="province_id" ref="vitech_vietnam_address.31"/>
+      <field name="district_id" ref="vitech_vietnam_address.312"/>
+      <field name="ward_id" ref="vitech_vietnam_address.11590"/>
+      <field name="home_number">9012</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_12" model="vitech.real.estate.project">
+      <field name="name">Dự án The Manor Central Park</field>
+      <field name="code">DA012</field>
+      <field name="type">residential_house</field>
+      <field name="home_number">4567</field>
+      <field name="province_id" ref="vitech_vietnam_address.31"/>
+      <field name="district_id" ref="vitech_vietnam_address.312"/>
+      <field name="ward_id" ref="vitech_vietnam_address.11587"/>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_13" model="vitech.real.estate.project">
+      <field name="name">Dự án Sala City</field>
+      <field name="code">DA013</field>
+      <field name="type">residential_house</field>
+      <field name="home_number">6781</field>
+      <field name="province_id" ref="vitech_vietnam_address.31"/>
+      <field name="district_id" ref="vitech_vietnam_address.312"/>
+      <field name="ward_id" ref="vitech_vietnam_address.11614"/>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_14" model="vitech.real.estate.project">
+      <field name="name">Dự án City Garden</field>
+      <field name="code">DA014</field>
+      <field name="type">residential_house</field>
+      <field name="home_number">5679</field>
+      <field name="province_id" ref="vitech_vietnam_address.31"/>
+      <field name="district_id" ref="vitech_vietnam_address.311"/>
+      <field name="ward_id" ref="vitech_vietnam_address.11488"/>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_15" model="vitech.real.estate.project">
+      <field name="name">Dự án Ecopark Grand</field>
+      <field name="code">DA015</field>
+      <field name="type">residential_house</field>
+      <field name="home_number">7893</field>
+      <field name="province_id" ref="vitech_vietnam_address.31"/>
+      <field name="district_id" ref="vitech_vietnam_address.311"/>
+      <field name="ward_id" ref="vitech_vietnam_address.11539"/>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_10" model="vitech.real.estate.project">
+      <field name="name">Dự án Masteri Thảo Điền</field>
+      <field name="code">DA010</field>
+      <field name="type">residential_house</field>
+      <field name="province_id" ref="vitech_vietnam_address.31"/>
+      <field name="district_id" ref="vitech_vietnam_address.311"/>
+      <field name="ward_id" ref="vitech_vietnam_address.11491"/>
+      <field name="home_number">7890</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="active" eval="True"/>
+    </record>
+    <record id="project_16" model="vitech.real.estate.project">
+      <field name="name">Dự án Diamond Island</field>
+      <field name="code">DA016</field>
+      <field name="type">residential_house</field>
+      <field name="home_number">1011</field>
+      <field name="province_id" ref="vitech_vietnam_address.31"/>
+      <field name="district_id" ref="vitech_vietnam_address.311"/>
+      <field name="ward_id" ref="vitech_vietnam_address.11551"/>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_17" model="vitech.real.estate.project">
+      <field name="name">Dự án Sun Avenue</field>
+      <field name="code">DA017</field>
+      <field name="type">residential_house</field>
+      <field name="home_number">4568</field>
+      <field name="province_id" ref="vitech_vietnam_address.24"/>
+      <field name="district_id" ref="vitech_vietnam_address.223"/>
+      <field name="ward_id" ref="vitech_vietnam_address.07819"/>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_18" model="vitech.real.estate.project">
+      <field name="name">Dự án Celadon City</field>
+      <field name="code">DA018</field>
+      <field name="type">residential_house</field>
+      <field name="home_number">1423</field>
+      <field name="province_id" ref="vitech_vietnam_address.27"/>
+      <field name="district_id" ref="vitech_vietnam_address.263"/>
+      <field name="ward_id" ref="vitech_vietnam_address.09454"/>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_19" model="vitech.real.estate.project">
+      <field name="name">Dự án Midtown Phú Mỹ Hưng</field>
+      <field name="code">DA019</field>
+      <field name="type">residential_house</field>
+      <field name="home_number">3498</field>
+      <field name="province_id" ref="vitech_vietnam_address.27"/>
+      <field name="district_id" ref="vitech_vietnam_address.260"/>
+      <field name="ward_id" ref="vitech_vietnam_address.09364"/>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_20" model="vitech.real.estate.project">
+      <field name="name">Dự án Gateway Thảo Điền</field>
+      <field name="code">DA020</field>
+      <field name="type">residential_house</field>
+      <field name="home_number">5567</field>
+      <field name="province_id" ref="vitech_vietnam_address.31"/>
+      <field name="district_id" ref="vitech_vietnam_address.260"/>
+      <field name="ward_id" ref="vitech_vietnam_address.09337"/>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_21" model="vitech.real.estate.project">
+      <field name="name">Dự án Mizuki Park</field>
+      <field name="code">DA021</field>
+      <field name="type">residential_house</field>
+      <field name="home_number">6780</field>
+      <field name="province_id" ref="vitech_vietnam_address.31"/>
+      <field name="district_id" ref="vitech_vietnam_address.260"/>
+      <field name="ward_id" ref="vitech_vietnam_address.09364"/>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_22" model="vitech.real.estate.project">
+      <field name="name">Dự án Flora Fuji</field>
+      <field name="code">DA022</field>
+      <field name="type">residential_house</field>
+      <field name="home_number">3321</field>
+      <field name="province_id" ref="vitech_vietnam_address.60"/>
+      <field name="district_id" ref="vitech_vietnam_address.600"/>
+      <field name="ward_id" ref="vitech_vietnam_address.23194"/>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_23" model="vitech.real.estate.project">
+      <field name="name">Dự án Dragon City</field>
+      <field name="code">DA023</field>
+      <field name="type">residential_house</field>
+      <field name="home_number">9942</field>
+      <field name="province_id" ref="vitech_vietnam_address.67"/>
+      <field name="district_id" ref="vitech_vietnam_address.661"/>
+      <field name="ward_id" ref="vitech_vietnam_address.24634"/>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_24" model="vitech.real.estate.project">
+      <field name="name">Dự án Lavita Garden</field>
+      <field name="code">DA024</field>
+      <field name="type">residential_house</field>
+      <field name="home_number">1223</field>
+      <field name="province_id" ref="vitech_vietnam_address.37"/>
+      <field name="district_id" ref="vitech_vietnam_address.373"/>
+      <field name="ward_id" ref="vitech_vietnam_address.14470"/>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record id="project_25" model="vitech.real.estate.project">
+      <field name="name">Dự án Masteri Parkland</field>
+      <field name="code">DA025</field>
+      <field name="type">residential_house</field>
+      <field name="home_number">5436</field>
+      <field name="province_id" ref="vitech_vietnam_address.37"/>
+      <field name="district_id" ref="vitech_vietnam_address.373"/>
+      <field name="ward_id" ref="vitech_vietnam_address.14512"/>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="active" eval="True"/>
+    </record>
+
+    <record model="discuss.channel" id="mail.channel_all_employees">
+      <field name="name">Chung</field>
+      <field name="description">Công bố chung cho tất cả nhân viên.</field> <!-- Đã dịch -->
+    </record>
+  </data>
+</odoo>

@@ -1,0 +1,119 @@
+.o-vitech-NodificationMenu {
+  width: 450px;
+  min-height: 50px;
+  height: fit-content;
+  //max-height: Min(calc(#{ $o-dropdown-max-height } - 5px), 630px); // -5px for borders
+
+  hr {
+    opacity: $hr-opacity / 2;
+  }
+}
+
+.o-vitech-NodificationMenu-navbar button {
+  &.o-active, &:hover {
+    background-color: mix($o-gray-100, $o-gray-200);
+  }
+}
+
+.o-vitech-NotificationSystray {
+  --border-color: #{$o-gray-300} !important; // cancel custom border color of dropdown
+}
+
+.o-vitech-NotificationSystray-class {
+  margin-top: - $o-navbar-padding-v; // cancel navbar padding
+  margin-bottom: - $o-navbar-padding-v; // cancel navbar padding
+  display: flex;
+  align-items: center;
+
+  &:hover, &.show {
+    background-color: rgba(0, 0, 0, 0.075);
+  }
+}
+
+.o-vitech-systrayFullscreenDropdownMenu {
+  top: 65px !important;
+  height: calc(100% - 65px); // no bottom-0 otherwise performance issue
+}
+
+.o-mail-NotificationItem {
+  border-radius: 10px !important;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.o-vitech-animationNotification-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f5f5f5;
+  border-radius: 10px;
+  border: 0px;
+  width: 100%;
+  //transition: width 0.3s ease;
+  overflow: hidden;
+
+  .delete-icon {
+    width: 0px;
+    align-items: center;
+    padding-top: 10px;
+    margin: auto;
+    height: 50px;
+    color: white;
+    border-radius: 50%;
+    display: none;
+    transition: width 0.5s ease;
+  }
+  @media (min-width: 768px) {
+  &:hover .delete-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    width: 50px ;
+    height: 50px;
+    color: black;
+    border-radius: 50%;
+    transition: width 0.5s ease;
+  }
+}
+;
+  @media (min-width: 768px) {
+  &:hover .o-mail-NotificationItem {
+    width: calc(100% - 50px) !important;
+    transition: width 0.5s ease;
+  }
+    }
+
+  //&:hover {
+  //  border-radius: 10px;
+  //  transition: width 0.5s ease;
+  //}
+}
+
+
+.info {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.text {
+  flex-grow: 1;
+}
+
+
+.o_actionswiper {
+  width: 100%;
+}
+
+
+
+

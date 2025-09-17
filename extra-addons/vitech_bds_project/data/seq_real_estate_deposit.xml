@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<data>
+  <record id="seq_real_estate_deposit" model="ir.sequence">
+    <field name="name">Real Estate Locking Sequence</field>
+    <field name="code">vitech.real.estate.deposit.code</field>
+    <field name="prefix">DEPOSIT.UNIT.</field>
+    <field name="padding">6</field>
+    <field name="company_id" eval="False"/>
+  </record>
+</data>

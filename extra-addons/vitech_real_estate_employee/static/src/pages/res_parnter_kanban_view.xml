@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates>
+  <t t-name="vitech_real_estate_employee.KanbanViewController"
+     t-inherit="web.KanbanView"
+     t-inherit-mode="primary">
+    <xpath expr="//Layout" position="after">
+      <VTPagination/>
+    </xpath>
+  </t>
+</templates>

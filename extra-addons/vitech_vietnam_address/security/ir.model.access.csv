@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_vitech_vietnam_regions,access.vitech.vietnam.regions,model_vitech_vietnam_regions,,1,0,0,0
+access_vitech_vietnam_districts,access.vitech.vietnam.districts,model_vitech_vietnam_districts,,1,0,0,0
+access_vitech_vietnam_provinces,access.vitech.vietnam.provinces,model_vitech_vietnam_provinces,,1,0,0,0
+access_vitech_vietnam_wards,access.vitech.vietnam.wards,model_vitech_vietnam_wards,,1,0,0,0

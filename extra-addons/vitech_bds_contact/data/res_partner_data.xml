@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <data noupdate="1">
+    <record id="base.res_partner_address_10" model="res.partner">
+      <field name="name">Tuấn Nghĩa</field>
+    </record>
+    <!-- Dữ liệu mẫu cho model res.partner -->
+    <record id="partner_1" model="res.partner">
+      <field name="name">Thịnh</field>
+      <field name="last_name_and_middle_name">Nguyễn Văn</field>
+      <field name="code">KH001</field>
+      <field name="date_of_birth">1990-01-15</field>
+      <field name="gender">male</field>
+      <field name="nationality_id" ref="base.vn"/> <!-- Quốc tịch: Việt Nam -->
+      <field name="id_card_number">123456789</field>
+      <field name="id_card_number_issuance_date">2010-05-10</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.01"/> <!-- Hà Nội -->
+      <field name="passport">A123456789</field>
+      <field name="passport_issuance_date">2012-08-12</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.79"/> <!-- TP.HCM -->
+      <field name="home_number" ref="vitech_vietnam_address.123"/>
+      <field name="province_id" ref="vitech_vietnam_address.01"/> <!-- Hà Nội -->
+      <field name="district_id" ref="vitech_vietnam_address.002"/> <!-- Hoàn Kiếm -->
+      <field name="ward_id" ref="vitech_vietnam_address.00037"/> <!-- Phúc Tân -->
+      <field name="director_id" ref="base.user_admin"/>
+      <field name="status">new</field>
+      <field name="priority_contact_bds">2</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="phone">0323456789</field> <!-- Phone Number -->
+      <field name="email">thinh@gmail.com</field> <!-- Email Address -->
+    </record>
+
+    <record id="partner_2" model="res.partner">
+      <field name="name">Lan</field>
+      <field name="last_name_and_middle_name">Trần Thị</field>
+      <field name="code">KH002</field>
+      <field name="date_of_birth">1985-04-12</field>
+      <field name="gender">female</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">987654321</field>
+      <field name="id_card_number_issuance_date">2008-09-15</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.79"/>
+      <field name="passport">B987654321</field>
+      <field name="passport_issuance_date">2011-06-10</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.48"/>
+      <field name="home_number">456</field>
+      <field name="province_id" ref="vitech_vietnam_address.79"/>
+      <field name="district_id" ref="vitech_vietnam_address.765"/>
+      <field name="ward_id" ref="vitech_vietnam_address.26944"/>
+      <field name="director_id" ref="base.user_demo"/>
+      <field name="status">meet</field>
+      <field name="priority_contact_bds">3</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="phone">0987654321</field> <!-- Phone Number -->
+      <field name="email">lan@gmail.com</field> <!-- Email Address -->
+    </record>
+
+    <!-- Add phone and email fields for remaining records similarly -->
+    <record id="partner_3" model="res.partner">
+      <field name="name">Hùng</field>
+      <field name="last_name_and_middle_name">Lê Văn</field>
+      <field name="code">KH003</field>
+      <field name="date_of_birth">1992-09-22</field>
+      <field name="gender">male</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">456789123</field>
+      <field name="id_card_number_issuance_date">2015-07-20</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="passport">C456789123</field>
+      <field name="passport_issuance_date">2016-05-18</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.79"/>
+      <field name="home_number">789</field>
+      <field name="province_id" ref="vitech_vietnam_address.01"/>
+      <field name="district_id" ref="vitech_vietnam_address.005"/>
+      <field name="ward_id" ref="vitech_vietnam_address.00166"/>
+      <field name="director_id" ref="base.user_admin"/>
+      <field name="status">demand</field>
+      <field name="priority_contact_bds">4</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="phone">0334567890</field> <!-- Phone Number -->
+      <field name="email">hung@gmail.com</field> <!-- Email Address -->
+    </record>
+
+    <record id="partner_4" model="res.partner">
+      <field name="name">Minh</field>
+      <field name="last_name_and_middle_name">Phạm Văn</field>
+      <field name="code">KH004</field>
+      <field name="date_of_birth">1987-11-03</field>
+      <field name="gender">male</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">123987654</field>
+      <field name="id_card_number_issuance_date">2012-03-11</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.48"/>
+      <field name="passport">D123987654</field>
+      <field name="passport_issuance_date">2014-04-15</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="home_number">258</field>
+      <field name="province_id" ref="vitech_vietnam_address.48"/>
+      <field name="district_id" ref="vitech_vietnam_address.490"/>
+      <field name="ward_id" ref="vitech_vietnam_address.20197"/>
+      <field name="director_id" ref="base.user_admin"/>
+      <field name="status">prepare</field>
+      <field name="priority_contact_bds">1</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="phone">0334678901</field> <!-- Phone Number -->
+      <field name="email">minh@gmail.com</field> <!-- Email Address -->
+    </record>
+
+    <record id="partner_5" model="res.partner">
+      <field name="name">Ngọc</field>
+      <field name="last_name_and_middle_name">Đỗ Thị</field>
+      <field name="code">KH005</field>
+      <field name="date_of_birth">1995-06-21</field>
+      <field name="gender">female</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">741852963</field>
+      <field name="id_card_number_issuance_date">2014-02-18</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.79"/>
+      <field name="passport">E741852963</field>
+      <field name="passport_issuance_date">2017-01-10</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="home_number">357</field>
+      <field name="province_id" ref="vitech_vietnam_address.79"/>
+      <field name="district_id" ref="vitech_vietnam_address.764"/>
+      <field name="ward_id" ref="vitech_vietnam_address.26887"/>
+      <field name="director_id" ref="base.user_demo"/>
+      <field name="status">new</field>
+      <field name="priority_contact_bds">2</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="phone">0956789012</field> <!-- Phone Number -->
+      <field name="email">ngoc@gmail.com</field> <!-- Email Address -->
+    </record>
+
+    <record id="partner_7" model="res.partner">
+      <field name="name">Nam</field>
+      <field name="last_name_and_middle_name">Trần Quốc</field>
+      <field name="code">KH007</field>
+      <field name="date_of_birth">1991-02-08</field>
+      <field name="gender">male</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">852963741</field>
+      <field name="id_card_number_issuance_date">2009-04-17</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="passport">G852963741</field>
+      <field name="passport_issuance_date">2016-07-25</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.79"/>
+      <field name="home_number">741</field>
+      <field name="province_id" ref="vitech_vietnam_address.01"/>
+      <field name="district_id" ref="vitech_vietnam_address.003"/>
+      <field name="ward_id" ref="vitech_vietnam_address.00100"/>
+      <field name="director_id" ref="base.user_admin"/>
+      <field name="status">meet</field>
+      <field name="priority_contact_bds">3</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="phone">0323456789</field> <!-- Add phone number -->
+      <field name="email">nam@gmail.com</field> <!-- Add email -->
+    </record>
+
+    <record id="partner_8" model="res.partner">
+      <field name="name">Hoàng</field>
+      <field name="last_name_and_middle_name">Nguyễn Văn</field>
+      <field name="code">KH008</field>
+      <field name="date_of_birth">1980-07-01</field>
+      <field name="gender">male</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">753951852</field>
+      <field name="id_card_number_issuance_date">2005-12-15</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="passport">H753951852</field>
+      <field name="passport_issuance_date">2010-03-12</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.48"/>
+      <field name="home_number">159</field>
+      <field name="province_id" ref="vitech_vietnam_address.48"/>
+      <field name="district_id" ref="vitech_vietnam_address.494"/>
+      <field name="ward_id" ref="vitech_vietnam_address.20287"/>
+      <field name="director_id" ref="base.user_admin"/>
+      <field name="status">demand</field>
+      <field name="priority_contact_bds">4</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="phone">0987654321</field> <!-- Add phone number -->
+      <field name="email">hoang@gmail.com</field> <!-- Add email -->
+    </record>
+
+    <record id="partner_9" model="res.partner">
+      <field name="name">Phong</field>
+      <field name="last_name_and_middle_name">Phạm Văn</field>
+      <field name="code">KH009</field>
+      <field name="date_of_birth">1997-11-20</field>
+      <field name="gender">male</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">159753486</field>
+      <field name="id_card_number_issuance_date">2015-02-19</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="passport">I159753486</field>
+      <field name="passport_issuance_date">2018-09-07</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.79"/>
+      <field name="home_number">654</field>
+      <field name="province_id" ref="vitech_vietnam_address.01"/>
+      <field name="district_id" ref="vitech_vietnam_address.004"/>
+      <field name="ward_id" ref="vitech_vietnam_address.00130"/>
+      <field name="director_id" ref="base.user_demo"/>
+      <field name="status">prepare</field>
+      <field name="priority_contact_bds">2</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="phone">0334567890</field> <!-- Add phone number -->
+      <field name="email">phong@gmail.com</field> <!-- Add email -->
+    </record>
+
+    <record id="partner_10" model="res.partner">
+      <field name="name">Khoa</field>
+      <field name="last_name_and_middle_name">Trần Minh</field>
+      <field name="code">KH010</field>
+      <field name="date_of_birth">1999-05-05</field>
+      <field name="gender">male</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">753486159</field>
+      <field name="id_card_number_issuance_date">2017-11-03</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.48"/>
+      <field name="passport">J753486159</field>
+      <field name="passport_issuance_date">2020-12-01</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="home_number">321</field>
+      <field name="province_id" ref="vitech_vietnam_address.01"/>
+      <field name="district_id" ref="vitech_vietnam_address.001"/>
+      <field name="ward_id" ref="vitech_vietnam_address.00016"/>
+      <field name="director_id" ref="base.user_admin"/>
+      <field name="status">new</field>
+      <field name="priority_contact_bds">3</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="phone">0345678901</field> <!-- Add phone number -->
+      <field name="email">khoa@gmail.com</field> <!-- Add email -->
+    </record>
+
+    <record id="partner_11" model="res.partner">
+      <field name="name">Lan</field>
+      <field name="last_name_and_middle_name">Phạm Thị</field>
+      <field name="code">KH011</field>
+      <field name="date_of_birth">1988-06-15</field>
+      <field name="gender">female</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">125789654</field>
+      <field name="id_card_number_issuance_date">2006-09-10</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.79"/>
+      <field name="passport">K125789654</field>
+      <field name="passport_issuance_date">2012-05-18</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.48"/>
+      <field name="home_number">258</field>
+      <field name="province_id" ref="vitech_vietnam_address.79"/>
+      <field name="district_id" ref="vitech_vietnam_address.765"/>
+      <field name="ward_id" ref="vitech_vietnam_address.26944"/>
+      <field name="director_id" ref="base.user_admin"/>
+      <field name="status">new</field>
+      <field name="priority_contact_bds">1</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="phone">0956789012</field> <!-- Add phone number -->
+      <field name="email">lan@gmail.com</field> <!-- Add email -->
+    </record>
+
+    <record id="partner_12" model="res.partner">
+      <field name="name">Bình</field>
+      <field name="last_name_and_middle_name">Nguyễn Hữu</field>
+      <field name="code">KH012</field>
+      <field name="date_of_birth">1985-11-11</field>
+      <field name="gender">male</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">358741259</field>
+      <field name="id_card_number_issuance_date">2010-08-15</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="passport">L358741259</field>
+      <field name="passport_issuance_date">2015-03-29</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="home_number">369</field>
+      <field name="province_id" ref="vitech_vietnam_address.01"/>
+      <field name="district_id" ref="vitech_vietnam_address.002"/>
+      <field name="ward_id" ref="vitech_vietnam_address.00061"/>
+      <field name="director_id" ref="base.user_demo"/>
+      <field name="status">meet</field>
+      <field name="priority_contact_bds">2</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="email">binh.nguyen@gmail.com</field>
+      <field name="phone">0923456789</field>
+    </record>
+
+    <record id="partner_13" model="res.partner">
+      <field name="name">Hùng</field>
+      <field name="last_name_and_middle_name">Trần Quốc</field>
+      <field name="code">KH013</field>
+      <field name="date_of_birth">1993-04-21</field>
+      <field name="gender">male</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">478952136</field>
+      <field name="id_card_number_issuance_date">2012-06-20</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.79"/>
+      <field name="passport">M478952136</field>
+      <field name="passport_issuance_date">2018-09-14</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.79"/>
+      <field name="home_number">147</field>
+      <field name="province_id" ref="vitech_vietnam_address.79"/>
+      <field name="district_id" ref="vitech_vietnam_address.764"/>
+      <field name="ward_id" ref="vitech_vietnam_address.26896"/>
+      <field name="director_id" ref="base.user_demo"/>
+      <field name="status">demand</field>
+      <field name="priority_contact_bds">3</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="email">hung.tran@gmail.com</field>
+      <field name="phone">0987654321</field>
+    </record>
+
+    <record id="partner_14" model="res.partner">
+      <field name="name">Trúc</field>
+      <field name="last_name_and_middle_name">Nguyễn Thị</field>
+      <field name="code">KH014</field>
+      <field name="date_of_birth">1989-08-25</field>
+      <field name="gender">female</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">258963147</field>
+      <field name="id_card_number_issuance_date">2011-05-07</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="passport">N258963147</field>
+      <field name="passport_issuance_date">2014-12-02</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.79"/>
+      <field name="home_number">951</field>
+      <field name="province_id" ref="vitech_vietnam_address.01"/>
+      <field name="district_id" ref="vitech_vietnam_address.001"/>
+      <field name="ward_id" ref="vitech_vietnam_address.00022"/>
+      <field name="director_id" ref="base.user_admin"/>
+      <field name="status">prepare</field>
+      <field name="priority_contact_bds">4</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="email">truc.nguyen@gmail.com</field>
+      <field name="phone">0912345678</field>
+    </record>
+
+    <record id="partner_15" model="res.partner">
+      <field name="name">An</field>
+      <field name="last_name_and_middle_name">Hoàng Minh</field>
+      <field name="code">KH015</field>
+      <field name="date_of_birth">1994-12-09</field>
+      <field name="gender">male</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">369258741</field>
+      <field name="id_card_number_issuance_date">2016-02-29</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.48"/>
+      <field name="passport">O369258741</field>
+      <field name="passport_issuance_date">2020-07-18</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="home_number">753</field>
+      <field name="province_id" ref="vitech_vietnam_address.01"/>
+      <field name="district_id" ref="vitech_vietnam_address.003"/>
+      <field name="ward_id" ref="vitech_vietnam_address.00103"/>
+      <field name="director_id" ref="base.user_demo"/>
+      <field name="status">purchased</field>
+      <field name="priority_contact_bds">5</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="email">an.hoang@gmail.com</field>
+      <field name="phone">0934567890</field>
+    </record>
+
+    <record id="partner_16" model="res.partner">
+      <field name="name">Hiep</field>
+      <field name="last_name_and_middle_name">Tran Minh</field>
+      <field name="code">KH016</field>
+      <field name="date_of_birth">1994-10-03</field>
+      <field name="gender">male</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">369258741</field>
+      <field name="id_card_number_issuance_date">2016-02-29</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.48"/>
+      <field name="passport">O369255811</field>
+      <field name="passport_issuance_date">2020-07-18</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="home_number">753</field>
+      <field name="province_id" ref="vitech_vietnam_address.01"/>
+      <field name="district_id" ref="vitech_vietnam_address.003"/>
+      <field name="ward_id" ref="vitech_vietnam_address.00103"/>
+      <field name="director_id" ref="base.user_demo"/>
+      <field name="status">purchased</field>
+      <field name="priority_contact_bds">5</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="email">hieptran@gmail.com</field>
+      <field name="phone">0934567891</field>
+    </record>
+
+    <record id="partner_17" model="res.partner">
+      <field name="name">Hiep</field>
+      <field name="last_name_and_middle_name">Tran Minh</field>
+      <field name="code">KH017</field>
+      <field name="date_of_birth">1994-05-14</field>
+      <field name="gender">male</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">369258123</field>
+      <field name="id_card_number_issuance_date">2016-02-29</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.48"/>
+      <field name="passport">O543258741</field>
+      <field name="passport_issuance_date">2020-07-18</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="home_number">753</field>
+      <field name="province_id" ref="vitech_vietnam_address.01"/>
+      <field name="district_id" ref="vitech_vietnam_address.003"/>
+      <field name="ward_id" ref="vitech_vietnam_address.00103"/>
+      <field name="director_id" ref="base.user_demo"/>
+      <field name="status">purchased</field>
+      <field name="priority_contact_bds">5</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="email">hieptran@gmail.com</field>
+      <field name="phone">0934567891</field>
+    </record>
+
+    <record id="partner_18" model="res.partner">
+      <field name="name">Ha</field>
+      <field name="last_name_and_middle_name">Tran Hy</field>
+      <field name="code">KH018</field>
+      <field name="date_of_birth">1994-05-14</field>
+      <field name="gender">male</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">369258123</field>
+      <field name="id_card_number_issuance_date">2016-02-29</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.48"/>
+      <field name="passport">O543258741</field>
+      <field name="passport_issuance_date">2020-07-18</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="home_number">753</field>
+      <field name="province_id" ref="vitech_vietnam_address.01"/>
+      <field name="district_id" ref="vitech_vietnam_address.003"/>
+      <field name="ward_id" ref="vitech_vietnam_address.00103"/>
+      <field name="director_id" ref="base.user_demo"/>
+      <field name="status">purchased</field>
+      <field name="priority_contact_bds">5</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="email">hieptran@gmail.com</field>
+      <field name="phone">0934567891</field>
+    </record>
+
+    <record id="partner_19" model="res.partner">
+      <field name="name">Hoan</field>
+      <field name="last_name_and_middle_name">Nguyen Minh</field>
+      <field name="code">KH019</field>
+      <field name="date_of_birth">1994-10-03</field>
+      <field name="gender">male</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">369258741</field>
+      <field name="id_card_number_issuance_date">2016-02-29</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.48"/>
+      <field name="passport">O369255811</field>
+      <field name="passport_issuance_date">2020-07-18</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="home_number">753</field>
+      <field name="province_id" ref="vitech_vietnam_address.01"/>
+      <field name="district_id" ref="vitech_vietnam_address.003"/>
+      <field name="ward_id" ref="vitech_vietnam_address.00103"/>
+      <field name="director_id" ref="base.user_demo"/>
+      <field name="status">purchased</field>
+      <field name="priority_contact_bds">5</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="email">hieptran@gmail.com</field>
+      <field name="phone">0934567891</field>
+    </record>
+
+    <record id="partner_20" model="res.partner">
+      <field name="name">Thu</field>
+      <field name="last_name_and_middle_name">Vu Chinh</field>
+      <field name="code">KH020</field>
+      <field name="date_of_birth">1994-10-03</field>
+      <field name="gender">male</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">369258741</field>
+      <field name="id_card_number_issuance_date">2016-02-29</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.48"/>
+      <field name="passport">O369255811</field>
+      <field name="passport_issuance_date">2020-07-18</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="home_number">753</field>
+      <field name="province_id" ref="vitech_vietnam_address.01"/>
+      <field name="district_id" ref="vitech_vietnam_address.003"/>
+      <field name="ward_id" ref="vitech_vietnam_address.00103"/>
+      <field name="director_id" ref="base.user_demo"/>
+      <field name="status">purchased</field>
+      <field name="priority_contact_bds">5</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="email">hieptran@gmail.com</field>
+      <field name="phone">0934567891</field>
+    </record>
+
+    <record id="partner_21" model="res.partner">
+      <field name="name">Bình</field>
+      <field name="last_name_and_middle_name">Nguyễn Hữu</field>
+      <field name="code">KH021</field>
+      <field name="date_of_birth">1985-11-11</field>
+      <field name="gender">male</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">358741259</field>
+      <field name="id_card_number_issuance_date">2010-08-15</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="passport">L358741259</field>
+      <field name="passport_issuance_date">2015-03-29</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="home_number">369</field>
+      <field name="province_id" ref="vitech_vietnam_address.01"/>
+      <field name="district_id" ref="vitech_vietnam_address.002"/>
+      <field name="ward_id" ref="vitech_vietnam_address.00061"/>
+      <field name="director_id" ref="base.user_demo"/>
+      <field name="status">meet</field>
+      <field name="priority_contact_bds">2</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_2"/>
+      <field name="email">binh.nguyen@gmail.com</field>
+      <field name="phone">0923456789</field>
+    </record>
+
+    <record id="partner_22" model="res.partner">
+      <field name="name">Tiến</field>
+      <field name="last_name_and_middle_name">Nguyễn Văn</field>
+      <field name="code">KH022</field>
+      <field name="date_of_birth">1980-07-01</field>
+      <field name="gender">male</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">753951852</field>
+      <field name="id_card_number_issuance_date">2005-12-15</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="passport">H753951852</field>
+      <field name="passport_issuance_date">2010-03-12</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.48"/>
+      <field name="home_number">159</field>
+      <field name="province_id" ref="vitech_vietnam_address.48"/>
+      <field name="district_id" ref="vitech_vietnam_address.494"/>
+      <field name="ward_id" ref="vitech_vietnam_address.20287"/>
+      <field name="director_id" ref="base.user_admin"/>
+      <field name="status">demand</field>
+      <field name="priority_contact_bds">4</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="phone">0987654321</field> <!-- Add phone number -->
+      <field name="email">hoang@gmail.com</field> <!-- Add email -->
+    </record>
+
+    <record id="partner_23" model="res.partner">
+      <field name="name">Nam</field>
+      <field name="last_name_and_middle_name">Nguyễn Đình</field>
+      <field name="code">KH023</field>
+      <field name="date_of_birth">1980-09-12</field>
+      <field name="gender">male</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">753951852</field>
+      <field name="id_card_number_issuance_date">2005-01-15</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.01"/>
+      <field name="passport">H753951852</field>
+      <field name="passport_issuance_date">2010-04-12</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.48"/>
+      <field name="home_number">159</field>
+      <field name="province_id" ref="vitech_vietnam_address.48"/>
+      <field name="district_id" ref="vitech_vietnam_address.494"/>
+      <field name="ward_id" ref="vitech_vietnam_address.20287"/>
+      <field name="director_id" ref="base.user_admin"/>
+      <field name="status">demand</field>
+      <field name="priority_contact_bds">4</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="phone">0987654321</field> <!-- Add phone number -->
+      <field name="email">hoang@gmail.com</field> <!-- Add email -->
+    </record>
+
+    <record id="partner_24" model="res.partner">
+      <field name="name">Hoa</field>
+      <field name="last_name_and_middle_name">Vũ Thị</field>
+      <field name="code">KH024</field>
+      <field name="date_of_birth">1977-04-12</field>
+      <field name="gender">female</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">987654321</field>
+      <field name="id_card_number_issuance_date">2008-09-15</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.79"/>
+      <field name="passport">B987654321</field>
+      <field name="passport_issuance_date">2011-06-10</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.48"/>
+      <field name="home_number">456</field>
+      <field name="province_id" ref="vitech_vietnam_address.79"/>
+      <field name="district_id" ref="vitech_vietnam_address.765"/>
+      <field name="ward_id" ref="vitech_vietnam_address.26944"/>
+      <field name="director_id" ref="base.user_demo"/>
+      <field name="status">meet</field>
+      <field name="priority_contact_bds">3</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="phone">0987654321</field> <!-- Phone Number -->
+      <field name="email">lan@gmail.com</field> <!-- Email Address -->
+    </record>
+
+    <record id="partner_25" model="res.partner">
+      <field name="name">Anh</field>
+      <field name="last_name_and_middle_name">Vũ Tuấn</field>
+      <field name="code">KH025</field>
+      <field name="date_of_birth">1977-04-12</field>
+      <field name="gender">female</field>
+      <field name="nationality_id" ref="base.vn"/>
+      <field name="id_card_number">987654321</field>
+      <field name="id_card_number_issuance_date">2008-09-15</field>
+      <field name="id_card_number_issuance_location_id" ref="vitech_vietnam_address.79"/>
+      <field name="passport">B987654321</field>
+      <field name="passport_issuance_date">2011-06-10</field>
+      <field name="passport_issuance_location_id" ref="vitech_vietnam_address.48"/>
+      <field name="home_number">456</field>
+      <field name="province_id" ref="vitech_vietnam_address.79"/>
+      <field name="district_id" ref="vitech_vietnam_address.765"/>
+      <field name="ward_id" ref="vitech_vietnam_address.26944"/>
+      <field name="director_id" ref="base.user_demo"/>
+      <field name="status">meet</field>
+      <field name="priority_contact_bds">3</field>
+      <field name="company_id" ref="vitech_real_estate_core.company_1"/>
+      <field name="phone">0987654321</field> <!-- Phone Number -->
+      <field name="email">lan@gmail.com</field> <!-- Email Address -->
+    </record>
+  </data>
+</odoo>

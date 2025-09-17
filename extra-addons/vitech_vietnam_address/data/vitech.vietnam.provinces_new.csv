@@ -1,0 +1,64 @@
+id,code,name,region_id:id
+92,92,Thành phố Cần Thơ,03
+48,48,Thành phố Đà Nẵng,02
+01,01,Thành phố Hà Nội,01
+31,31,Thành phố Hải Phòng,01
+79,79,Thành phố Hồ Chí Minh,03
+89,89,Tỉnh An Giang,03
+77,77,Tỉnh Bà Rịa - Vũng Tàu,03
+24,24,Tỉnh Bắc Giang,01
+06,06,Tỉnh Bắc Kạn,01
+95,95,Tỉnh Bạc Liêu,03
+27,27,Tỉnh Bắc Ninh,01
+83,83,Tỉnh Bến Tre,03
+52,52,Tỉnh Bình Định,02
+74,74,Tỉnh Bình Dương,03
+70,70,Tỉnh Bình Phước,03
+60,60,Tỉnh Bình Thuận,02
+96,96,Tỉnh Cà Mau,03
+04,04,Tỉnh Cao Bằng,01
+66,66,Tỉnh Đắk Lắk,02
+67,67,Tỉnh Đắk Nông,02
+11,11,Tỉnh Điện Biên,01
+75,75,Tỉnh Đồng Nai,03
+87,87,Tỉnh Đồng Tháp,02
+64,64,Tỉnh Gia Lai,02
+02,02,Tỉnh Hà Giang,01
+35,35,Tỉnh Hà Nam,01
+42,42,Tỉnh Hà Tĩnh,02
+30,30,Tỉnh Hải Dương,01
+93,93,Tỉnh Hậu Giang,03
+17,17,Tỉnh Hoà Bình,01
+33,33,Tỉnh Hưng Yên,01
+56,56,Tỉnh Khánh Hòa,02
+91,91,Tỉnh Kiên Giang,03
+62,62,Tỉnh Kon Tum,02
+12,12,Tỉnh Lai Châu,01
+68,68,Tỉnh Lâm Đồng,02
+20,20,Tỉnh Lạng Sơn,01
+10,10,Tỉnh Lào Cai,01
+80,80,Tỉnh Long An,03
+36,36,Tỉnh Nam Định,01
+40,40,Tỉnh Nghệ An,02
+37,37,Tỉnh Ninh Bình,01
+58,58,Tỉnh Ninh Thuận,02
+25,25,Tỉnh Phú Thọ,01
+54,54,Tỉnh Phú Yên,02
+44,44,Tỉnh Quảng Bình,02
+49,49,Tỉnh Quảng Nam,02
+51,51,Tỉnh Quảng Ngãi,02
+22,22,Tỉnh Quảng Ninh,01
+45,45,Tỉnh Quảng Trị,02
+94,94,Tỉnh Sóc Trăng,03
+14,14,Tỉnh Sơn La,01
+72,72,Tỉnh Tây Ninh,03
+34,34,Tỉnh Thái Bình,01
+19,19,Tỉnh Thái Nguyên,01
+38,38,Tỉnh Thanh Hóa,02
+46,46,Tỉnh Thừa Thiên Huế,02
+82,82,Tỉnh Tiền Giang,03
+84,84,Tỉnh Trà Vinh,03
+08,08,Tỉnh Tuyên Quang,01
+86,86,Tỉnh Vĩnh Long,03
+26,26,Tỉnh Vĩnh Phúc,01
+15,15,Tỉnh Yên Bái,01

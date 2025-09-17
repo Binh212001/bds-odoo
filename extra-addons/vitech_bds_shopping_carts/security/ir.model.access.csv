@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_vitech_bds_shopping_carts_real_estate_cart_list_sale,vitech_bds_shopping_carts.vitech_real_estate_cart_list,model_vitech_real_estate_cart_list,"",1,1,1,1
+access_vitech_bds_shopping_carts_res_users,vitech_bds_shopping_carts.res_users,model_res_users,,1,1,1,0

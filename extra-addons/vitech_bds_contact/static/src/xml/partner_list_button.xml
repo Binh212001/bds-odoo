@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates xml:space="preserve">
+  <t t-name="PartnerBtn.ListView.Buttons" t-inherit="web.ListView.Buttons">
+   <xpath expr="//div[hasclass('o_list_buttons')]" position="after">
+    <t t-if="state.canShareContacts">
+        <button type="button" class="btn btn-success ms-1 text-uppercase"
+             t-on-click="OpenShareContactsWizard">
+                              Chuyển khách cho giám đốc Sale
+        </button>
+    </t>
+</xpath>
+  </t>
+</templates>

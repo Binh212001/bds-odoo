@@ -1,0 +1,15 @@
+<odoo>
+  <data>
+
+    <!-- Top menu item -->
+
+    <menuitem   web_icon="vitech_real_estate_employee,static/description/icon.png" name="Nhân viên Sale" id="vitech_real_estate_employee.menu_root"/>
+    <!-- menu categories -->
+
+    <menuitem name="Nhân viên Sale" id="vitech_real_estate_employee.employee"
+              parent="vitech_real_estate_employee.menu_root"
+              action="action_real_estate_employee" sequence="1"
+              groups="vitech_real_estate_core.real_estate_group_sale_director"/>
+
+  </data>
+</odoo>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates>
+  <t t-name="vitech_real_estate_employee.res_parnter_kanban_show">
+    <div class="container res_parnter_kanban_show   m-auto mt-5 h-full overflow-scroll">
+      <div class="row">
+        <div class="col-12 col-md-4 border-separator ">
+          <div class="d-flex my-5  justify-content-between align-items-center">
+            <h3>Hồ sơ</h3>
+            <img src="/vitech_real_estate_employee/static/images/add.png" alt="add"/>
+          </div>
+          <div class="text-center ">
+            <img class="rounded-circle"
+                 width="182"
+                 t-attf-src="/web/image?model=res.users&amp;id={{this.store?.user?.id}}&amp;field=avatar_128"
+                 alt="User image_128"/>
+            <h2 class="text-center mt-3" t-out="store?.user?.name"/>
+            <p class="text-center mt-3 fw-bold" t-out="store?.user?.email"/>
+          </div>
+          <div class="row my-3">
+            <div class="col-4  text-center p-2">
+              <div class="border rounded-sm py-2" style="border-radius:20px">
+                <div class="fw-bold">5.0</div>
+                <div style="color:#f6ba06">
+                  <i class="fa fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <div class="col-4  text-center p-2">
+              <div class="border rounded-sm py-2" style="border-radius:20px">
+                <div class="fw-bold">5.0</div>
+                <div>Đánh giá</div>
+              </div>
+            </div>
+            <div class="col-4  text-center p-2">
+              <div class="border rounded-sm py-2" style="border-radius:20px">
+                <strong t-out="state.estateList.length"></strong>
+                <div>Đã bán</div>
+              </div>
+            </div>
+          </div>
+          <div class="d-flex justify-content-center ">
+            <t t-foreach="threads" name="threads" t-as="thread" t-key="thread.localId">
+              <ChatWithUserButton t-if="thread.id==state.channelId"
+                                  onClick="(isMarkAsRead) => this.onClickThread(isMarkAsRead, thread)"/>
+            </t>
+          </div>
+        </div>
+        <div class="col-12 col-md-8  container m-auto">
+          <div class="row">
+
+          <div class="col-12 col-md-6 border-separator">
+            <div class="heading d-flex justify-content-between ">
+              <p>
+                <strong t-out="state.estateList.length"></strong>
+                Danh sách
+              </p>
+              <span class="text-primary" t-on-click="()=>this.showMyProject()">Xem tất cả</span>
+            </div>
+            <div class="row">
+              <t t-foreach="state.estateList" t-as="estate" t-key="estate.id">
+                <EstatesCard estate="estate"/>
+              </t>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 ">
+
+            <div class="heading d-flex justify-content-between ">
+              <p>
+                <strong t-out="state.purchased.length"></strong>
+                Đã bán
+              </p>
+              <span class="text-primary" t-on-click="()=>this.showProjectSold()">Xem tất cả</span>
+            </div>
+            <div class="row">
+              <t t-foreach="state.purchased" t-as="estate" t-key="estate.id">
+                <EstatesCard estate="estate"/>
+              </t>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </t>
+</templates>

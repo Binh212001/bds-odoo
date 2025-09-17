@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <data>
+
+    <record id="real_estate_notification_form_view" model="ir.ui.view">
+      <field name="name">real_estate_notification_form</field>
+      <field name="model">vitech.real.estate.notification</field>
+      <field name="arch" type="xml">
+        <form string="ModelTitle">
+          <sheet>
+            <group>
+              <group>
+                <field name="name" readonly="1" invisible="1"/>
+                <field name="body" string="Loại" readonly="1"/>
+                <field name="model_id" readonly="1" invisible="1"/>
+                <field name="view_type" readonly="1" invisible="1"/>
+                <field name="date_time" string="Ngày thông báo" readonly="1"/>
+              </group>
+              <group>
+                <field name="display_name" string="Nội dung" readonly="1"/>
+                <field name="icon_src" readonly="1" invisible="1"/>
+                <field name="is_muted" readonly="1" invisible="1"/>
+                <field name="is_read" readonly="1" invisible="1"/>
+                <field name="is_hide" readonly="1" invisible="1"/>
+                <field name="user_id" readonly="1" invisible="1"/>
+                <field name="type_display" readonly="1" invisible="1"/>
+                <field name="record_id" readonly="1" invisible="1"/>
+              </group>
+            </group>
+          </sheet>
+        </form>
+      </field>
+    </record>
+
+    <record id="real_estate_notification_tree_view" model="ir.ui.view">
+      <field name="name">real_estate_notification_tree</field>
+      <field name="model">vitech.real.estate.notification</field>
+      <field name="arch" type="xml">
+        <tree string="ModelTitle" create="0" delete="0">
+          <field name="display_name" string="Loại thông báo"/>
+          <field name="body" string="Nội dung thông báo"/>
+          <field name="date_time" string="Ngày thông báo"/>
+          <field name="is_read" string='Đã đọc' readonly="1" invisible="0"/>
+        </tree>
+      </field>
+    </record>
+
+    <record id="vitech_real_estate_notification_search_view" model="ir.ui.view">
+      <field name="name">vitech.real.estate.notification.search</field>
+      <field name="model">vitech.real.estate.notification</field>
+      <field name="arch" type="xml">
+        <search string="ModelTitle">
+          <field name="display_name" string="Loại thông báo"/>
+          <field name="body" string="Nội dung thông báo"/>
+          <filter string="Thông bao chưa đọc" name="Not readed" domain="[('is_read', '=', False)]"/>
+          <!--                    <group expand="1" string="Group By">-->
+          <!--                        <filter string="Example Field" name="example_field" domain="[]"-->
+          <!--                                context="{'group_by':'example_field'}"/>-->
+          <!--                    </group>-->
+        </search>
+      </field>
+    </record>
+
+    <record id="vitech_real_estate_notification_kanban_view" model="ir.ui.view">
+      <field name="name">vitech_real_estate_notification_kanban_view</field>
+      <field name="model">vitech.real.estate.notification</field>
+      <field name="arch" type="xml">
+        <kanban create="0">
+          <field name="id"/>
+          <field name="name"/>
+          <field name="body"/>
+          <field name="model_id"/>
+          <field name="view_type"/>
+          <field name="date_time"/>
+          <field name="icon_src"/>
+          <field name="is_muted"/>
+          <field name="is_read"/>
+          <field name="is_hide"/>
+          <field name="user_id"/>
+          <field name="type_display"/>
+          <field name="record_id"/>
+
+          <templates>
+            <t t-name="kanban-box">
+              <div t-attf-class="oe_kanban_global_click oe_kanban_card border rounded-3 p-2 d-flex align-items-center">
+                <div style="position: relative;">
+                  <field name="icon_src" widget="NotificationField"/>
+<!--                  <i class="fa fa-check" t-if="record.is_read"/>-->
+                  <t t-if="record.is_read.raw_value"><i class="fa fa-check bg-success p-1 rounded-circle" style="position: absolute;right: 0;bottom: 0;"/></t>
+                </div>
+                <a type="object"
+                   name="button_get_form_notification"
+                   class="btn p-0  align-middle ">
+                  <div class="oe_kanban_details text-start col">
+                    <field name="display_name"/>
+                    <div>
+                      <span>Nội dung:
+                        <field name="body"/>
+                      </span>
+                    </div>
+                    <div>
+                      <span>Ngày thông báo:
+                        <field name="date_time"/>
+                      </span>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </t>
+          </templates>
+        </kanban>
+      </field>
+    </record>
+
+    <record id="real_estate_notification_act_window" model="ir.actions.act_window">
+      <field name="name">Thông báo</field>
+      <field name="type">ir.actions.act_window</field>
+      <field name="res_model">vitech.real.estate.notification</field>
+      <field name="view_mode">kanban,tree,form</field>
+      <field name="domain">[('user_id', '=', uid)]</field>
+      <field name="view_ids"
+             eval="[(5, 0, 0),
+                          (0, 0, {'view_mode': 'kanban', 'view_id': ref('vitech_real_estate_notification_kanban_view')}),
+                          (0, 0, {'view_mode': 'tree', 'view_id': ref('real_estate_notification_tree_view')}),
+                          (0, 0, {'view_mode': 'form', 'view_id': ref('real_estate_notification_form_view')})
+                          ]"/>
+      <field name="help" type="html">
+        <p class="oe_view_nocontent_create">
+          Không có thông báo nào!
+        </p>
+      </field>
+    </record>
+
+    <menuitem web_icon="vitech_notification,static/description/notification.png" name="Thông báo"
+              id="Real_estate_notification_menu" action="real_estate_notification_act_window"/>
+  </data>
+</odoo>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+    <t t-name="vitech.TableRendererContact" owl="1">
+        <table class="table">
+          <thead>
+            <tr>
+              <th scope="col">#<t t-set="count"/></th>
+              <th scope="col">Tên nhân viên</th>
+              <th scope="col">Tổng contact</th>
+              <th scope="col">Mới</th>
+              <th scope="col">Chưa chốt</th>
+<!--              <th scope="col">Đã chốt</th>-->
+            </tr>
+          </thead>
+          <tbody>
+            <tr t-foreach="state.dataList" t-as="data" t-key="data['0']">
+<!--              <th scope="row">1</th>-->
+                <td>
+                    <t t-set="count" t-value="count + 1"/>
+                    <span><t t-out="count"/></span>
+                </td>
+              <td>
+                <div>
+                    <label class="form-check-label" t-att-for="data['0']">
+                      <span t-esc="data['1']"/>
+                    </label>
+                </div>
+              </td>
+              <td>
+                  <div>
+                    <label class="form-check-label" t-att-for="data['0']">
+                      <span t-esc="data['2']"/>
+                    </label>
+                </div>
+              </td>
+              <td>
+                  <div>
+                    <label class="form-check-label" t-att-for="data['0']">
+                      <span t-esc="data['3']"/>
+                    </label>
+                    </div>
+              </td>
+                <td>
+                  <div>
+                    <label class="form-check-label" t-att-for="data['0']">
+                      <span t-esc="data['4']"/>
+                    </label>
+                    </div>
+              </td>
+<!--                <td>-->
+<!--                  <div>-->
+<!--                    <label class="form-check-label" t-att-for="data.id">-->
+<!--                      <span t-esc="data.finalized_contacts"/>-->
+<!--                    </label>-->
+<!--                    </div>-->
+<!--              </td>-->
+            </tr>
+          </tbody>
+    </table>
+    </t>
+</templates>

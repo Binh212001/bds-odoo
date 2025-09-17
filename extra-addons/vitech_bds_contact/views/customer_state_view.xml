@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="view_res_partner_state_form" model="ir.ui.view">
+        <field name="name">res.partner.state.form</field>
+        <field name="model">res.partner.state</field>
+        <field name="arch" type="xml">
+            <form string="Partner State">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_res_partner_state_tree" model="ir.ui.view">
+        <field name="name">res.partner.state.tree</field>
+        <field name="model">res.partner.state</field>
+        <field name="arch" type="xml">
+            <tree string="Partner States">
+                <field name="name"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="action_res_partner_state" model="ir.actions.act_window">
+        <field name="name">Partner States</field>
+        <field name="res_model">res.partner.state</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create the first partner state
+            </p>
+        </field>
+    </record>
+
+    <menuitem id="menu_res_partner_state" name="Partner States" parent="contacts.menu_contacts" action="action_res_partner_state"/>
+</odoo>

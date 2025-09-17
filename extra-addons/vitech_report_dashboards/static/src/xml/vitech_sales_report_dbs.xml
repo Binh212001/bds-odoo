@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+    <t t-name="vitech.VitechSaleReportDbs">
+        <div class="vh-100 overflow-y-auto bg-muted">
+            <div class="row m-md-3 m-1">
+                <div class="col">
+                    <div class="row">
+                        <div class="col m-md-0 p-md-0">
+                             <div class="shadow-sm border m-2 p-4 bg-white border rounded-3">
+                                 <div class="row align-items-center justify-content-between">
+                                     <h1 class="col-md-6 text-primary fw-bold text-black">
+                                         Báo cáo nhân viên ngày
+                                     </h1>
+                                     <div class="col-md-6">
+                                         <input type="text" class="form-control date-input" placeholder="Chọn ngày" t-ref="datepickerrange" value=""></input>
+                                     </div>
+                                 </div>
+                             </div>
+                        </div>
+                    </div>
+                    <div class="row justify-content-center">
+                        <TotalSaleDirector title="'Tổng sản phẩm đã bán'" type="'bar'" api="'/vitech_bds_contact/get_count_unit_sale'" api_search="'/vitech_bds_contact/get_count_unit_sale_search'" is_price="0" backgroundColor="'#8BC83F'"/>
+                        <TotalSaleDirector title="'Tổng doanh số'" type="'bar'" api="'/vitech_bds_contact/get_sum_price_unit_sale'" api_search="'/vitech_bds_contact/get_sum_price_unit_sale_search'" is_price="1" backgroundColor="'#F54F8D'"/>
+                    </div>
+<!--                    <div class="row">-->
+<!--                        <div class="col-6 d-flex p-0 m-0">-->
+<!--                             <div class="shadow-sm border m-2 p-4 bg-white border rounded-3 w-100 d-flex flex-column">-->
+<!--                                 <div class="d-flex align-items-center justify-content-between m-2">-->
+<!--                                     <h2 class="text-primary fw-bold text-black">-->
+<!--                                         Số sản phẩm bán theo dự án-->
+<!--                                     </h2>-->
+<!--                                 </div>-->
+<!--                                 <div class=" flex-grow-6 d-flex align-items-center justify-content-center" >-->
+<!--                                     <ChartRendererSale type="'doughnut'" col="'total_contacts'"  title="'Số Unit bán theo dự án'" api="'/vitech_bds_contact/get_record_unit_project'"/>-->
+<!--                                 </div>-->
+<!--                             </div>-->
+<!--                        </div>-->
+<!--                        <div class="col-6 d-flex p-0 m-0">-->
+<!--                             <div class="shadow-sm border m-2 p-4 bg-white border rounded-3 w-100 d-flex flex-column">-->
+<!--                                 <div class="d-flex align-items-center justify-content-between m-2">-->
+<!--                                     <h2     class="text-primary fw-bold text-black">-->
+<!--                                         Doanh số theo năm-->
+<!--                                     </h2>-->
+<!--                                     <div class="w-50">-->
+<!--                                         <input type="text" class="form-control" placeholder="Chọn ngày" t-ref="datepickerrange"></input>-->
+<!--                                     </div>-->
+<!--                                 </div>-->
+<!--                                 <div class="flex-grow-6 d-flex align-items-center justify-content-center"  >-->
+<!--                                     <ChartRendererSale type="'line'" col="'total_contacts'"  title="'Doanh số theo năm'" api="'/vitech_bds_contact/get_record_unit_project'"/>-->
+<!--                                 </div>-->
+<!--                             </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+                    <div class="row mb-5 pb-sm-5">
+                        <div class="col m-0 p-0 mb-sm-5 pb-sm-3">
+                             <div class="shadow-sm border m-md-2 p-md-4 p-1 bg-white border rounded-3">
+                                 <div class="d-flex align-items-center justify-content-center m-2">
+                                     <h1 class="text-primary fw-bold text-black">
+                                         Top Saler
+                                     </h1>
+                                 </div>
+                                 <TableSaleDirectorRenderer is_price="1"/>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </t>
+</templates>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+    <t t-name="vitech.TableRenderer" owl="1">
+        <div class="table-responsive">
+            <table class="table" style="overflow-x: auto;width: 100%;min-width: 600px;">
+                <t t-set="count"/>
+              <!--          <thead>-->
+              <!--            <tr>-->
+              <!--              <th scope="col">#<t t-set="count"/></th>-->
+              <!--              <th scope="col">Tên dự án</th>-->
+              <!--              <th scope="col">Ngày</th>-->
+              <!--              <th scope="col">Số lượng căn đã cọc</th>-->
+              <!--              <th scope="col">Số lượng căn chờ duyệt</th>-->
+              <!--              <th scope="col">Số lượng căn bị từ chối</th>-->
+              <!--            </tr>-->
+              <!--          </thead>-->
+              <tbody>
+                <tr class="border-0" style="background-color: #F5F4F8; min-" t-foreach="state.dataList" t-as="data"
+                    t-key="data.id">
+    <!--              <th scope="row">1</th>-->
+                  <td class="rounded-start-pill align-middle border-0">
+                        <div>
+                            <t t-set="count" t-value="count + 1"/>
+                          <span class="border rounded-circle p-2 text-white fs-4 fw-bold"
+                                style="background-color: #8BC83F;">#<t t-out="count"/></span>
+                        </div>
+                    </td>
+                  <td class=" border-0">
+                    <div>
+                        <th scope="col">Dự án</th>
+                      <label class="form-check-label text-black-50" t-att-for="data.id">
+                          <span t-esc="data.project_name"/>
+                        </label>
+                    </div>
+                  </td>
+                  <td class=" border-0">
+                      <div>
+                        <th scope="col">Ngày</th>
+                        <label class="form-check-label text-black-50" t-att-for="data.id">
+                          <span t-esc="data.date"/>
+                        </label>
+                    </div>
+                  </td>
+                  <td class=" border-0">
+                      <div>
+                        <th scope="col">Số căn đã cọc</th>
+                        <label class="form-check-label text-black-50" t-att-for="data.id">
+                          <span t-esc="data.approved_count"/>
+                          căn
+                        </label>
+                        </div>
+                  </td>
+                  <td class=" border-0">
+                      <div>
+                        <th scope="col">Số căn chờ duyệt</th>
+                        <label class="form-check-label text-black-50" t-att-for="data.id">
+                          <span t-esc="data.pending_count"/>
+                          căn
+                        </label>
+                        </div>
+                  </td>
+                  <td class="rounded-end-pill border-0">
+                      <div>
+                        <th scope="col">Số căn bị từ chối</th>
+                        <label class="form-check-label text-black-50" t-att-for="data.id">
+                          <span t-esc="data.rejected_count"/>
+                          căn
+                        </label>
+                        </div>
+                  </td>
+                </tr>
+                <!--            <tr>-->
+                <!--              <th scope="row">2</th>-->
+                <!--              <td>Jacob</td>-->
+                <!--              <td>Thornton</td>-->
+                <!--              <td>@fat</td>-->
+                <!--            </tr>-->
+                <!--            <tr>-->
+                <!--              <th scope="row">3</th>-->
+                <!--              <td colspan="2">Larry the Bird</td>-->
+                <!--              <td>@twitter</td>-->
+                <!--            </tr>-->
+              </tbody>
+        </table>
+    </div>
+    </t>
+</templates>

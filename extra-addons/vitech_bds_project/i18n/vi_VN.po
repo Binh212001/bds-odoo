@@ -1,0 +1,1321 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* vitech_bds_project
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-11-02 01:36+0000\n"
+"PO-Revision-Date: 2024-11-02 01:36+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_deposit_form
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_invoice_form
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_locking_form
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_unit_form
+msgid "<span class=\"o_stat_text\">Cọc căn</span>"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_deposit_form
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_invoice_form
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_locking_form
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_unit_form
+msgid "<span class=\"o_stat_text\">Hóa đơn</span>"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_deposit_form
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_invoice_form
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_locking_form
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_unit_form
+msgid "<span class=\"o_stat_text\">Lock căn</span>"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_project_form
+msgid "<span class=\"o_stat_text\">Units</span>"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__message_needaction
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__message_needaction
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__message_needaction
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__message_needaction
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__message_needaction
+msgid "Action Needed"
+msgstr "Cần hành động"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__active
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__active
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__active
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__active
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__active
+msgid "Active"
+msgstr "Tích cực"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__activity_ids
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__activity_ids
+msgid "Activities"
+msgstr "Các hoạt động"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__activity_exception_decoration
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Trang trí ngoại lệ hoạt động"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__activity_state
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__activity_state
+msgid "Activity State"
+msgstr "Trạng thái hoạt động"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__activity_type_icon
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Biểu tượng loại hoạt động"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__approved_by
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__approved_by
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__approved_by
+msgid "Approved By"
+msgstr "Được chấp thuận bởi"
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_unit_search
+msgid "Archived"
+msgstr "Đã lưu trữ"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__message_attachment_count
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__message_attachment_count
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__message_attachment_count
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__message_attachment_count
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__message_attachment_count
+msgid "Attachment Count"
+msgstr "Số lượng tệp đính kèm"
+
+#. module: vitech_bds_project
+#: model:ir.actions.server,name:vitech_bds_project.ir_cron_auto_unlock_units_ir_actions_server
+msgid "Auto Unlock Units"
+msgstr "Tự động mở khóa đơn vị"
+
+#. module: vitech_bds_project
+#. odoo-javascript
+#: code:addons/vitech_bds_project/static/src/xml/vitech_real_estate_deposit_dashboard.xml:0
+#: model:ir.ui.menu,name:vitech_bds_project.menu_vitech_real_estate_deposit_dashboard
+#, python-format
+msgid "Báo cáo thống kê"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__unit_id
+msgid "Bảng hàng"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__can_deposit
+msgid "Can Deposit"
+msgstr "Đã chốt"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__can_lock
+msgid "Can Lock"
+msgstr "Có thể lock"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__can_open
+msgid "Can Open"
+msgstr "Có thể open"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__discount_sales_policy
+msgid "Chiết khấu CSBH"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_project__type__department
+msgid "Chung cư"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_deposit_form
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_invoice_form
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_locking_form
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_unit_form
+msgid "Chỉnh sửa mục"
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-javascript
+#: code:addons/vitech_bds_project/static/src/xml/vitech_real_estate_deposit_dashboard.xml:0
+#, python-format
+msgid "Chọn từ ngày"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_deposit__state__pending
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_invoice__state__pending
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_locking__state__pending
+msgid "Chờ duyệt"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model,name:vitech_bds_project.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_report_bds_filter
+msgid "Create Date"
+msgstr "Ngày tạo"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__create_uid
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__create_uid
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__create_uid
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__create_uid
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__create_uid
+msgid "Created by"
+msgstr "Tạo bởi"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__create_date
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__create_date
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__create_date
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__create_date
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__create_date
+msgid "Created on"
+msgstr "Tạo ngày"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__currency_id
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__currency_id
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__currency_id
+msgid "Currency"
+msgstr "Tiền tệ"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__customer_id
+msgid "Customer"
+msgstr "Khách hàng"
+
+#. module: vitech_bds_project
+#: model:ir.actions.act_window,name:vitech_bds_project.action_real_estate_settings
+#: model:ir.ui.menu,name:vitech_bds_project.menu_real_estate_settings
+msgid "Cài đặt"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.res_config_settings_view_estate_form
+msgid "Cài đặt lock căn"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.res_config_settings_view_estate_form
+msgid "Cài đặt lock căn - hủy lock căn"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__company_id
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__company_id
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__company_id
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__company_id
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__company_id
+msgid "Công ty"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__unit_ids
+msgid "Căn hộ"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.actions.act_window,name:vitech_bds_project.action_real_estate_deposit
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__deposit_ids
+#: model:ir.ui.menu,name:vitech_bds_project.deposit
+msgid "Cọc căn"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model,name:vitech_bds_project.model_vitech_real_estate_deposit
+msgid "Cọc căn "
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__display_name
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit_statistics__display_name
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__display_name
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__display_name
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__display_name
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__navigable_area
+msgid "Diện tích thông thủy (m2)"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__wall_center_area
+msgid "Diện tích tim tường (m2)"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__construction_area
+msgid "Diện tích xây dựng (m2)"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__actual_land_use_area
+msgid "Diện tích Đất sử  dụng trên thực tế"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__land_area_on_red_book
+msgid "Diện tích Đất trên Sổ đỏ"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__land_area
+msgid "Diện tích đất (m2)"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_deposit_tree
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_invoice_tree
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_locking_tree
+msgid "Duyệt bởi"
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-javascript
+#: code:addons/vitech_bds_project/static/src/views/list_view_project/list_renderer.xml:0
+#, python-format
+msgid "DỰ ÁN NỔI BẬT"
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-javascript
+#: code:addons/vitech_bds_project/static/src/table_renderer/table_renderer.xml:0
+#: code:addons/vitech_bds_project/static/src/xml/vitech_real_estate_deposit_dashboard.xml:0
+#: model:ir.actions.act_window,name:vitech_bds_project.action_real_estate_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__project_id
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit_statistics__project_id
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__project_id
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__project_id
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__project_id
+#: model:ir.ui.menu,name:vitech_bds_project.project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_project_search
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_unit_search
+#, python-format
+msgid "Dự án"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.ui.menu,name:vitech_bds_project.menu_root
+msgid "Dự án BĐS"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model,name:vitech_bds_project.model_vitech_real_estate_project
+msgid "Dự án bất động sản"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_res_users__favorite_project_ids
+msgid "Favorite Project"
+msgstr "Dự án yêu thích"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__favorite_user_ids
+msgid "Favorite User"
+msgstr "Người dùng yêu thích"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__message_follower_ids
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__message_follower_ids
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__message_follower_ids
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__message_follower_ids
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__message_follower_ids
+msgid "Followers"
+msgstr "Người theo dõi"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__message_partner_ids
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__message_partner_ids
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__message_partner_ids
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__message_partner_ids
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__message_partner_ids
+msgid "Người theo dõi (Đối tác)"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_locking__activity_type_icon
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_project__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__price
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__price
+msgid "Giá"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__selling_price_include_vat
+msgid "Giá bán bao gồm VAT"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__selling_price_include_vat_and_maintenance_costs
+msgid "Giá bán bao gồm VAT & KPBT"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__selling_price_include_vat_deducting_sales_policy
+msgid "Giá bán bao gồm VAT sau khi trừ KPBT"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__selling_price_before_vat
+msgid "Giá bán trước VAT"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__selling_price_before_vat_and_maintenance_costs
+msgid "Giá bán trước VAT & KPBT"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__selling_price_before_vat_deducting_sales_policy
+msgid "Giá bán trước VAT sau khi trừ KPBT"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_project_search
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_unit_search
+msgid "Group By"
+msgstr "Nhóm"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__has_message
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__has_message
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__has_message
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__has_message
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__has_message
+msgid "Has Message"
+msgstr "Có tin nhắn"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__estimated_commission
+msgid "Hoa hồng dự kiến"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_project_search
+msgid "Hà Nội"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.actions.act_window,name:vitech_bds_project.action_real_estate_invoice
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__invoice_ids
+#: model:ir.ui.menu,name:vitech_bds_project.invoice
+msgid "Hóa đơn"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__direction
+msgid "Hướng"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_unit__direction__northwest
+msgid "Hướng Tây Bắc"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_unit__direction__southwest
+msgid "Hướng Tây Nam"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_unit__direction__north
+msgid "Hướng chính Bắc"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_unit__direction__south
+msgid "Hướng chính Nam "
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_unit__direction__west
+msgid "Hướng chính Tây"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_unit__direction__east
+msgid "Hướng chính Đông"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_unit__direction__northeast
+msgid "Hướng Đông Bắc"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_unit__direction__southeast
+msgid "Hướng Đông Nam."
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_project_search
+msgid "Hải Phòng"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__lock_expired
+msgid "Hết hạn lock lúc"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_locking_tree
+msgid "Hết hạn lúc"
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-javascript
+#: code:addons/vitech_bds_project/static/src/views/list_view_unit/filter_price_dialog.xml:0
+#, python-format
+msgid "Hủy"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__id
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit_statistics__id
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__id
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__id
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__id
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__id
+msgid "ID"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__activity_exception_icon
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_locking__activity_exception_icon
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_project__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Biểu tượng để chỉ ra hoạt động ngoại lệ."
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_deposit__message_needaction
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_invoice__message_needaction
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_locking__message_needaction
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_project__message_needaction
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_unit__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Nếu được chọn, bạn sẽ cần chú ý đến tin nhắn mới."
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_deposit__message_has_error
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_deposit__message_has_sms_error
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_invoice__message_has_error
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_invoice__message_has_sms_error
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_locking__message_has_error
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_locking__message_has_sms_error
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_project__message_has_error
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_project__message_has_sms_error
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_unit__message_has_error
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_unit__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Nếu được chọn, một số tin nhắn sẽ có lỗi gửi."
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__is_department
+msgid "Là Bộ phận"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__is_favorite
+msgid "Is Favorite"
+msgstr "Là yêu thích"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__message_is_follower
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__message_is_follower
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__message_is_follower
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__message_is_follower
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__message_is_follower
+msgid "Is Follower"
+msgstr "Là Người Theo Dõi"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__is_readonly
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__is_readonly
+msgid "Is Readonly"
+msgstr "Chỉ để đọc"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__is_residential
+msgid "Is Residential"
+msgstr "Là khu dân cư"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__customer_id
+msgid "Khách hàng"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__customer_id
+msgid "Khách hàng "
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__write_uid
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__write_uid
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__write_uid
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__write_uid
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__write_uid
+msgid "Last Updated by"
+msgstr "Cập nhật lần cuối bởi"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__write_date
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__write_date
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__write_date
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__write_date
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__write_date
+msgid "Last Updated on"
+msgstr "Cập nhật lần cuối vào"
+
+#. module: vitech_bds_project
+#: model:ir.actions.act_window,name:vitech_bds_project.action_real_estate_locking
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__lock_ids
+#: model:ir.ui.menu,name:vitech_bds_project.locking
+msgid "Lock căn"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model,name:vitech_bds_project.model_vitech_real_estate_locking
+msgid "Lock căn "
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__type
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_project_search
+msgid "Loại hình"
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-javascript
+#: code:addons/vitech_bds_project/static/src/views/list_view_unit/filter_price_dialog.xml:0
+#, python-format
+msgid "Lọc"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__message_has_error
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__message_has_error
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__message_has_error
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__message_has_error
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__message_has_error
+msgid "Message Delivery error"
+msgstr "Lỗi gửi tin nhắn"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__message_ids
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__message_ids
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__message_ids
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__message_ids
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__message_ids
+msgid "Messages"
+msgstr "Tin nhắn"
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_project_search
+msgid "Miền Bắc"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_project_search
+msgid "Miền Nam"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_project_search
+msgid "Miền Trung"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__my_activity_date_deadline
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Hạn chót hoạt động của tôi"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__unit_code
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__unit_code
+msgid "Mã Unit"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__unit_code
+msgid "Mã bảng hàng"
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-python
+#: code:addons/vitech_bds_project/models/real_estate_unit.py:0
+#: code:addons/vitech_bds_project/models/real_estate_unit.py:0
+#: code:addons/vitech_bds_project/models/real_estate_unit.py:0
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__code
+#, python-format
+msgid "Mã căn"
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-python
+#: code:addons/vitech_bds_project/models/real_estate_deposit.py:0
+#: code:addons/vitech_bds_project/models/real_estate_deposit.py:0
+#: code:addons/vitech_bds_project/models/real_estate_deposit.py:0
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__code
+#, python-format
+msgid "Mã cọc căn"
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-python
+#: code:addons/vitech_bds_project/models/real_estate_project.py:0
+#: code:addons/vitech_bds_project/models/real_estate_project.py:0
+#: code:addons/vitech_bds_project/models/real_estate_project.py:0
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__code
+#, python-format
+msgid "Mã dự án"
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-python
+#: code:addons/vitech_bds_project/models/real_estate_invoice.py:0
+#: code:addons/vitech_bds_project/models/real_estate_invoice.py:0
+#: code:addons/vitech_bds_project/models/real_estate_invoice.py:0
+#: code:addons/vitech_bds_project/models/real_estate_invoice.py:0
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__code
+#, python-format
+msgid "Mã hóa đơn"
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-python
+#: code:addons/vitech_bds_project/models/real_estate_locking.py:0
+#: code:addons/vitech_bds_project/models/real_estate_locking.py:0
+#: code:addons/vitech_bds_project/models/real_estate_locking.py:0
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__code
+#, python-format
+msgid "Mã lock căn"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_unit_form
+msgid "Mở căn"
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-javascript
+#: code:addons/vitech_bds_project/static/src/views/list_view_project/list_renderer.xml:0
+#, python-format
+msgid "NHÓM"
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-python
+#: code:addons/vitech_bds_project/models/real_estate_deposit.py:0
+#: code:addons/vitech_bds_project/models/real_estate_locking.py:0
+#: code:addons/vitech_bds_project/models/real_estate_project.py:0
+#: code:addons/vitech_bds_project/models/real_estate_unit.py:0
+#, python-format
+msgid "New"
+msgstr "Mới"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__activity_date_deadline
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Hạn chót cho hoạt động tiếp theo"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__activity_summary
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__activity_summary
+msgid "Next Activity Summary"
+msgstr "Tóm tắt hoạt động tiếp theo"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__activity_type_id
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__activity_type_id
+msgid "Next Activity Type"
+msgstr "Loại hoạt động tiếp theo"
+
+#. module: vitech_bds_project
+#. odoo-javascript
+#: code:addons/vitech_bds_project/static/src/table_renderer/table_renderer.xml:0
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit_statistics__date
+#, python-format
+msgid "Ngày"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__lock_by
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__lock_user
+msgid "Người lock căn"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__invoiced_by
+msgid "Người lập hóa đơn"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_project__type__project_house
+msgid "Nhà dự án"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_project__type__residential_house
+msgid "Nhà thổ cư"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_project_search
+msgid "Nhóm theo"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__message_needaction_counter
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__message_needaction_counter
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__message_needaction_counter
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__message_needaction_counter
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Số lượng hành động"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__message_has_error_counter
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__message_has_error_counter
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__message_has_error_counter
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__message_has_error_counter
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__message_has_error_counter
+msgid "Number of errors"
+msgstr "Số lỗi"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_deposit__message_needaction_counter
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_invoice__message_needaction_counter
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_locking__message_needaction_counter
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_project__message_needaction_counter
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_unit__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Số lượng tin nhắn cần hành động"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_deposit__message_has_error_counter
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_invoice__message_has_error_counter
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_locking__message_has_error_counter
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_project__message_has_error_counter
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_unit__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Số lượng tin nhắn có lỗi gửi"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__furniture_handover
+msgid "Nội thất bàn giao"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.actions.act_window,help:vitech_bds_project.action_real_estate_unit
+msgid ""
+"Odoo giúp bạn dễ dàng theo dõi mọi hoạt động liên quan đến các đơn vị bất "
+"động sản."
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.actions.act_window,help:vitech_bds_project.action_real_estate_project
+msgid ""
+"Odoo giúp bạn dễ dàng theo dõi mọi hoạt động liên quan đến dự án bất động "
+"sản."
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-python
+#: code:addons/vitech_bds_project/models/real_estate_project.py:0
+#, python-format
+msgid "Operation not supported"
+msgstr "Hoạt động không được hỗ trợ"
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_deposit_form
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_invoice_form
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_locking_form
+msgid "Phê duyệt"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__ward_id
+msgid "Phường/Xã"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_partner_product_graph
+msgid "Project Dashboard"
+msgstr "Bảng điều khiển dự án"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__district_id
+msgid "Quận/Huyện"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_project_search
+msgid "Quận/huyện"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_report_bds_filter
+msgid "Report"
+msgstr "Báo cáo"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__activity_user_id
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__activity_user_id
+msgid "Responsible User"
+msgstr "Người dùng có trách nhiệm"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__message_has_sms_error
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__message_has_sms_error
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__message_has_sms_error
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__message_has_sms_error
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Lỗi gửi tin nhắn SMS"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_locking__activity_state
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_project__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Trạng thái dựa trên hoạt động\n"
+"Quá hạn: Ngày đến hạn đã qua\n"
+"Hôm nay: Ngày hoạt động là hôm nay\n"
+"Đã lên kế hoạch: Hoạt động trong tương lai."
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__lock_count
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__lock_count
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__lock_count
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__lock_count
+msgid "Số Lock"
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-javascript
+#: code:addons/vitech_bds_project/static/src/table_renderer/table_renderer.xml:0
+#, python-format
+msgid "Số căn bị từ chối"
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-javascript
+#: code:addons/vitech_bds_project/static/src/table_renderer/table_renderer.xml:0
+#, python-format
+msgid "Số căn chờ duyệt"
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-javascript
+#: code:addons/vitech_bds_project/static/src/table_renderer/table_renderer.xml:0
+#, python-format
+msgid "Số căn đã cọc"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__invoice_count
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__invoice_count
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__invoice_count
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__invoice_count
+msgid "Số hóa đơn"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit_statistics__rejected_count
+msgid "Số lượng căn bị từ chối"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit_statistics__pending_count
+msgid "Số lượng căn chờ duyệt"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit_statistics__approved_count
+msgid "Số lượng căn đã cọc"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__deposit_count
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__deposit_count
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__deposit_count
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__deposit_count
+msgid "Số lượng cọc"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__unit_count
+msgid "Số lượng unit"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__home_number
+msgid "Số nhà"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__number_of_bedrooms
+msgid "Số phòng ngủ"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__number_of_floors
+msgid "Số tầng cao"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_res_config_settings__number_unit_locking
+msgid "Số unit khóa cùng lúc bởi 1 sale"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_project_search
+msgid "TP.Hồ Chí Minh"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.actions.act_window,help:vitech_bds_project.action_real_estate_invoice
+msgid "Theo dõi mọi hoạt động hóa đơn."
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.actions.act_window,help:vitech_bds_project.action_real_estate_deposit
+#: model_terms:ir.actions.act_window,help:vitech_bds_project.action_real_estate_locking
+msgid "Theo dõi mọi hoạt động lock căn."
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-javascript
+#: code:addons/vitech_bds_project/static/src/xml/vitech_real_estate_deposit_dashboard.xml:0
+#: model:ir.actions.act_window,name:vitech_bds_project.action_vitech_real_estate_deposit_statistics
+#: model:ir.actions.client,name:vitech_bds_project.action_vitech_real_estate_deposit_dashboard
+#: model:ir.model,name:vitech_bds_project.model_vitech_real_estate_deposit_statistics
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_vitech_real_estate_deposit_statistics_tree
+#, python-format
+msgid "Thống kê cọc căn hộ"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__expired_time
+msgid "Thời gian hết hạn lock căn"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__unlocking_duration
+msgid "Thời gian lock căn (phút)"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__price
+msgid "Tiền cọc"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__unit_building
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__unit_building
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__unit_building
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__building
+msgid "Toà nhà"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__state
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__state
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__state
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__state
+msgid "Trạng thái"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_locking__activity_exception_decoration
+#: model:ir.model.fields,help:vitech_bds_project.field_vitech_real_estate_project__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__name
+msgid "Tên"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit_statistics__project_name
+msgid "Tên Dự án"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__unit_name
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__unit_name
+msgid "Tên Unit"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__unit_name
+msgid "Tên bảng hàng"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__name
+msgid "Tên dự án"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__automatic_unlocking
+msgid "Tư động lock căn và Hủy lock căn"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_unit_form
+msgid "Tạo hóa đơn"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.actions.act_window,help:vitech_bds_project.action_real_estate_project
+msgid "Tạo mới một dự án bất động sản"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.actions.act_window,help:vitech_bds_project.action_real_estate_unit
+msgid "Tạo mới một đơn vị bất động sản"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__attachment_ids
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_invoice__attachment_ids
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__attachment_ids
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__attachment_ids
+msgid "Tệp đính kèm"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__province_id
+msgid "Tỉnh/Thành"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_project_search
+msgid "Tỉnh/thành"
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-javascript
+#: code:addons/vitech_bds_project/static/src/views/list_view_unit/filter_price_dialog.xml:0
+#, python-format
+msgid "Tối thiểu"
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-javascript
+#: code:addons/vitech_bds_project/static/src/views/list_view_unit/filter_price_dialog.xml:0
+#, python-format
+msgid "Tối đa"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_deposit__state__rejected
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_invoice__state__rejected
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_locking__state__rejected
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_deposit_form
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_invoice_form
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_locking_form
+msgid "Từ chối"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.actions.act_window,name:vitech_bds_project.action_real_estate_unit
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_deposit__unit_id
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_locking__unit_id
+#: model:ir.ui.menu,name:vitech_bds_project.unit
+msgid "Unit"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_unit_search
+msgid "Units"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model,name:vitech_bds_project.model_vitech_real_estate_invoice
+msgid "Vitech Real Estate Invoice"
+msgstr "Hóa đơn bất động sản Vitech"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__region_id
+msgid "Vùng miền"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_project_search
+msgid "Vùng/miền"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_unit__state__locking_request
+msgid "Yêu cầu Lock căn"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_deposit_tree
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_invoice_tree
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_locking_tree
+msgid "Yêu cầu bởi"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_unit__state__deposit_request
+msgid "Yêu cầu cọc"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_unit_form
+msgid "Yêu cầu cọc căn"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_unit_form
+msgid "Yêu cầu lock căn"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_unit__state__request_purchase
+msgid "Yêu cầu lập hóa đơn"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_project_search
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_project_tree
+msgid "Yêu thích"
+msgstr ""
+
+#. module: vitech_bds_project
+#. odoo-javascript
+#: code:addons/vitech_bds_project/static/src/table_renderer/table_renderer.xml:0
+#: code:addons/vitech_bds_project/static/src/table_renderer/table_renderer.xml:0
+#: code:addons/vitech_bds_project/static/src/table_renderer/table_renderer.xml:0
+#, python-format
+msgid "căn"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.view_real_estate_deposit_form
+msgid "options=\"{'accepted_file_extensions': 'image/*'}\"/&gt;"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model,name:vitech_bds_project.model_res_users
+msgid "real estate employee"
+msgstr "nhân viên bất động sản"
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_unit__state__open
+msgid "Đang mở"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model_terms:ir.ui.view,arch_db:vitech_bds_project.vitech_real_estate_project_search
+msgid "Đà Nẵng"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_unit__state__purchased
+msgid "Đã chốt"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_unit__state__deposited
+msgid "Đã cọc"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_deposit__state__approved
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_invoice__state__approved
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_locking__state__approved
+msgid "Đã duyệt"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_locking__state__expired
+msgid "Đã hết hạn"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields.selection,name:vitech_bds_project.selection__vitech_real_estate_unit__state__locked
+msgid "Đã lock"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__selling_price
+msgid "Đơn giá bán đất"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__selling_price_residential
+msgid "Đơn giá chào bán"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__construction_price
+msgid "Đơn giá xây dựng"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model,name:vitech_bds_project.model_vitech_real_estate_unit
+msgid "Đơn vị bất động sản"
+msgstr ""
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_project__permanent_address
+msgid "Địa chỉ"
+msgstr ""
+
+
+#. module: vitech_bds_project
+#: model:ir.model.fields,field_description:vitech_bds_project.field_vitech_real_estate_unit__address_residential
+msgid "Địa chỉ (Tỉnh/TP, Quận/Huyện,...)"
+msgstr ""

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<data>
+  <record id="seq_real_estate_unit" model="ir.sequence">
+    <field name="name">Real Estate Unit Sequence</field>
+    <field name="code">vitech.real.estate.unit.code</field>
+    <field name="prefix">UNIT.BDS.</field>
+    <field name="padding">6</field>
+    <field name="company_id" eval="False"/>
+  </record>
+</data>

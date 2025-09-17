@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+  <data>
+    <record id="action_vitech_sales_project_report_dbs" model="ir.actions.client">
+      <field name="name">Thống kê dự án bán hàng</field>
+      <field name="tag">vitech.sale_project_report_dbs</field>
+    </record>
+    <menuitem name="Thống kê dự án bán hàng" id="menu_vitech_sales_project_report_dbs"
+              parent="vitech_bds_project.report" action="action_vitech_sales_project_report_dbs"
+              groups="vitech_real_estate_core.real_estate_group_sale"/>
+    <record id="action_vitech_sales_report_dbs" model="ir.actions.client">
+      <field name="name">Báo cáo nhân viên</field>
+      <field name="tag">vitech.sale_report_dbs</field>
+    </record>
+    <menuitem name="Báo cáo nhân viên Sale" id="menu_vitech_sales_report_dbs"
+              parent="vitech_real_estate_employee.menu_root" action="action_vitech_sales_report_dbs"
+              groups="vitech_real_estate_core.real_estate_group_sale_director"/>
+    <record id="action_vitech_sales_branch_report_dbs" model="ir.actions.client">
+      <field name="name">Báo cáo chi nhánh</field>
+      <field name="tag">vitech.sale_branch_report_dbs</field>
+    </record>
+    <menuitem name="Báo cáo chi nhánh" id="menu_vitech_sales_branch_report_dbs"
+              parent="vitech_bds_project.report" action="action_vitech_sales_branch_report_dbs"
+              groups="vitech_real_estate_core.real_estate_group_general"/>
+  </data>
+</odoo>

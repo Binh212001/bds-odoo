@@ -1,0 +1,47 @@
+<!-- vitex_bds_contact_dashboard_views.xml -->
+<odoo>
+    <!-- Menu item -->
+
+
+    <!-- Action -->
+    <record id="action_partner_dashboard" model="ir.actions.act_window">
+        <field name="name">Partner Dashboard</field>
+        <field name="res_model">partner.dashboard</field>
+        <field name="view_mode">tree,graph</field>
+    </record>
+
+    <!-- Tree View -->
+    <record id="view_partner_dashboard_tree" model="ir.ui.view">
+        <field name="name">partner.dashboard.tree</field>
+        <field name="model">partner.dashboard</field>
+        <field name="arch" type="xml">
+            <tree string="Báo cáo Sale" create="0">
+                <field name="user_id" string="Tên Nhân Viên" widget="many2one_avatar_user"/>
+                <field name="total_contacts" string="Tổng Contact"/>
+                <field name="new_contacts" string="Mới"/>
+                <field name="not_finalized_contacts" string="Chưa Chốt"/>
+                <field name="finalized_contacts" string="Đã Chốt"/>
+            </tree>
+        </field>
+    </record>
+
+
+    <record id="view_partner_product_graph" model="ir.ui.view">
+        <field name="name">partner.contact.graph</field>
+        <field name="model">partner.dashboard</field>
+        <field name="arch" type="xml">
+            <graph string="Partner Dashboard" type="line" sample="1">
+                <field name="user_id"/>
+                <field name="total_contacts"/>
+                <field name="new_contacts"/>
+                <field name="not_finalized_contacts"/>
+                <field name="finalized_contacts"/>
+            </graph>
+        </field>
+    </record>
+
+<!--    <menuitem id="menu_partner_dashboard" name="Báo cáo thống kê" parent="contacts.menu_contacts" sequence="10" action="action_partner_dashboard"-->
+<!--    groups="vitech_real_estate_core.real_estate_group_marketing"/>-->
+
+
+</odoo>

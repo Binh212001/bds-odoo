@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates>
+  <t t-name="vitech_real_estate_employee.EstatesCard">
+    <div class="col-12  col-lg-6 p-2 ">
+      <div class="card p-2 border" t-on-click="()=>this.openProject(this.props.estate)">
+        <div class="card-image position-relative card-image"
+             t-attf-style="background-image: url(data:image/${this.props.estate.images[0]?.type};base64,${this.props.estate.images[0]?.datas}); background-size: cover;">
+          <span class="like position-absolute  p-2 bg-white rounded-circle">
+            <i class="fa fa-heart text-danger"></i>
+          </span>
+          <span class="price position-absolute  p-2">
+            <t t-out="props.estate.price"></t>
+          </span>
+        </div>
+        <h4 class="fw-bolder" t-out="props.estate.unit_name"></h4>
+        <p class="desc">
+          <i class="fa fa-star text-warning"></i>
+          <span>0.0</span>
+          <i class="fa-solid fa-location-dot" style="color: orange"></i>
+            <span t-out="props.estate.address_residential"></span>
+        </p>
+      </div>
+    </div>
+  </t>
+</templates>

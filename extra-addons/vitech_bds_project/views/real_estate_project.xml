@@ -1,0 +1,240 @@
+<odoo>
+  <data>
+    <!-- explicit list view definition -->
+    <record model="ir.ui.view" id="vitech_real_estate_project_tree">
+      <field name="name">vitech_real_estate_project_list</field>
+      <field name="model">vitech.real.estate.project</field>
+      <field name="arch" type="xml">
+        <tree js_class="list_for_project">
+          <field name="code"/>
+          <field name="name"/>
+          <field name="type"/>
+          <field name="permanent_address" class="column-mobile-hidden"/>
+          <field name="unit_count" class="column-mobile-hidden"/>
+          <field name="company_id" groups="base.group_multi_company" class="column-mobile-hidden"/>
+          <field class="pe-1 column-mobile-hidden" name="is_favorite" string="Yêu thích" nolabel="1"/>
+        </tree>
+      </field>
+    </record>
+    <record id="vitech_bds_project.view_real_estate_project_form" model="ir.ui.view">
+      <field name="name">view_real_estate_project_form</field>
+      <field name="model">vitech.real.estate.project</field>
+      <field name="priority" eval="5"/>
+      <field name="arch" type="xml">
+        <form>
+          <sheet>
+            <div class="oe_button_box" name="button_box">
+              <button name="action_open_unit" type="object" class="oe_stat_button" icon="fa-building">
+                <div class="o_stat_info">
+                  <field name="unit_count" class="o_stat_value"/>
+                  <span class="o_stat_text">Units</span>
+                </div>
+              </button>
+            </div>
+            <group>
+              <group>
+                <field name="company_id" invisible="1" class="border p-2 rounded-3" groups="base.group_multi_company"/>
+                <field name="code" class="border p-2 rounded-3"/>
+                <field name="is_readonly" class="border p-2 rounded-3" invisible="1" />
+                <field name="permanent_address" class="border p-2 rounded-3"/>
+                <field name="province_id" class="border p-2 rounded-3" options='{"no_open": True, "no_create": True}'
+                       readonly='is_readonly'/>
+                <field name="district_id" class="border p-2 rounded-3" options='{"no_open": True, "no_create": True}'
+                       readonly='is_readonly'/>
+                <field name="ward_id" class="border p-2 rounded-3" options='{"no_open": True, "no_create": True}'
+                       readonly='is_readonly'/>
+                <field name="home_number" class="border p-2 rounded-3" readonly='is_readonly'/>
+              </group>
+              <group>
+                <field name="name" class="border p-2 rounded-3" readonly='is_readonly'/>
+                <field name="type" class="border p-2 rounded-3" readonly='is_readonly'/>
+  <!--              <field name="setting_locking" readonly='is_readonly'/>-->\
+  <!--              <field name="automatic_unlocking" groups="vitech_real_estate_core.real_estate_group_admin" />-->
+  <!--              <field name="unlocking_duration" groups="vitech_real_estate_core.real_estate_group_admin"/>-->
+                <field name="automatic_unlocking" readonly='is_readonly'/>
+                <field name="unlocking_duration" class="border p-2 rounded-3" readonly='is_readonly'/>
+                <field name="active" invisible="1" />
+                <field name="attachment_ids" widget="many2many_image_preview"
+                     options="{'accepted_file_extensions': 'image/*,application/pdf,video/*,application/javascript,
+                    application/json,
+                    text/css,
+                    text/html,
+                    text/plain,'}" readonly="is_readonly"/>
+              </group>
+<!--              <field name="company_id" invisible="1" groups="base.group_multi_company"/>-->
+<!--              <field name="code" class="border"/>-->
+<!--              <field name="is_readonly" class="border" invisible="1" />-->
+<!--              <field name="name" class="border" readonly='is_readonly'/>-->
+<!--              <field name="type" class="border" readonly='is_readonly'/>-->
+<!--              <field name="permanent_address" class="border"/>-->
+<!--              <field name="province_id" class="border" options='{"no_open": True, "no_create": True}'-->
+<!--                     readonly='is_readonly'/>-->
+<!--              <field name="district_id" class="border" options='{"no_open": True, "no_create": True}'-->
+<!--                     readonly='is_readonly'/>-->
+<!--              <field name="ward_id" class="border" options='{"no_open": True, "no_create": True}'-->
+<!--                     readonly='is_readonly'/>-->
+<!--              <field name="home_number" class="border" readonly='is_readonly'/>-->
+<!--&lt;!&ndash;              <field name="setting_locking" readonly='is_readonly'/>&ndash;&gt;\-->
+<!--&lt;!&ndash;              <field name="automatic_unlocking" groups="vitech_real_estate_core.real_estate_group_admin" />&ndash;&gt;-->
+<!--&lt;!&ndash;              <field name="unlocking_duration" groups="vitech_real_estate_core.real_estate_group_admin"/>&ndash;&gt;-->
+<!--              <field name="automatic_unlocking" readonly='is_readonly'/>-->
+<!--              <field name="unlocking_duration" class="border" readonly='is_readonly'/>-->
+<!--              <field name="active" invisible="1"/>-->
+              <!--              <field name="setting_locking" readonly='is_readonly'/>-->\
+              <field name="attachment_ids" widget="many2many_image_preview"
+                     options="{'accepted_file_extensions': 'image/*,application/pdf,video/*,application/javascript,
+                    application/json,
+                    text/css,
+                    text/html,
+                    text/plain,'}" readonly="is_readonly"/>
+            </group>
+            <div class="oe_chatter">
+              <field name="activity_ids"/>
+              <field name="message_ids" options="{'hide_attachment': True}"/>
+            </div>
+          </sheet>
+        </form>
+      </field>
+    </record>
+    <record id="view_real_estate_project_search" model="ir.ui.view">
+      <field name="name">real_estate_project_search</field>
+      <field name="model">vitech.real.estate.project</field>
+      <field name="arch" type="xml">
+        <search string="Dự án">
+          <field name="name"/>
+          <field name="code"/>
+          <field name="code"/>
+          <field name="province_id"/>
+          <field name="district_id"/>
+          <field name="ward_id"/>
+          <separator/>
+          <group expand="1" string="Group By">
+            <filter string="Loại hình" name="group_by_type" context="{'group_by':'type'}"/>
+          </group>
+        </search>
+      </field>
+    </record>
+
+    <!-- explicit search view definition -->
+    <record id="vitech_real_estate_project_search" model="ir.ui.view">
+      <field name="name">vitech_real_estate_project_search</field>
+      <field name="model">vitech.real.estate.project</field>
+      <field name="arch" type="xml">
+        <search>
+          <field name="name"/>
+          <field name="code"/>
+          <separator/>
+          <filter name="filter_hanoi" string="Hà Nội" domain="[('province_id.code', '=', '01')]"/>
+          <filter name="filter_hcm" string="TP.Hồ Chí Minh" domain="[('province_id.code', '=', '79')]"/>
+          <filter name="filter_haiphong" string="Hải Phòng" domain="[('province_id.code', '=', '31')]"/>
+          <filter name="filter_danang" string="Đà Nẵng" domain="[('province_id.code', '=', '48')]"/>
+          <separator/>
+          <filter name="filter_north_region" string="Miền Bắc" domain="[('region_id.code', '=', '01')]"/>
+          <filter name="filter_middle_region" string="Miền Trung" domain="[('region_id.code', '=', '02')]"/>
+          <filter name="filter_south_region" string="Miền Nam" domain="[('region_id.code', '=', '03')]"/>
+          <separator/>
+          <filter name="favorite_project" string="Yêu thích" domain="[('is_favorite', '=', True)]"/>
+          <group expand="0" name="group_by" string="Nhóm theo">
+            <filter
+                name="group_by_regions"
+                string="Vùng/miền"
+                domain="[]"
+                context="{'group_by': 'region_id'}"
+            />
+            <separator/>
+
+            <filter
+                name="group_by_provinces"
+                string="Tỉnh/thành"
+                domain="[]"
+                context="{'group_by': 'province_id'}"
+            />
+            <separator/>
+
+            <filter
+                name="group_by_districts"
+                string="Quận/huyện"
+                domain="[]"
+                context="{'group_by': 'district_id'}"
+            />
+
+          </group>
+        </search>
+      </field>
+    </record>
+
+<!--    <record id="vitech_real_estate_project_kanban" model="ir.ui.view">-->
+<!--      <field name="name">view_real_estate_project_kanban</field>-->
+<!--      <field name="model">vitech.real.estate.project</field>-->
+<!--      <field name="arch" type="xml">-->
+<!--        <kanban class="o_kanban_mobile">-->
+<!--          <field name="name"/>-->
+<!--          <field name="code"/>-->
+<!--          <field name="type"/>-->
+<!--          <field name="unit_ids"/>-->
+<!--          <field name="permanent_address"/>-->
+<!--          <field name="region_id"/>-->
+<!--          <field name="province_id"/>-->
+<!--          <field name="district_id"/>-->
+<!--          <field name="ward_id"/>-->
+<!--          <field name="home_number"/>-->
+<!--          <field name="is_readonly"/>-->
+<!--          <field name="unit_count"/>-->
+<!--          <field name="company_id"/>-->
+<!--          <field name="is_favorite"/>-->
+<!--          <field name="is_favorite"/>-->
+<!--          <field name="is_favorite"/>-->
+<!--          <field name="is_favorite"/>-->
+<!--          <field name="automatic_unlocking"/>-->
+<!--          <field name="unlocking_duration"/>-->
+<!--          <field name="active"/>-->
+<!--          <field name="attachment_ids"/>-->
+<!--          <templates>-->
+<!--            <t t-name="kanban-box">-->
+<!--              <div t-attf-class="oe_kanban_global_click">-->
+<!--                <div class="col">-->
+<!--                  <div class="row">-->
+
+<!--                  </div>-->
+<!--                  <div class="col-4 text-end">-->
+<!--                    <field name=""/>-->
+<!--                  </div>-->
+<!--                </div>-->
+<!--                <div>-->
+<!--                  <strong>Type:</strong>-->
+<!--                  <t t-out="record.account_type.value"/>-->
+<!--                </div>-->
+<!--              </div>-->
+<!--            </t>-->
+<!--          </templates>-->
+<!--        </kanban>-->
+<!--      </field>-->
+<!--    </record>-->
+
+    <!-- actions opening views on models -->
+    <record id="action_real_estate_project" model="ir.actions.act_window">
+      <field name="name">Dự án</field>
+      <field name="type">ir.actions.act_window</field>
+      <field name="res_model">vitech.real.estate.project</field>
+      <field name="domain">[]</field>
+      <field name="view_mode">tree,form</field>
+      <field name="context">{'view_id': 'action_real_estate_project'}</field>
+      <field name="view_ids" eval="[(5, 0, 0),
+                                       (0, 0, {'view_mode': 'tree', 'view_id': ref('vitech_real_estate_project_tree')}),
+                                       (0, 0, {'view_mode': 'form', 'view_id': ref('vitech_bds_project.view_real_estate_project_form')}),
+                                       ]"/>
+      <field name="search_view_id" ref="vitech_real_estate_project_search"/>
+
+      <field name="help" type="html">
+        <p class="o_view_nocontent_smiling_face">
+          Tạo mới một dự án bất động sản
+        </p>
+        <p>
+          Odoo giúp bạn dễ dàng theo dõi mọi hoạt động liên quan đến dự án bất động sản.
+        </p>
+      </field>
+    </record>
+
+
+  </data>
+</odoo>

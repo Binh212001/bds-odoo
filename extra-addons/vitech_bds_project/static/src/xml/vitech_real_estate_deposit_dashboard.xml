@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+    <t t-name="vitech.VitechRealEstateDepositDashboard" owl="1">
+        <div class="vh-100 overflow-y-auto bg-muted">
+            <div class="col m-md-3 m-1">
+                <div class="row">
+                    <div class="col m-md-0 p-md-0">
+                         <div class="shadow-sm border mx-md-4 m-2 p-4 bg-white border rounded-3 ">
+                             <div class="row align-items-center justify-content-between">
+                                 <h1 class="col-md-6 text-primary fw-bold text-black">
+                                     Báo cáo thống kê
+                                 </h1>
+                                 <div class="col-md-6">
+                                    <input type="text" class="date-input" t-ref="fromdatepicker" t-model="state.fromDate" placeholder="Chọn từ ngày"/>
+                                 </div>
+<!--                                         <div class="row col m-2 p-2">-->
+<!--                                             <input type="text" class="date-input" t-ref="todatepicker" t-model="state.toDate" placeholder="Chọn đến ngày"/>-->
+<!--                                         </div>-->
+<!--                                 <div class="row col-lg-1 m-2 p-2">-->
+<!--                                     <button class="btn btn-success" t-on-click="onClickChange">Lọc</button>-->
+<!--                                 </div>-->
+                             </div>
+                         </div>
+                    </div>
+                </div>
+<!--                    </div>-->
+<!--                    <div class="row">-->
+<!--                        <KpiCard name="'Quotations'" value="12" percentage="6"/>-->
+<!--                        <KpiCard name="'Orders'" value="32" percentage="54"/>-->
+<!--                        <KpiCard name="'Revenues'" value="'82.5K'" percentage="-84"/>-->
+<!--                        <KpiCard name="'Avenger Oder'" value="'12K'" percentage="67"/>-->
+<!--                    </div>-->
+                <div class="row">
+                        <div class="col m-md-0 p-md-0">
+                             <div class="shadow-sm border m-1 m-md-2 p-md-4 p-1 bg-white border rounded-3">
+                                 <div class="d-flex align-items-center justify-content-center">
+                                     <h1 class="text-primary fw-bold text-black">
+                                         Thống kê cọc căn hộ
+                                     </h1>
+<!--                                     <div class="px-3 py-1 bg-primary cursor-pointer">-->
+<!--                                         <span class="fa fa-arrow-right text-white"/>-->
+<!--                                     </div>-->
+                                 </div>
+                                 <ChartRenderer type="'bar'" col="'approved_count'" title="'Thống kê cọc căn hộ'"/>
+                             </div>
+                        </div>
+                </div>
+                <div class="row mb-5 pb-5">
+                    <div class="col m-md-0 p-md-0 mb-sm-5">
+                         <div class="shadow-sm border m-1 m-md-2 p-md-4 p-1 bg-white border rounded-3 mb-sm-3">
+                             <div class="d-flex align-items-center justify-content-center">
+                                 <h1 class="text-primary fw-bold text-black">
+                                     Dự án
+                                 </h1>
+<!--                                     <div class="px-3 py-1 bg-primary cursor-pointer">-->
+<!--                                         <span class="fa fa-arrow-right text-white"/>-->
+<!--                                     </div>-->
+                             </div>
+                             <div class="m-1">
+                                 <TableRenderer/>
+                             </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </t>
+</templates>

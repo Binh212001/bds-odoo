@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="default_data_setting_locking" model="vitech.real.estate.setting.locking">
+            <field name="unlocking_duration">5</field>
+            <field name="automatic_unlocking">True</field>
+        </record>
+    </data>
+</odoo>

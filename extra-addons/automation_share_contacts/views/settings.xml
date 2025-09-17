@@ -1,0 +1,29 @@
+<odoo>
+
+
+    <record id="action_auto_share_customer" model="ir.actions.act_window">
+        <field name="name">Share Customer</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">share.customers</field>
+        <field name="view_mode">form</field>
+        <field name="context">{}</field>
+
+    </record>
+
+
+
+
+
+
+
+    <menuitem id="menu_share_customer"
+              name="Share Customers"
+              parent="contacts.menu_contacts
+" sequence="0" action="action_auto_share_customer"/>
+
+</odoo>
+
+
+
+
+

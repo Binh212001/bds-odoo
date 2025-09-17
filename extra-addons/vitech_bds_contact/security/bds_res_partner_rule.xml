@@ -1,0 +1,42 @@
+<odoo>
+
+
+  <data noupdate="0">
+    <odoo>
+      <data noupdate="0">
+        <function name="write" model="ir.model.data">
+          <value model="ir.model.data"
+                 search="[('module', '=', 'base'), ('name', '=', 'res_partner_rule_private_employee')]"/>
+          <value eval="{'noupdate': False}"/>
+        </function>
+        <record id="base.res_partner_rule_private_employee" model="ir.rule">
+          <field ref="base.model_res_partner" name="model_id"/>
+          <field name="name">User can only see their own contacts</field>
+          <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+          <field name="domain_force">['|','&amp;',('create_uid', '=',
+            user.id),('user_ids','=',False),('user_ids','in',[user.id]),'|',
+            ('type', '!=',
+            'private'), ('type', '=', False)]
+          </field>
+        </record>
+        <record id="res_partner_rule_for_general" model="ir.rule">
+          <field name="name">General can all contacts</field>
+          <field ref="base.model_res_partner" name="model_id"/>
+          <field name="domain_force">['|', ('type', '!=',
+            'private'), ('type', '=', False)]
+          </field>
+          <field name="groups" eval="[(4, ref('vitech_real_estate_core.real_estate_group_general'))]"/>
+          <field name="active" eval="True"/>
+        </record>
+        <function name="write" model="ir.model.data">
+          <value model="ir.model.data"
+                 search="[('module', '=', 'base'), ('name', '=', 'res_partner_rule_private_employee')]"/>
+          <value eval="{'noupdate': True}"/>
+        </function>
+      </data>
+
+    </odoo>
+
+
+  </data>
+</odoo>

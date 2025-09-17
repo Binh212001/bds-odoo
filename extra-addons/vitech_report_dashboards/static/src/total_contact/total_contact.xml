@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates xml:space="preserve">
+    <t t-name="vitech.TotalSale">
+        <div class="col-md p-0">
+             <div class="shadow-sm border rounded-3 mx-md-4 m-2 p-2" t-attf-style="background-color: {{props.backgroundColor}} !important; height: 90%;">
+                 <div class="d-flex align-items-center justify-content-between h-100">
+                     <div class="col">
+                         <div class="row align-items-center">
+                             <p class="text-primary fst-normal text-white text-center mb-0" style="font-size: 14px; font-family: sans-serif;">
+                                <t t-out="state.title_text"/>
+                            </p>
+                         </div>
+                         <div class="row d-flex align-items-end">
+                             <div class="col" style="align-items:end;">
+                                 <h1 class="text-primary fw-bold text-center m-0 text-white" style="font-size: 14px; font-family: sans-serif;">
+                                     <t t-out="state.total"/><t t-if="state.is_price"><t t-out="state.currency_symbol"/> </t>
+                                 </h1>
+                             </div>
+                         </div>
+<!--                         <div class="row" style="align-items:end;">-->
+<!--                             <div class="col">-->
+<!--                                 <i class="fa-solid fa-angles-up text-success" style="height: 10px;width: 10px;"></i>-->
+<!--                                 <span style="color: black"> <t t-out="state.res"/><t t-out="state.percent"/>%</span><span>  last 7 days</span>-->
+<!--                             </div>-->
+<!--                         </div>-->
+                     </div>
+<!--                     <div class="col">-->
+<!--                         <div class="row">-->
+<!--                             <div class="col-6">-->
+
+<!--                             </div>-->
+<!--                             <div class="col-6">-->
+<!--                                 <canvas t-ref="chart"/>-->
+<!--                             </div>-->
+<!--                         </div>-->
+<!--                     </div>-->
+                 </div>
+             </div>
+        </div>
+    </t>
+</templates>

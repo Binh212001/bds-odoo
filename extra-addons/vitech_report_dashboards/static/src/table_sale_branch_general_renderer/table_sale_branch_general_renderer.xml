@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+    <t t-name="vitech.TableSaleBranchGeneralRenderer" owl="1">
+        <div class="table-responsive">
+            <table class="table" style="overflow-x: auto;width: 100%;min-width: 600px;">
+                <t t-set="count"/>
+    <!--          <thead>-->
+    <!--            <tr>-->
+    <!--              <th scope="col">#<t t-set="count"/></th>-->
+    <!--              <th scope="col">Chi nhánh</th>-->
+    <!--              <th scope="col">Số lượng dự án giao dịch</th>-->
+    <!--              <th scope="col">Tổng doanh số</th>-->
+    <!--              <th scope="col">Doanh số trung bình</th>-->
+    <!--&lt;!&ndash;              <th scope="col">Chi nhánh</th>&ndash;&gt;-->
+    <!--&lt;!&ndash;              <th scope="col">Đã chốt</th>&ndash;&gt;-->
+    <!--            </tr>-->
+    <!--          </thead>-->
+              <tbody>
+                <tr class="border-0" style="background-color: #F5F4F8;" t-foreach="state.dataList" t-as="data" t-key="data['0']">
+    <!--              <th scope="row">1</th>-->
+                    <td class="rounded-start-pill align-middle border-0">
+                        <div>
+                            <t t-set="count" t-value="count + 1"/>
+                            <span class="border rounded-circle p-2 text-white fs-4 fw-bold" style="background-color: #8BC83F;">#<t t-out="count"/></span>
+                        </div>
+                    </td>
+                  <td class="border-0">
+                    <div>
+                        <th scope="col">Chi nhánh</th>
+                        <label class="form-check-label text-black-50" t-att-for="data['0']">
+                          <span t-esc="data['0']"/>
+                        </label>
+                    </div>
+                  </td>
+                  <td class="border-0">
+                      <div>
+                        <th scope="col">Số lượng dự án giao dịch</th>
+                        <label class="form-check-label" t-att-for="data['0']">
+                          <span t-esc="data['1']"/>
+                        </label>
+                    </div>
+                  </td>
+                  <td class="border-0">
+                      <div>
+                        <th scope="col">Doanh số</th>
+                        <label class="form-check-label text-black-50" t-att-for="data['0']">
+                            <span t-esc="data['2'].toLocaleString('de-DE')"/>
+    <!--                        <t t-if="state.is_price">-->
+    <!--                            <t t-out="state.currency_symbol"/>-->
+    <!--                        </t>-->
+                        </label>
+                        </div>
+                  </td>
+                  <td class="rounded-end-pill border-0">
+                      <div>
+                        <th scope="col">Doanh số trung bình</th>
+                        <label class="form-check-label text-black-50" t-att-for="data['0']">
+                            <span t-esc="data['3'].toLocaleString('de-DE')"/>
+    <!--                        <t t-if="state.is_price">-->
+    <!--                            <t t-out="state.currency_symbol"/>-->
+    <!--                        </t>-->
+                        </label>
+                        </div>
+                  </td>
+    <!--              <td>-->
+    <!--                  <div>-->
+    <!--                    <label class="form-check-label" t-att-for="data['0']">-->
+    <!--                        <span t-esc="data['4']"/>-->
+    <!--                    </label>-->
+    <!--                  </div>-->
+    <!--              </td>-->
+                </tr>
+              </tbody>
+            </table>
+        </div>
+    </t>
+</templates>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+  <t t-name="vitech.StatusBarContactField" t-inherit="web.StatusBarField">
+    <xpath expr="//button[@t-on-click='() => this.selectItem(item)']" position="attributes">
+      <attribute name="t-att-disabled">props.isDisabled || item.isSelected || item.isDisable</attribute>
+    </xpath>
+  </t>
+</templates>

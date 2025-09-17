@@ -1,0 +1,307 @@
+<odoo>
+    <data>
+        <!-- explicit list view definition -->
+        <record model="ir.ui.view" id="vitech_real_estate_unit_list_tree">
+            <field name="name">vitech_real_estate_unit_list_view</field>
+            <field name="model">vitech.real.estate.unit</field>
+            <field name="arch" type="xml">
+                <tree expand="1" js_class="unit_list_view">
+                    <field name="code"/>
+                    <field name="name"/>
+                    <field name="building" class="column-mobile-hidden"/>
+                    <field name="project_id" class="column-mobile-hidden"/>
+                    <field name="currency_id" invisible="1"/>
+                    <field name="price" widget='monetary' options="{'currency_field': 'currency_id'}"/>
+                    <field name="state" decoration-success="state in ['deposited', 'purchased']"
+                           decoration-danger="state == 'locked'"
+                           decoration-muted="state == 'cancelled'"
+                           decoration-info=" state in ['open','locking_request' ,'deposit_request','request_purchase']"
+                           widget="badge"/>
+                    <field name="lock_by" class="column-mobile-hidden"/>
+                    <field name="invoiced_by" class="column-mobile-hidden"/>
+                    <field name="lock_expired" class="column-mobile-hidden"/>
+                    <field name="company_id" class="column-mobile-hidden" groups="base.group_multi_company"/>
+                </tree>
+            </field>
+        </record>
+
+        <record model="ir.ui.view" id="vitech_real_estate_unit_mobile_tree">
+            <field name="name">vitech_real_estate_unit_list_mobile</field>
+            <field name="model">vitech.real.estate.unit</field>
+            <field name="arch" type="xml">
+                <tree expand="1" js_class="list_for_unit">
+                    <field name="id" invisible="1"/>
+                    <field name="code"/>
+                    <field name="name"/>
+                    <field name="building" class="column-mobile-hidden"/>
+                    <field name="project_id" class="column-mobile-hidden"/>
+                    <field name="currency_id" invisible="1"/>
+                    <field name="price" widget='monetary' options="{'currency_field': 'currency_id'}"/>
+                    <field name="state" decoration-success="state in ['deposited', 'purchased']"
+                           decoration-danger="state == 'locked'"
+                           decoration-muted="state == 'cancelled'"
+                           decoration-info=" state in ['open','locking_request' ,'deposit_request','request_purchase']"
+                           widget="badge"/>
+                    <field name="lock_by" class="column-mobile-hidden"/>
+                    <field name="invoiced_by" class="column-mobile-hidden"/>
+                    <field name="lock_expired" class="column-mobile-hidden"/>
+                    <field name="company_id" class="column-mobile-hidden" groups="base.group_multi_company"/>
+                </tree>
+            </field>
+        </record>
+
+        <record id="view_real_estate_unit_form" model="ir.ui.view">
+            <field name="name">view_real_estate_unit_form</field>
+            <field name="model">vitech.real.estate.unit</field>
+            <field name="priority" eval="5"/>
+            <field name="arch" type="xml">
+                <form>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_open_lock" type="object" class="oe_stat_button" icon="fa-lock"
+                                groups="vitech_real_estate_core.real_estate_group_sale">
+                            <div class="o_stat_info">
+                                <field name="lock_count" class="o_stat_value"/>
+                                <span class="o_stat_text">Lock căn</span>
+                            </div>
+                        </button>
+                        <button name="action_open_deposit" type="object" class="oe_stat_button" icon="fa-usd"
+                                groups="vitech_real_estate_core.real_estate_group_sale">
+                            <div class="o_stat_info">
+                                <field name="deposit_count" class="o_stat_value"/>
+                                <span class="o_stat_text">Cọc căn</span>
+                            </div>
+                        </button>
+                        <button name="action_open_invoice" type="object" class="oe_stat_button" icon="fa-file-text"
+                                groups="vitech_real_estate_core.real_estate_group_sale">
+                            <div class="o_stat_info">
+                                <field name="invoice_count" class="o_stat_value"/>
+                                <span class="o_stat_text">Hóa đơn</span>
+                            </div>
+                        </button>
+                    </div>
+                    <header class="container">
+                        <button name="open" type="object" string="Mở căn"
+                                class="oe_highlight" invisible="not can_open"
+                                groups="vitech_real_estate_core.real_estate_group_super_admin"/>
+                        <button name="request_locking" type="object" string="Yêu cầu lock căn"
+                                class="oe_highlight"
+                                invisible="not  can_lock"
+                                groups="vitech_real_estate_core.real_estate_group_sale"/>
+                        <button name="request_deposit" type="object" string="Yêu cầu cọc căn"
+                                class="oe_highlight"
+                                invisible="not  can_deposit"
+                                groups="vitech_real_estate_core.real_estate_group_sale"/>
+                        <button name="request_purchase" type="object" string="Tạo hóa đơn"
+                                class="oe_highlight"
+                                invisible="state in ['request_purchase','purchased']"
+                                groups="vitech_real_estate_core.real_estate_group_sale"/>
+                        <field name="state" widget="statusbar"
+                               statusbar_visible="open,locking_request,locked,deposit_request,deposited" nolabel="1"
+                               readonly="1"/>
+
+                    </header>
+                    <div class=" container m-auto d-flex justify-content-between mb-2 align-items-center">
+                        <h3>Chỉnh sửa mục</h3>
+                    </div>
+                    <div class="container m-auto border">
+                        <div>
+                            <div class="row">
+                                <group class="d-block col-md-4 column col-12">
+                                    <field class="border p-2 rounded-3" name="code" readonly="is_readonly"/>
+                                </group>
+                                <group class="d-block col-md-2 column col-12">
+                                    <field class="border p-2 rounded-3" name="name" readonly="is_readonly"/>
+                                </group>
+                                <group class="d-block col-md-2 column col-12">
+                                    <field class="border p-2 rounded-3" name="building" readonly="is_readonly"
+                                           invisible="is_residential"/>
+                                </group>
+                                <group class="d-block col-md-4 column col-12">
+                                    <field class="border p-2  rounded-3" name="project_id"
+                                           options='{"no_open": True, "no_create": True}'
+                                           readonly="is_readonly"/>
+                                </group>
+                            </div>
+                            <div class="row">
+                                <group class="d-block col-md-4 column col-12">
+                                    <field class="border p-2 rounded-3" name="direction" readonly="is_readonly"/>
+                                </group>
+                                <group class="d-block col-md-2 column col-12">
+                                    <field class="border p-2 rounded-3" name="wall_center_area"
+                                           readonly="is_readonly"
+                                           invisible="not is_department or not project_id"/>
+                                </group>
+                                <group class="d-block col-md-2 column col-12">
+                                    <field class="border p-2 rounded-3" name="navigable_area" readonly="is_readonly"
+                                           invisible="not is_department or not project_id"/>
+                                </group>
+                                <group class="d-block col-md-2 column col-12">
+                                    <field class="border p-2 rounded-3" name="number_of_bedrooms"
+                                           readonly="is_readonly"
+                                           invisible="not is_department or not project_id"/>
+                                </group>
+                                <group class="d-block col-md-2 column col-12">
+                                    <field class="border p-2 rounded-3" name="furniture_handover"
+                                           readonly="is_readonly"
+                                           invisible="not is_department or not project_id"/>
+                                </group>
+                            </div>
+                            <div class="row">
+                                <group class="d-block col-md-4 column col-12">
+                                    <field class="border p-2 rounded-3" name="discount_sales_policy"
+                                           readonly="is_readonly"
+                                           options="{'currency_field': 'currency_id'}"/>
+                                </group>
+                                <group class="d-block col-md-4 column col-12">
+                                    <field class="border p-2 rounded-3"
+                                           name="selling_price_before_vat_deducting_sales_policy"
+                                           options="{'currency_field': 'currency_id'}"/>
+                                </group>
+                                <group class="d-block col-md-4 column col-12">
+                                    <field class="border p-2 rounded-3"
+                                           name="selling_price_include_vat_deducting_sales_policy"
+                                           options="{'currency_field': 'currency_id'}"/>
+                                </group>
+                            </div>
+                            <div class="row">
+                                <group class="d-block col-md-4 column col-12">
+                                    <field class="border p-2 rounded-3" name="price" widget='monetary'
+                                           options="{'currency_field': 'currency_id'}"
+                                           readonly="is_readonly"/>
+                                </group>
+                                <group class="d-block col-md-4 column col-12">
+                                    <field class="border p-2 rounded-3"
+                                           name="selling_price_before_vat_and_maintenance_costs"
+                                           readonly="is_readonly"
+                                           invisible="not is_department or not project_id"
+                                           options="{'currency_field': 'currency_id'}"/>
+                                </group>
+                                <group class="d-block col-md-4 column col-12">
+                                    <field class="border p-2 rounded-3"
+                                           name="selling_price_include_vat_and_maintenance_costs"
+                                           readonly="is_readonly"
+                                           invisible="not is_department or not project_id"
+                                           options="{'currency_field': 'currency_id'}"/>
+                                </group>
+                            </div>
+                        </div>
+                        <group>
+                            <group>
+                                <field name="can_lock" invisible="1"/>
+                                <field name="is_department" invisible="1"/>
+                                <field name="is_residential" invisible="1"/>
+                                <field name="can_open" invisible="1"/>
+                                <field name="can_deposit" invisible="1"/>
+                                <field name="is_readonly" invisible="1"/>
+                                <field name="address_residential" class="border p-2 rounded-3" readonly="is_readonly"
+                                       invisible="not is_residential"/>
+                                <field name="land_area" class="border p-2 rounded-3" readonly="is_readonly"
+                                       invisible="is_department or is_residential or not project_id"/>
+                                <field name="construction_area" class="border p-2 rounded-3" readonly="is_readonly"
+                                       invisible="is_department or not project_id"/>
+                                <field name="land_area_on_red_book" class="border p-2 rounded-3" readonly="is_readonly"
+                                       invisible="not is_residential "/>
+                                <field name="actual_land_use_area" class="border p-2 rounded-3" readonly="is_readonly"
+                                       invisible="not is_residential"/>
+                                <field name="number_of_floors" class="border p-2 rounded-3" readonly="is_readonly"
+                                       invisible="is_department or not project_id"/>
+                                <field name="construction_price" class="border p-2 rounded-3" readonly="is_readonly"
+                                       invisible="is_department or is_residential or not project_id"
+                                       options="{'currency_field': 'currency_id'}"/>
+                                <field name="selling_price_before_vat" class="border p-2 rounded-3"
+                                       readonly="is_readonly"
+                                       invisible="is_department or is_residential or not project_id"
+                                       options="{'currency_field': 'currency_id'}"/>
+                                <field name="selling_price_include_vat" class="border p-2 rounded-3"
+                                       readonly="is_readonly"
+                                       invisible="is_department or is_residential or not project_id"
+                                       options="{'currency_field': 'currency_id'}"/>
+                                <field name="selling_price_residential" class="border p-2 rounded-3"
+                                       readonly="is_readonly"
+                                       invisible="not is_residential"
+                                       options="{'currency_field': 'currency_id'}"/>
+                                <field name="estimated_commission" class="border p-2 rounded-3" readonly="is_readonly"
+                                       invisible="not is_residential"
+                                       options="{'currency_field': 'currency_id'}"/>
+                                <field name="active" invisible="1"/>
+                                <field name="currency_id" options='{"no_open": True, "no_create": True}' invisible="1"/>
+                                <field name="company_id" groups="base.group_multi_company" invisible="1"/>
+                                <field name="attachment_ids" widget="many2many_binary"/>
+                            </group>
+                            <!--              <group>-->
+                            <!--                <field name="land_area" class="border " readonly="is_readonly"-->
+                            <!--                       invisible="is_department or is_residential or not project_id"/>-->
+                            <!--                <field name="construction_area" class="border" readonly="is_readonly"-->
+                            <!--                       invisible="is_department or not project_id"/>-->
+                            <!--                <field name="land_area_on_red_book" class="border" readonly="is_readonly"-->
+                            <!--                       invisible="not is_residential "/>-->
+                            <!--                <field name="actual_land_use_area" class="border" readonly="is_readonly"-->
+                            <!--                       invisible="not is_residential"/>-->
+                            <!--                <field name="number_of_floors" class="border" readonly="is_readonly"-->
+                            <!--                       invisible="is_department or not project_id"/>-->
+                            <!--                <field name="construction_price" class="border" readonly="is_readonly"-->
+                            <!--                       invisible="is_department or is_residential or not project_id"-->
+                            <!--                       options="{'currency_field': 'currency_id'}"/>-->
+                            <!--                <field name="selling_price_before_vat" class="border" readonly="is_readonly"-->
+                            <!--                       invisible="is_department or is_residential or not project_id"-->
+                            <!--                       options="{'currency_field': 'currency_id'}"/>-->
+                            <!--                <field name="selling_price_include_vat" class="border" readonly="is_readonly"-->
+                            <!--                       invisible="is_department or is_residential or not project_id"-->
+                            <!--                       options="{'currency_field': 'currency_id'}"/>-->
+                            <!--                <field name="selling_price_residential" class="border" readonly="is_readonly"-->
+                            <!--                       invisible="not is_residential"-->
+                            <!--                       options="{'currency_field': 'currency_id'}"/>-->
+                            <!--                <field name="estimated_commission" class="border"  readonly="is_readonly" invisible="not is_residential"-->
+                            <!--                       options="{'currency_field': 'currency_id'}"/>-->
+                            <!--                <field name="active" invisible="1"/>-->
+                            <!--              </group>-->
+                        </group>
+                    </div>
+                    <div class="container m-auto p-0">
+                        <div class="oe_chatter">
+                            <field name="message_ids" options="{'hide_attachment': True}"/>
+                        </div>
+                    </div>
+                </form>
+            </field>
+        </record>
+
+        <!-- actions opening views on models -->
+        <record id="view_real_estate_unit_search" model="ir.ui.view">
+            <field name="name">real_estate_unit_search</field>
+            <field name="model">vitech.real.estate.unit</field>
+            <field name="arch" type="xml">
+                <search string="Units">
+                    <field name="name"/>
+                    <field name="code"/>
+                    <field name="building"/>
+                    <separator/>
+                    <filter string="Archived" name="inactive" domain="[('active', '=', False)]"/>
+                    <group expand="1" string="Group By">
+                        <filter string="Dự án" name="group_by_project_id" context="{'group_by':'project_id'}"/>
+                    </group>
+                </search>
+            </field>
+        </record>
+
+        <record id="action_real_estate_unit" model="ir.actions.act_window">
+            <field name="name">Danh sách bảng hàng</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">vitech.real.estate.unit</field>
+            <field name="view_mode">tree,form</field>
+            <field name="context">{'view_id': 'action_real_estate_unit'}</field>
+            <field name="view_ids" eval="[(5, 0, 0),
+                                       (0, 0, {'view_mode': 'tree', 'view_id': ref('vitech_bds_project.vitech_real_estate_unit_mobile_tree')}),
+                                       (0, 0, {'view_mode': 'form', 'view_id': ref('vitech_bds_project.view_real_estate_unit_form')}),
+                                       ]"/>
+            <field name="help" type="html">
+                <p class="o_view_nocontent_smiling_face">
+                    Tạo mới một đơn vị bảng hàng
+                </p>
+                <p>
+                    Odoo giúp bạn dễ dàng theo dõi mọi hoạt động liên quan đến các đơn vị bảng hàng.
+                </p>
+            </field>
+        </record>
+    </data>
+</odoo>

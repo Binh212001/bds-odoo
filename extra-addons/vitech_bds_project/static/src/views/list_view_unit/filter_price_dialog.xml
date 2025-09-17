@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Camera dialog box template-->
+<templates xml:space="preserve">
+  <t t-name="vitech.FilterPriceDialog">
+    <Dialog size="'md'" title="props.title" modalRef="modalRef">
+          <div class="filter-price-dialog d-flex justify-content-center">
+    <div class="container-fluid">
+
+      <div class="price-input row mb-4">
+        <div class="col-md-6 col-12 mb-md-0 mb-3">
+          <span>Tối thiểu</span>
+          <input type="text" class="input-min form-control" t-att-value='thousandSeparatorFormat(price.min)'
+                 t-on-input="onMinInput"/>
+        </div>
+        <div class="col-md-6 col-12">
+          <span>Tối đa</span>
+          <input type="text" class="input-max form-control" t-att-value='thousandSeparatorFormat(price.max)'
+                 t-on-input="onMaxInput"/>
+        </div>
+      </div>
+      <div class="slider">
+        <div t-ref="progress" class="progress">
+
+        </div>
+      </div>
+      <div class="range-input">
+        <input type="range" class="range-min" t-att-min="minPrice" t-att-max="maxPrice" t-att-value='price.min'
+               t-att-step="stepPrice"
+               t-on-input="onMinInput"/>
+        <input type="range" class="range-max" t-att-min="minPrice" t-att-max="maxPrice" t-att-value='price.max'
+               t-att-step="stepPrice"
+               t-on-input="onMaxInput"/>
+      </div>
+    </div>
+
+  </div>
+
+      <t t-set-slot="footer">
+        <button class="btn btn-primary" t-on-click="_confirm"
+                t-esc="props.confirmLabel">Lọc</button>
+        <button class="btn btn-secondary" t-on-click="_cancel" t-esc="props.cancelLabel">Hủy</button>
+      </t>
+    </Dialog>
+  </t>
+</templates>

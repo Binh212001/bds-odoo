@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+
+    <t t-name="website.PageListRenderer.RecordRow" t-inherit="web.ListRenderer.RecordRow">
+        <xpath expr="//Field//ancestor::td/*[1]" position="before">
+            <t t-if="column.name === 'name' and record.data.is_homepage and record.mode !== 'edit'">
+                <i class="fa fa-fw fa-home fa-lg" title="Home page of the current website"/>
+            </t>
+        </xpath>
+    </t>
+
+    <t t-name="vitech.project.ListRenderer" t-inherit="web.ListRenderer" t-inherit-mode="primary">
+      <xpath expr="//div[@t-ref='root']" position="attributes">
+          <attribute name="t-attf-style" add="display: {{ !state.is_group_picker_show? 'block': 'none'}}"
+                     separator=" "/>
+      </xpath>
+      <xpath expr="//div[@t-ref='root']" position="before">
+           <div t-if="state.is_group_picker_show" class="o_group_picker">
+             <t t-foreach="listCardItemFavor" t-as="item" t-key="item.id">
+               <div t-on-click="(e)=>cardClick(e, item)"
+                    class="container d-flex d-md-none align-items-center   gap-3 m-auto mt-3">
+                    <div class="text-center flex-grow-1  btn-primary btn-heart d-block">
+                      <img src="/vitech_bds_project/static/img/heart.png"/>
+                        Dự án yêu thích
+                    </div>
+                   <div class="icon-arrow-right text-primary">
+                    <i class="fa fa-angle-right" aria-hidden="true"></i>
+                       <i class="fa fa-angle-right" aria-hidden="true"></i>
+                 </div>
+               </div>
+                  </t>
+               <div class="container mt-3 bg-body px-1 justify-content-center ">
+                   <div class="px-2 mb-1 mb-3 header-card">
+                       <div>
+                           <p class="m-0 p-0">
+                               NHÓM
+                           </p>
+                           <h2 class="m-0 p-0 text-primary">DỰ ÁN NỔI BẬT</h2>
+                       </div>
+                    </div>
+               </div>
+               <div class="container">
+                 <div class="row d-none d-md-block hidden-md-up  justify-content-center">
+                  <t t-foreach="listCardItemFavor" t-as="item" t-key="item.id">
+                    <div class="col px-2" t-on-click="(e)=>cardClick(e, item)">
+                      <div class="card mb-1 pe-auto pt-3"
+                           t-attf-style="background-image: url(/vitech_bds_project/static/img/{{item.img_name}});height: 150px; !important; justify-content:unset !important;">
+                        <div>
+                          <h2 class="card-title text-center" t-esc="item.title">
+                          </h2>
+                            <p class="card-text py-1 text-center " t-esc="item.description">
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </t>
+                 </div>
+                   <div class="row hidden-md-up justify-content-center px-1">
+                      <t t-foreach="listCardItem" t-as="item" t-key="item.id">
+                      <div class="col-md-3 p-0 px-lg-1 py-1 py-md-0" t-on-click="(e)=>cardClick(e, item)">
+                        <div class="card m-0 pe-auto"
+                             t-attf-style="background-image: url(/vitech_bds_project/static/img/{{item.img_name}});">
+                          <div class="rounded-top-0 pt-1"
+                               style="background-color: black;border-radius: 20px;opacity: 70%;">
+                            <h2 class="card-title m-1 text-white text-center" t-esc="item.title">
+                            </h2>
+                              <p class="card-text text-white text-center mb-3" t-esc="item.description">
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </t>
+                 </div>
+                   <div class="row hidden-md-up justify-content-center px-1">
+                    <t t-foreach="listCardItemRegion" t-as="item" t-key="item.id">
+                      <div class="col-md-4 p-0 px-lg-1 py-1" t-on-click="(e)=>cardClick(e, item)">
+                        <div class="card pe-auto"
+                             t-attf-style="background-image: url(/vitech_bds_project/static/img/{{item.img_name}});">
+                          <div class="rounded-top-0 pt-1"
+                               style="background-color: black;border-radius: 20px;opacity: 70%;">
+                            <h2 class="card-title m-1 text-white text-center" t-esc="item.title">
+                            </h2>
+                              <p class="card-text text-white text-center mb-3" t-esc="item.description">
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </t>
+                </div>
+               </div>
+           </div>
+      </xpath>
+    </t>
+</templates>

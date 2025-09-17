@@ -1,0 +1,86 @@
+.search-container {
+  display: flex;
+  align-items: center;
+  border: 1px solid black; /* Màu viền xanh nhạt */
+  border-radius: 20px; /* Bo tròn các góc */
+  padding: 5px 10px;
+}
+
+/* Biểu tượng kính lúp */
+.search-icon {
+  font-size: 20px;
+  color: gray;
+  margin-right: 10px;
+}
+
+/* Trường nhập tìm kiếm */
+.search-input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 16px;
+  color: #6c757d;
+}
+
+/* Placeholder màu xám nhạt */
+.search-input::placeholder {
+  color: #ccc;
+}
+
+/* Mũi tên bên phải */
+.dropdown-arrow {
+  font-size: 14px;
+  color: gray;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.text-ellipsis {
+  display: inline-block;
+  width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.header-search{
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background-color: white;
+  padding: 10px;
+  box-shadow: 0px 4px 4px -2px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-project {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px 8px 8px 8px;
+    display: block;
+    z-index: 1000;
+}
+
+.dropdown-item {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.dropdown-project .dropdown-item:hover {
+    background-color: #f0f0f0;
+}
+
+.search-container {
+    position: relative;
+    width: 300px; /* Tùy chỉnh chiều rộng */
+}
+
+.unit-card{
+  border-radius: 5px;
+    &:hover {
+      box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.2);
+      transform: scale(1.03);
+    }
+}

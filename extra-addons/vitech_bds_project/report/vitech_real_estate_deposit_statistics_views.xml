@@ -1,0 +1,66 @@
+<odoo>
+
+
+    <record id="view_report_bds_filter" model="ir.ui.view">
+        <field name="name">vitech.report.bds</field>
+        <field name="model">vitech.real.estate.deposit.statistics</field>
+        <field name="arch" type="xml">
+            <search string="Report">
+                <field name="project_name"/>
+                <field name="date"/>
+                <field name="approved_count"/>
+                <field name="pending_count"/>
+                <field name="rejected_count"/>
+                <filter string="Create Date" name="filter_create_date" date="date"/>
+            </search>
+        </field>
+    </record>
+
+
+    <record id="view_vitech_real_estate_deposit_statistics_tree" model="ir.ui.view">
+        <field name="name">vitech.real.estate.deposit.statistics.tree</field>
+        <field name="model">vitech.real.estate.deposit.statistics</field>
+        <field name="arch" type="xml">
+            <tree string="Thống kê cọc căn hộ">
+                <field name="project_name"/>
+                <field name="date"/>
+                <field name="approved_count"/>
+                <field name="pending_count"/>
+                <field name="rejected_count"/>
+            </tree>
+        </field>
+    </record>
+
+
+    <record id="view_partner_product_graph" model="ir.ui.view">
+        <field name="name">vitech.real.estate.deposit.statistics.graph</field>
+        <field name="model">vitech.real.estate.deposit.statistics</field>
+        <field name="arch" type="xml">
+            <graph string="Project Dashboard" type="line" sample="1">
+                <field name="project_name"/>
+                <field name="date"/>
+                <field name="approved_count"/>
+                <field name="pending_count"/>
+                <field name="rejected_count"/>
+            </graph>
+        </field>
+    </record>
+
+
+    <record id="action_vitech_real_estate_deposit_statistics" model="ir.actions.act_window">
+        <field name="name">Thống kê cọc căn hộ</field>
+        <field name="res_model">vitech.real.estate.deposit.statistics</field>
+        <field name="view_mode">tree,graph</field>
+        <field name="search_view_id" ref="view_report_bds_filter"/>
+        <field name="view_id" ref="view_vitech_real_estate_deposit_statistics_tree"/>
+    </record>
+
+
+
+
+
+
+<!--    <menuitem id="vitech_bds_project_dashboard" name="Báo cáo thống kê " parent="vitech_bds_project.menu_root"-->
+<!--              action="action_vitech_real_estate_deposit_statistics" sequence="7"/>-->
+
+</odoo>

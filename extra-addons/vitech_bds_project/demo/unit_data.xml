@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+  <data noupdate="1">
+    <record id="unit_1" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ A1 - Tòa H3</field>
+      <field name="building">Tòa H3</field>
+      <field name="code">A1</field>
+      <field name="project_id" ref="project_1"/>
+      <field name="price">1200000000</field>
+      <field name="state">open</field>
+      <field name="land_area">100</field>
+      <field name="construction_area">80</field>
+      <field name="number_of_floors">2</field>
+      <field name="direction">north</field>
+      <field name="selling_price">2000000000</field>
+      <field name="selling_price_before_vat">1800000000</field>
+      <field name="selling_price_include_vat">2000000000</field>
+    </record>
+    <record id="unit_2" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ B2 - Tòa H2</field>
+      <field name="building">Tòa H2</field>
+      <field name="code">B2</field>
+      <field name="project_id" ref="project_2"/>
+      <field name="price">1300000000</field>
+      <field name="state">open</field>
+      <field name="land_area">120</field>
+      <field name="construction_area">90</field>
+      <field name="number_of_floors">3</field>
+      <field name="direction">south</field>
+      <field name="selling_price">2200000000</field>
+      <field name="selling_price_before_vat">2000000000</field>
+      <field name="selling_price_include_vat">2200000000</field>
+    </record>
+
+    <record id="unit_3" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ C3 - Tòa H1</field>
+      <field name="building">Tòa H1</field>
+      <field name="code">C3</field>
+      <field name="project_id" ref="project_3"/>
+      <field name="price">1500000000</field>
+      <field name="state">open</field>
+      <field name="land_area">110</field>
+      <field name="construction_area">85</field>
+      <field name="number_of_floors">2</field>
+      <field name="direction">east</field>
+      <field name="selling_price">2500000000</field>
+      <field name="selling_price_before_vat">2300000000</field>
+      <field name="selling_price_include_vat">2500000000</field>
+    </record>
+
+    <record id="unit_4" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ D4 - Tòa H4</field>
+      <field name="building">Tòa H4</field>
+      <field name="code">D4</field>
+      <field name="project_id" ref="project_4"/>
+      <field name="price">1600000000</field>
+      <field name="state">open</field>
+      <field name="land_area">130</field>
+      <field name="construction_area">100</field>
+      <field name="number_of_floors">4</field>
+      <field name="direction">west</field>
+      <field name="selling_price">2700000000</field>
+      <field name="selling_price_before_vat">2500000000</field>
+      <field name="selling_price_include_vat">2700000000</field>
+    </record>
+
+    <record id="unit_5" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ E5 - Tòa H5</field>
+      <field name="building">Tòa H5</field>
+      <field name="code">E5</field>
+      <field name="project_id" ref="project_5"/>
+      <field name="price">1400000000</field>
+      <field name="state">open</field>
+      <field name="land_area">115</field>
+      <field name="construction_area">95</field>
+      <field name="number_of_floors">3</field>
+      <field name="direction">northwest</field>
+      <field name="selling_price">2300000000</field>
+      <field name="selling_price_before_vat">2100000000</field>
+      <field name="selling_price_include_vat">2300000000</field>
+    </record>
+
+    <record id="unit_6" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ F6 - Tòa H3</field>
+      <field name="building">Tòa H3</field>
+      <field name="code">F6</field>
+      <field name="project_id" ref="project_6"/>
+      <field name="price">1700000000</field>
+      <field name="state">open</field>
+      <field name="land_area">140</field>
+      <field name="construction_area">110</field>
+      <field name="number_of_floors">2</field>
+      <field name="direction">northeast</field>
+      <field name="selling_price">2900000000</field>
+      <field name="selling_price_before_vat">2700000000</field>
+      <field name="selling_price_include_vat">2900000000</field>
+    </record>
+
+    <record id="unit_7" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ G7 - Tòa H6</field>
+      <field name="building">Tòa H6</field>
+      <field name="code">G7</field>
+      <field name="project_id" ref="project_7"/>
+      <field name="price">1550000000</field>
+      <field name="state">open</field>
+      <field name="land_area">125</field>
+      <field name="construction_area">105</field>
+      <field name="number_of_floors">2</field>
+      <field name="direction">southeast</field>
+      <field name="selling_price">2650000000</field>
+      <field name="selling_price_before_vat">2450000000</field>
+      <field name="selling_price_include_vat">2650000000</field>
+    </record>
+
+    <record id="unit_8" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ H8 - Tòa H7</field>
+      <field name="building">Tòa H7</field>
+      <field name="code">H8</field>
+      <field name="project_id" ref="project_8"/>
+      <field name="price">1450000000</field>
+      <field name="state">open</field>
+      <field name="land_area">118</field>
+      <field name="construction_area">98</field>
+      <field name="number_of_floors">3</field>
+      <field name="direction">east</field>
+      <field name="selling_price">2350000000</field>
+      <field name="selling_price_before_vat">2150000000</field>
+      <field name="selling_price_include_vat">2350000000</field>
+    </record>
+
+    <record id="unit_9" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ I9 - Tòa H8</field>
+      <field name="building">Tòa H8</field>
+      <field name="code">I9</field>
+      <field name="project_id" ref="project_9"/>
+      <field name="price">1650000000</field>
+      <field name="state">open</field>
+      <field name="land_area">135</field>
+      <field name="construction_area">115</field>
+      <field name="number_of_floors">4</field>
+      <field name="direction">west</field>
+      <field name="selling_price">2750000000</field>
+      <field name="selling_price_before_vat">2550000000</field>
+      <field name="selling_price_include_vat">2750000000</field>
+    </record>
+
+    <record id="unit_10" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ J10 - Tòa H9</field>
+      <field name="building">Tòa H9</field>
+      <field name="code">J10</field>
+      <field name="project_id" ref="project_10"/>
+      <field name="price">1800000000</field>
+      <field name="state">open</field>
+      <field name="land_area">150</field>
+      <field name="construction_area">125</field>
+      <field name="number_of_floors">5</field>
+      <field name="direction">south</field>
+      <field name="selling_price">3000000000</field>
+      <field name="selling_price_before_vat">2800000000</field>
+      <field name="selling_price_include_vat">3000000000</field>
+    </record>
+
+    <record id="unit_11" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ K11 - Tòa H2</field>
+      <field name="building">Tòa H2</field>
+      <field name="code">K11</field>
+      <field name="project_id" ref="project_1"/>
+      <field name="price">1900000000</field>
+      <field name="state">open</field>
+      <field name="land_area">130</field>
+      <field name="construction_area">110</field>
+      <field name="number_of_floors">3</field>
+      <field name="direction">east</field>
+      <field name="selling_price">3100000000</field>
+      <field name="selling_price_before_vat">2900000000</field>
+      <field name="selling_price_include_vat">3100000000</field>
+    </record>
+
+    <record id="unit_12" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ L12 - Tòa H3</field>
+      <field name="building">Tòa H3</field>
+      <field name="code">L12</field>
+      <field name="project_id" ref="project_2"/>
+      <field name="price">1750000000</field>
+      <field name="state">open</field>
+      <field name="land_area">125</field>
+      <field name="construction_area">105</field>
+      <field name="number_of_floors">2</field>
+      <field name="direction">west</field>
+      <field name="selling_price">2850000000</field>
+      <field name="selling_price_before_vat">2650000000</field>
+      <field name="selling_price_include_vat">2850000000</field>
+    </record>
+
+    <record id="unit_13" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ M13 - Tòa H4</field>
+      <field name="building">Tòa H4</field>
+      <field name="code">M13</field>
+      <field name="project_id" ref="project_3"/>
+      <field name="price">1600000000</field>
+      <field name="state">open</field>
+      <field name="land_area">115</field>
+      <field name="construction_area">95</field>
+      <field name="number_of_floors">4</field>
+      <field name="direction">north</field>
+      <field name="selling_price">2600000000</field>
+      <field name="selling_price_before_vat">2400000000</field>
+      <field name="selling_price_include_vat">2600000000</field>
+    </record>
+
+    <record id="unit_14" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ N14 - Tòa H5</field>
+      <field name="building">Tòa H5</field>
+      <field name="code">N14</field>
+      <field name="project_id" ref="project_4"/>
+      <field name="price">1850000000</field>
+      <field name="state">open</field>
+      <field name="land_area">135</field>
+      <field name="construction_area">115</field>
+      <field name="number_of_floors">3</field>
+      <field name="direction">south</field>
+      <field name="selling_price">2950000000</field>
+      <field name="selling_price_before_vat">2750000000</field>
+      <field name="selling_price_include_vat">2950000000</field>
+    </record>
+
+    <record id="unit_15" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ O15 - Tòa H6</field>
+      <field name="building">Tòa H6</field>
+      <field name="code">O15</field>
+      <field name="project_id" ref="project_5"/>
+      <field name="price">2000000000</field>
+      <field name="state">open</field>
+      <field name="land_area">140</field>
+      <field name="construction_area">120</field>
+      <field name="number_of_floors">5</field>
+      <field name="direction">northeast</field>
+      <field name="selling_price">3200000000</field>
+      <field name="selling_price_before_vat">3000000000</field>
+      <field name="selling_price_include_vat">3200000000</field>
+    </record>
+
+    <record id="unit_16" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ P16 - Tòa H7</field>
+      <field name="building">Tòa H7</field>
+      <field name="code">P16</field>
+      <field name="project_id" ref="project_6"/>
+      <field name="price">1900000000</field>
+      <field name="state">open</field>
+      <field name="land_area">120</field>
+      <field name="construction_area">100</field>
+      <field name="number_of_floors">2</field>
+      <field name="direction">southwest</field>
+      <field name="selling_price">3100000000</field>
+      <field name="selling_price_before_vat">2900000000</field>
+      <field name="selling_price_include_vat">3100000000</field>
+    </record>
+
+    <record id="unit_17" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ Q17 - Tòa H8</field>
+      <field name="building">Tòa H8</field>
+      <field name="code">Q17</field>
+      <field name="project_id" ref="project_7"/>
+      <field name="price">1700000000</field>
+      <field name="state">open</field>
+      <field name="land_area">110</field>
+      <field name="construction_area">90</field>
+      <field name="number_of_floors">4</field>
+      <field name="direction">northwest</field>
+      <field name="selling_price">2800000000</field>
+      <field name="selling_price_before_vat">2600000000</field>
+      <field name="selling_price_include_vat">2800000000</field>
+    </record>
+
+    <record id="unit_18" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ R18 - Tòa H9</field>
+      <field name="building">Tòa H9</field>
+      <field name="code">R18</field>
+      <field name="project_id" ref="project_8"/>
+      <field name="price">1550000000</field>
+      <field name="state">open</field>
+      <field name="land_area">105</field>
+      <field name="construction_area">85</field>
+      <field name="number_of_floors">3</field>
+      <field name="direction">southeast</field>
+      <field name="selling_price">2650000000</field>
+      <field name="selling_price_before_vat">2450000000</field>
+      <field name="selling_price_include_vat">2650000000</field>
+    </record>
+
+    <record id="unit_19" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ S19 - Tòa H10</field>
+      <field name="building">Tòa H10</field>
+      <field name="code">S19</field>
+      <field name="project_id" ref="project_9"/>
+      <field name="price">1800000000</field>
+      <field name="state">open</field>
+      <field name="land_area">150</field>
+      <field name="construction_area">130</field>
+      <field name="number_of_floors">5</field>
+      <field name="direction">north</field>
+      <field name="selling_price">3000000000</field>
+      <field name="selling_price_before_vat">2800000000</field>
+      <field name="selling_price_include_vat">3000000000</field>
+    </record>
+
+    <record id="unit_20" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ S20 - Tòa H11</field>
+      <field name="building">Tòa H11</field>
+      <field name="code">S20</field>
+      <field name="project_id" ref="project_10"/>
+      <field name="price">2000000000</field>
+      <field name="state">open</field>
+      <field name="land_area">160</field>
+      <field name="construction_area">140</field>
+      <field name="number_of_floors">4</field>
+      <field name="direction">east</field>
+      <field name="selling_price">3200000000</field>
+      <field name="selling_price_before_vat">3000000000</field>
+      <field name="selling_price_include_vat">3200000000</field>
+    </record>
+
+    <record id="unit_21" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ S21 - Tòa H12</field>
+      <field name="building">Tòa H12</field>
+      <field name="code">S21</field>
+      <field name="project_id" ref="project_10"/>
+      <field name="price">1900000000</field>
+      <field name="state">open</field>
+      <field name="land_area">170</field>
+      <field name="construction_area">150</field>
+      <field name="number_of_floors">6</field>
+      <field name="direction">south</field>
+      <field name="selling_price">3400000000</field>
+      <field name="selling_price_before_vat">3200000000</field>
+      <field name="selling_price_include_vat">3400000000</field>
+    </record>
+
+    <record id="unit_22" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ S22 - Tòa H13</field>
+      <field name="building">Tòa H13</field>
+      <field name="code">S22</field>
+      <field name="project_id" ref="project_10"/>
+      <field name="price">2100000000</field>
+      <field name="state">open</field>
+      <field name="land_area">180</field>
+      <field name="construction_area">160</field>
+      <field name="number_of_floors">5</field>
+      <field name="direction">west</field>
+      <field name="selling_price">3600000000</field>
+      <field name="selling_price_before_vat">3400000000</field>
+      <field name="selling_price_include_vat">3600000000</field>
+    </record>
+
+    <record id="unit_23" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ S23 - Tòa H14</field>
+      <field name="building">Tòa H14</field>
+      <field name="code">S23</field>
+      <field name="project_id" ref="project_12"/>
+      <field name="price">2200000000</field>
+      <field name="state">open</field>
+      <field name="land_area">190</field>
+      <field name="construction_area">170</field>
+      <field name="number_of_floors">7</field>
+      <field name="direction">northeast</field>
+      <field name="selling_price">3800000000</field>
+      <field name="selling_price_before_vat">3600000000</field>
+      <field name="selling_price_include_vat">3800000000</field>
+    </record>
+
+    <record id="unit_24" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ S24 - Tòa H15</field>
+      <field name="building">Tòa H15</field>
+      <field name="code">S24</field>
+      <field name="project_id" ref="project_13"/>
+      <field name="price">2300000000</field>
+      <field name="state">open</field>
+      <field name="land_area">200</field>
+      <field name="construction_area">180</field>
+      <field name="number_of_floors">8</field>
+      <field name="direction">southwest</field>
+      <field name="selling_price">4000000000</field>
+      <field name="selling_price_before_vat">3800000000</field>
+      <field name="selling_price_include_vat">4000000000</field>
+    </record>
+
+    <record id="unit_25" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ S25 - Tòa H16</field>
+      <field name="building">Tòa H16</field>
+      <field name="code">S25</field>
+      <field name="project_id" ref="project_15"/>
+      <field name="price">2400000000</field>
+      <field name="state">open</field>
+      <field name="land_area">210</field>
+      <field name="construction_area">190</field>
+      <field name="number_of_floors">6</field>
+      <field name="direction">east</field>
+      <field name="selling_price">4200000000</field>
+      <field name="selling_price_before_vat">4000000000</field>
+      <field name="selling_price_include_vat">4200000000</field>
+    </record>
+
+    <record id="unit_26" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ S26 - Tòa H17</field>
+      <field name="building">Tòa H17</field>
+      <field name="code">S26</field>
+      <field name="project_id" ref="project_16"/>
+      <field name="price">2500000000</field>
+      <field name="state">open</field>
+      <field name="land_area">220</field>
+      <field name="construction_area">200</field>
+      <field name="number_of_floors">5</field>
+      <field name="direction">north</field>
+      <field name="selling_price">4400000000</field>
+      <field name="selling_price_before_vat">4200000000</field>
+      <field name="selling_price_include_vat">4400000000</field>
+    </record>
+
+    <record id="unit_27" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ S27 - Tòa H18</field>
+      <field name="building">Tòa H18</field>
+      <field name="code">S27</field>
+      <field name="project_id" ref="project_17"/>
+      <field name="price">2600000000</field>
+      <field name="state">open</field>
+      <field name="land_area">230</field>
+      <field name="construction_area">210</field>
+      <field name="number_of_floors">7</field>
+      <field name="direction">south</field>
+      <field name="selling_price">4600000000</field>
+      <field name="selling_price_before_vat">4400000000</field>
+      <field name="selling_price_include_vat">4600000000</field>
+    </record>
+
+    <record id="unit_28" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ S28 - Tòa H19</field>
+      <field name="building">Tòa H19</field>
+      <field name="code">S28</field>
+      <field name="project_id" ref="project_16"/>
+      <field name="price">2700000000</field>
+      <field name="state">open</field>
+      <field name="land_area">240</field>
+      <field name="construction_area">220</field>
+      <field name="number_of_floors">8</field>
+      <field name="direction">west</field>
+      <field name="selling_price">4800000000</field>
+      <field name="selling_price_before_vat">4600000000</field>
+      <field name="selling_price_include_vat">4800000000</field>
+    </record>
+
+    <record id="unit_29" model="vitech.real.estate.unit">
+      <field name="name">Căn hộ S29 - Tòa H20</field>
+      <field name="building">Tòa H20</field>
+      <field name="code">S29</field>
+      <field name="project_id" ref="project_16"/>
+      <field name="price">2800000000</field>
+      <field name="state">open</field>
+      <field name="land_area">250</field>
+      <field name="construction_area">230</field>
+      <field name="number_of_floors">6</field>
+      <field name="direction">northeast</field>
+      <field name="selling_price">5000000000</field>
+      <field name="selling_price_before_vat">4800000000</field>
+      <field name="selling_price_include_vat">5000000000</field>
+    </record>
+  </data>
+</odoo>

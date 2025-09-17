@@ -1,0 +1,64 @@
+id,code,name,region_id:id
+92,92,Thành phố Cần Thơ,0113
+48,48,Thành phố Đà Nẵng,0112
+01,01,Thành phố Hà Nội,0111
+31,31,Thành phố Hải Phòng,0111
+79,79,Thành phố Hồ Chí Minh,0113
+89,89,Tỉnh An Giang,0113
+77,77,Tỉnh Bà Rịa - Vũng Tàu,0113
+24,24,Tỉnh Bắc Giang,0111
+06,06,Tỉnh Bắc Kạn,0111
+95,95,Tỉnh Bạc Liêu,0113
+27,27,Tỉnh Bắc Ninh,0111
+83,83,Tỉnh Bến Tre,0113
+52,52,Tỉnh Bình Định,0112
+74,74,Tỉnh Bình Dương,0113
+70,70,Tỉnh Bình Phước,0113
+60,60,Tỉnh Bình Thuận,0112
+96,96,Tỉnh Cà Mau,0113
+04,04,Tỉnh Cao Bằng,0111
+66,66,Tỉnh Đắk Lắk,0112
+67,67,Tỉnh Đắk Nông,0112
+11,11,Tỉnh Điện Biên,0111
+75,75,Tỉnh Đồng Nai,0113
+87,87,Tỉnh Đồng Tháp,0112
+64,64,Tỉnh Gia Lai,0112
+02,02,Tỉnh Hà Giang,0111
+35,35,Tỉnh Hà Nam,0111
+42,42,Tỉnh Hà Tĩnh,0112
+30,30,Tỉnh Hải Dương,0111
+93,93,Tỉnh Hậu Giang,0113
+17,17,Tỉnh Hoà Bình,0111
+33,33,Tỉnh Hưng Yên,0111
+56,56,Tỉnh Khánh Hòa,0112
+91,91,Tỉnh Kiên Giang,0113
+62,62,Tỉnh Kon Tum,0112
+12,12,Tỉnh Lai Châu,0111
+68,68,Tỉnh Lâm Đồng,0112
+20,20,Tỉnh Lạng Sơn,0111
+10,10,Tỉnh Lào Cai,0111
+80,80,Tỉnh Long An,0113
+36,36,Tỉnh Nam Định,0111
+40,40,Tỉnh Nghệ An,0112
+37,37,Tỉnh Ninh Bình,0111
+58,58,Tỉnh Ninh Thuận,0112
+25,25,Tỉnh Phú Thọ,0111
+54,54,Tỉnh Phú Yên,0112
+44,44,Tỉnh Quảng Bình,0112
+49,49,Tỉnh Quảng Nam,0112
+51,51,Tỉnh Quảng Ngãi,0112
+22,22,Tỉnh Quảng Ninh,0111
+45,45,Tỉnh Quảng Trị,0112
+94,94,Tỉnh Sóc Trăng,0113
+14,14,Tỉnh Sơn La,0111
+72,72,Tỉnh Tây Ninh,0113
+34,34,Tỉnh Thái Bình,0111
+19,19,Tỉnh Thái Nguyên,0111
+38,38,Tỉnh Thanh Hóa,0112
+46,46,Tỉnh Thừa Thiên Huế,0112
+82,82,Tỉnh Tiền Giang,0113
+84,84,Tỉnh Trà Vinh,0113
+08,08,Tỉnh Tuyên Quang,0111
+86,86,Tỉnh Vĩnh Long,0113
+26,26,Tỉnh Vĩnh Phúc,0111
+15,15,Tỉnh Yên Bái,0111

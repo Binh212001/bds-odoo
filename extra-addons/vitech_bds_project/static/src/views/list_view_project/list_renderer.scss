@@ -1,0 +1,51 @@
+.o_content {
+  position: relative;
+
+  & .o_group_picker {
+    background: #ffffffdd !important;
+    //position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 2;
+
+    & .header-card {
+      border: none;
+      border-left: 10px;
+    }
+
+    & .card {
+      background-image: url(/vitech_bds_project/static/img/div.elementor-element.png);
+      background-size: cover;
+      background-position: bottom;
+      background-repeat: no-repeat;
+      transition: box-shadow 0.2s ease-in-out;
+      cursor: pointer;
+      justify-content: end;
+      padding: 0px;
+      height: 250px;
+      & * {
+        cursor: pointer;
+      }
+
+      &:hover {
+        box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.2);
+        transform: scaleZ(1.1);
+      }
+    }
+  }
+}
+
+.btn-heart {
+  padding: 15px;
+  border-radius: 25px;
+}
+
+.icon-arrow-right {
+  font-size: 35px;
+}
+
+.icon-arrow-right {
+  font-weight: bold;
+}

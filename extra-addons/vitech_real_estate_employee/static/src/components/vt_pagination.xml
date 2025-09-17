@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="vitech_real_estate_employee.VTPagination"
+       t-inherit="web.ControlPanel"
+       t-inherit-mode="primary">
+      <xpath expr="//div[contains(@class,'o_control_panel')]" position="after">
+         <div t-if="pagerProps and pagerProps.total > 0" class="o_cp_pager text-nowrap " role="search">
+           <VTPager t-props="pagerProps"/>
+         </div>
+      </xpath>
+      <xpath expr="//div[contains(@class,'o_control_panel_main')]" position="attributes">
+             <attribute name="class" add="d-none" separator=" "></attribute>
+      </xpath>
+      <xpath expr="//div[contains(@class,'o_control_panel')]" position="attributes">
+             <attribute name="class" add="d-none" separator=" "></attribute>
+      </xpath>
+    </t>
+</templates>

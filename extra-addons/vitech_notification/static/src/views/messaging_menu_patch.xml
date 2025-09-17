@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-inherit="mail.MessagingMenu.content" t-inherit-mode="extension">
+        <xpath expr="//button[@t-if='displayStartConversation']" position="replace">
+            <button t-if="displayStartConversation" t-att-class="ui.isSmall ? 'w-100 p-2 btn btn-secondary m-1 mx-0' : 'btn btn-link p-2'" t-on-click.stop="onClickNewMessage">
+                <t t-if="ui.isSmall">Start a conversation</t>
+                <t t-elif="!store.discuss.isActive">New Message</t>
+            </button>
+        </xpath>
+
+    </t>
+    <t t-inherit="mail.MessagingMenu.content" t-inherit-mode="extension">
+        <xpath expr="//div[@t-if='displayChannelSelector']" position="replace">
+            <div t-if="displayChannelSelector" class="w-100 p-1 px-0 bg-light" t-ref="selector">
+                <t t-if="state.addingChat" t-set="category" t-value="store.discuss.chats"/>
+                <t t-if="state.addingChannel" t-set="category" t-value="store.discuss.channels"/>
+                <ChannelSelector category="category" autofocus="true"/>
+            </div>
+        </xpath>
+    </t>
+
+    <t t-inherit="mail.MessagingMenu.content" t-inherit-mode="extension">
+        <xpath expr="//div[hasclass('o-mail-MessagingMenu-header')]" position="attributes">
+            <attribute name="class" add="mx-2" separator=" "/>
+        </xpath>
+    </t>
+
+    <t t-inherit="mail.MessagingMenu.content" t-inherit-mode="extension">
+        <xpath expr="//div[hasclass('d-flex','flex-column', 'overflow-auto','flex-grow-1', 'list-group-flush')]" position="attributes">
+            <attribute name="class" add="px-2" separator=" "/>
+        </xpath>
+    </t>
+
+    <t t-inherit="mail.MessagingMenu.content" t-inherit-mode="extension">
+        <xpath expr="//div[hasclass('o-mail-MessagingMenu-navbar','d-flex','border-top','bg-view','shadow-lg','w-100','btn-group')]" position="attributes">
+            <attribute name="style" add="position: fixed;bottom: 0;" separator=" "/>
+        </xpath>
+    </t>
+
+
+
+</templates>

@@ -1,0 +1,38 @@
+.res_parnter_kanban_show {
+  height: 78vh;
+  overflow-Y: scroll;
+}
+
+.res_parnter_kanban_show::-webkit-scrollbar {
+  width: 3px;
+}
+
+@media (min-width: 768px) {
+  .border-separator {
+    border-right: 1px solid #bebbbb;
+  }
+}
+
+.o_kanban_renderer .o_kanban_record > div:not(.o_dropdown_kanban), .o_kanban_renderer .o_kanban_quick_create {
+  background-color: white;
+  padding: 0;
+  position: unset;
+  z-index: 0;
+}
+
+.o_kanban_renderer{
+  background: #fff;
+}
+
+@media (max-width: 767.98px) {
+  .o_control_panel.o_mobile_sticky {
+    position: unset;
+    z-index: -1000;
+  }
+}
+
+@media (max-width: 767.98px) {
+    html .o_web_client > .o_action_manager > .o_action:not(.o_action_delegate_scroll) .o_content {
+        overflow-y: scroll;
+    }
+}

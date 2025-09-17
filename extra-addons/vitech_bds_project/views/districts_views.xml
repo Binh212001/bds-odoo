@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <record id="vitech_vietnam_districts_form_view" model="ir.ui.view">
+            <field name="name">vitech.vietnam.districts.form</field>
+            <field name="model">vitech.vietnam.districts</field>
+            <field name="arch" type="xml">
+                <form string="ModelTitle">
+                    <sheet>
+                        <group>
+                            <group>
+                                <field name="code"/>
+                                <field name="name"/>
+                                <field name="province_id"/>
+                            </group>
+                            <group>
+                                <field name="count_unit"/>
+                            </group>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="vitech_vietnam_districts_tree_view" model="ir.ui.view">
+            <field name="name">vitech.vietnam.districts.tree</field>
+            <field name="model">vitech.vietnam.districts</field>
+            <field name="arch" type="xml">
+                <tree string="ModelTitle">
+                    <field name="code"/>
+                    <field name="name"/>
+                    <field name="province_id"/>
+                    <field name="count_unit"/>
+                </tree>
+            </field>
+        </record>
+
+        <record id="vitech_vietnam_districts_kanban_view" model="ir.ui.view">
+            <field name="name">vitech.vietnam.districts.kanban</field>
+            <field name="model">vitech.vietnam.districts</field>
+            <field name="arch" type="xml">
+                <kanban class="o_kanban_mobile">
+                    <field name="code"/>
+                    <field name="name"/>
+                    <field name="province_id"/>
+                    <field name="count_unit"/>
+                    <templates>
+                        <t t-name="kanban-box">
+                            <a type="object"
+                                       name="button_get_view_province"
+                                       class="btn border rounded-3 align-middle justify-content-center border-0" string="Xem">
+                                <div class="oe_kanban_card col-4">
+                                    <div class="justify-content-center">
+                                        <div class="">
+                                            <img src="/vitech_bds_project/static/img/group28540.png"/>
+                                        </div>
+                                        <div class="text-center">
+                                            <field name="name" class="text-center"/>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
+<!--        <record id="vitech.vietnam.districts_search_view" model="ir.ui.view">-->
+<!--            <field name="name">ProjectName.vitech.vietnam.districts.search</field>-->
+<!--            <field name="model">ProjectName.vitech.vietnam.districts</field>-->
+<!--            <field name="arch" type="xml">-->
+<!--                <search string="ModelTitle">-->
+<!--                    <group expand="1" string="Group By">-->
+<!--                        <filter string="Example Field" name="example_field" domain="[]"-->
+<!--                                context="{'group_by':'example_field'}"/>-->
+<!--                    </group>-->
+<!--                </search>-->
+<!--            </field>-->
+<!--        </record>-->
+
+        <record id="vitech_vietnam_districts_act_window" model="ir.actions.act_window">
+            <field name="name">Districts</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">vitech.vietnam.districts</field>
+            <field name="view_mode">kanban,tree,form</field>
+            <field name="domain">[('project_ids','!=',False)]</field>
+            <field name="help" type="html">
+                <p class="oe_view_nocontent_create">
+                    There is no examples click here to add new ModelTitle.
+                </p>
+            </field>
+        </record>
+
+        <menuitem name="Districts" id="vitech_vietnam_districts_menu" parent="vitech_bds_project.address_menu_root" action="vitech_vietnam_districts_act_window"/>
+
+    </data>
+</odoo>

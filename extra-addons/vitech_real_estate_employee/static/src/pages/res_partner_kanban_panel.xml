@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="vitech_real_estate_employee.ResPartnerKanbanPanel" t-inherit="web.ControlPanel" t-inherit-mode="primary">
+       <xpath expr="//div[contains(@class,'o_control_panel_breadcrumbs')]" position="attributes">
+                 <attribute name="class" add="d-none" remove="d-flex" separator=" "></attribute>
+        </xpath>
+      <xpath expr="//div[contains(@class,'o_control_panel_navigation')]" position="attributes">
+                 <attribute name="class" add="d-none" remove="d-flex" separator=" "></attribute>
+      </xpath>
+      <xpath expr="//div[contains(@class,'o_control_panel_main')]" position="attributes">
+                 <attribute name="class" remove="d-flex" separator=" "></attribute>
+      </xpath>
+    </t>
+</templates>

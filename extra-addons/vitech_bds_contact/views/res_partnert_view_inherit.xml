@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <record id="view_partner_form_inherit_state" model="ir.ui.view">
+    <field name="name">res.partner.form.inherit.state</field>
+    <field name="model">res.partner</field>
+    <field name="inherit_id" ref="base.view_partner_form"/>
+    <field name="arch" type="xml">
+      <xpath expr="//form/sheet" position="before">
+        <header>
+          <field name="status" widget="statusbar_contact" options="{'clickable': 0}"
+                 invisible="id"
+                 groups="vitech_real_estate_core.real_estate_group_sale"/>
+          <field name="status" widget="statusbar_contact"
+                 options="{'clickable': True}"
+                 invisible="not id"
+                 groups="vitech_real_estate_core.real_estate_group_sale"/>
+        </header>
+      </xpath>
+    </field>
+  </record>
+
+  <record id="view_partner_search" model="ir.ui.view">
+    <field name="name">res.partner.search</field>
+    <field name="model">res.partner</field>
+    <field name="inherit_id" ref="base.view_res_partner_filter"/>
+    <field name="arch" type="xml">
+      <xpath expr="//search" position="inside">
+        <filter string="New" name="new" domain="[('status', '=', 'new')]"/>
+        <filter string="Not Finalized" name="not_finalized" domain="[('status', '=', 'not_finalized')]"/>
+        <filter string="Finalized" name="finalized" domain="[('status', '=', 'finalized')]"/>
+      </xpath>
+    </field>
+  </record>
+
+  <record id="view_partner_bds_pivot" model="ir.ui.view">
+    <field name="name">res.partner.pivot</field>
+    <field name="model">res.partner</field>
+    <field name="arch" type="xml">
+      <pivot string="Partners">
+        <field name="status" type="row"/>
+        <field name="create_date" type="col"/>
+      </pivot>
+    </field>
+  </record>
+
+  <record id="contacts.action_contacts" model="ir.actions.act_window">
+    <field name="view_mode">tree,form</field>
+  </record>
+
+  <record id="action_partner_pivot" model="ir.actions.act_window">
+    <field name="name">Partners Pivot</field>
+    <field name="res_model">res.partner</field>
+    <field name="view_mode">pivot</field>
+    <field name="view_id" ref="view_partner_search"/>
+  </record>
+</odoo>

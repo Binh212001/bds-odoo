@@ -1,0 +1,879 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* vitech_bds_contact
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-10-31 07:59+0000\n"
+"PO-Revision-Date: 2024-10-31 07:59+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid ""
+"),\n"
+"              are you sure to create a new one?"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid ""
+"), are you sure to create a\n"
+"              new one?"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "<b invisible=\"not is_company\">Address</b>"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "<span class=\"o_stat_text\">Hóa đơn</span>"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "<span>Other address for the company (e.g. subsidiary, ...)</span>"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid ""
+"<span>Preferred address for all deliveries. Selected by default when you deliver an order\n"
+"                              that belongs to this company.\n"
+"                            </span>"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid ""
+"<span>Preferred address for all invoices. Selected by default when you invoice an order that\n"
+"                              belongs to this company.\n"
+"                            </span>"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid ""
+"<span>Use this to organize the contact details of employees of a given company (e.g. CEO,\n"
+"                              CFO, ...).\n"
+"                            </span>"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid ""
+"A partner with the same\n"
+"              <span>\n"
+"                <span class=\"o_vat_label\">Company Registry</span>\n"
+"              </span>\n"
+"              already exists ("
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid ""
+"A partner with the same\n"
+"              <span>\n"
+"                <span class=\"o_vat_label\">Tax ID</span>\n"
+"              </span>\n"
+"              already exists ("
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__message_needaction
+msgid "Action Needed"
+msgstr "Hành động cần thiết"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__activity_ids
+msgid "Activities"
+msgstr "Hoạt động"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Hoạt động ngoại lệ"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__activity_state
+msgid "Activity State"
+msgstr "Trạng thái hoạt động"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Biểu tượng loại hoạt động"
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Address"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Archived"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__message_attachment_count
+msgid "Attachment Count"
+msgstr "Số lượng tệp đính kèm"
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_partner_dashboard_tree
+msgid "Báo cáo Sale"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.actions.client,name:vitech_bds_contact.action_vitech_bds_contact_dashboard
+msgid "Báo cáo thống kê"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__id_card_number
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__id_card_number
+msgid "CMND/CCCD"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_share_customer_wizard_form
+msgid "Cancel"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model,name:vitech_bds_contact.model_share_customer_wizard
+msgid "Chuyển cho giám đốc Sale"
+msgstr ""
+
+#. module: vitech_bds_contact
+#. odoo-javascript
+#: code:addons/vitech_bds_contact/static/src/xml/partner_list_button.xml:0
+#, python-format
+msgid "Chuyển khách cho giám đốc Sale"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.actions.act_window,name:vitech_bds_contact.action_share_customer_wizard
+msgid "Chuyển khách hàng cho giám đốc Sale"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields.selection,name:vitech_bds_contact.selection__res_partner__status__prepare
+msgid "Chuẩn bị mua"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_partner_dashboard_tree
+msgid "Chưa Chốt"
+msgstr ""
+
+#. module: vitech_bds_contact
+#. odoo-javascript
+#: code:addons/vitech_bds_contact/static/src/table_renderer/table_renderer.xml:0
+#, python-format
+msgid "Chưa chốt"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields.selection,name:vitech_bds_contact.selection__res_partner__status__purchased
+msgid "Chốt"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_partner_bds_tree
+msgid "Chủ sở hữu"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "City"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Company Name..."
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Contact / Address"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Contact Name"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Contact image"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Contacts & Addresses"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Country"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Create company"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_share_customer_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_share_customer_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__company_id
+msgid "Công ty"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_partner_dashboard__display_name
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_share_customer_wizard__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__interest_projects_ids
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__interest_projects_ids
+msgid "Dự án quan tâm"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_partner_search
+msgid "Finalized"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_partner_dashboard__finalized_contacts
+msgid "Finalized Contacts"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__message_follower_ids
+msgid "Followers"
+msgstr "Người theo dõi"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Người theo dõi (Đối tác)"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,help:vitech_bds_contact.field_res_partner__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Font biểu tượng, ví dụ: fa-tasks"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_share_customer_wizard__user_id
+msgid "Giám đốc Sale"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__director_id
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__director_id
+msgid "Giám đốc sở hữu"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_partner_bds_tree
+msgid "Giám đốc đồng sở hữu"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__gender
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__gender
+msgid "Giới tính"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__has_message
+msgid "Has Message"
+msgstr "Có tin nhắn"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields.selection,name:vitech_bds_contact.selection__res_partner__priority_contact_bds__3
+msgid "High"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields.selection,name:vitech_bds_contact.selection__res_partner__priority_contact_bds__5
+msgid "Highest"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__invoice_ids
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__invoice_ids
+msgid "Hóa đơn"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__full_name
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__full_name
+msgid "Họ và tên"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__last_name_and_middle_name
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__last_name_and_middle_name
+msgid "Họ và tên lót"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__passport
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__passport
+msgid "Hộ chiếu"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_partner_dashboard__id
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_share_customer_wizard__id
+msgid "ID"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__activity_exception_icon
+msgid "Icon"
+msgstr "Biểu tượng"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,help:vitech_bds_contact.field_res_partner__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Biểu tượng cho thấy một hoạt động ngoại lệ."
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,help:vitech_bds_contact.field_res_partner__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Nếu chọn, bạn cần chú ý tới các tin nhắn mới."
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,help:vitech_bds_contact.field_res_partner__message_has_error
+#: model:ir.model.fields,help:vitech_bds_contact.field_res_partner__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Nếu chọn, một số tin nhắn sẽ có lỗi gửi."
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Internal Notes"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Internal notes..."
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__message_is_follower
+msgid "Is Follower"
+msgstr "Là người theo dõi"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields.selection,name:vitech_bds_contact.selection__res_partner__gender__other
+msgid "Khác"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model,name:vitech_bds_contact.model_res_partner
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_share_customer_wizard__partner_ids
+msgid "Khách hàng"
+msgstr "Liên hệ"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_share_customer_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_share_customer_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields.selection,name:vitech_bds_contact.selection__res_partner__priority_contact_bds__1
+msgid "Low"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__message_has_error
+msgid "Message Delivery error"
+msgstr "Lỗi gửi tin nhắn"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__message_ids
+msgid "Messages"
+msgstr "Tin nhắn"
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Misc"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Mobile:"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Hạn chót hoạt động của tôi"
+
+#. module: vitech_bds_contact
+#. odoo-python
+#: code:addons/vitech_bds_contact/models/res_partner.py:0
+#: code:addons/vitech_bds_contact/models/res_partner.py:0
+#: code:addons/vitech_bds_contact/models/res_partner.py:0
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__code
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__code
+#, python-format
+msgid "Mã khách hàng"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Mã số thuế"
+msgstr ""
+
+#. module: vitech_bds_contact
+#. odoo-javascript
+#: code:addons/vitech_bds_contact/static/src/table_renderer/table_renderer.xml:0
+#: model:ir.model.fields.selection,name:vitech_bds_contact.selection__res_partner__status__new
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_partner_dashboard_tree
+#, python-format
+msgid "Mới"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields.selection,name:vitech_bds_contact.selection__res_partner__gender__male
+msgid "Nam"
+msgstr ""
+
+#. module: vitech_bds_contact
+#. odoo-python
+#: code:addons/vitech_bds_contact/models/res_partner.py:0
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_partner_search
+#, python-format
+msgid "New"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_partner_dashboard__new_contacts
+msgid "New Contacts"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Hạn chót cho hoạt động tiếp theo"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__activity_summary
+msgid "Next Activity Summary"
+msgstr "Tóm tắt hoạt động tiếp theo"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__activity_type_id
+msgid "Next Activity Type"
+msgstr "Loại hoạt động tiếp theo"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__id_card_number_issuance_date
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__id_card_number_issuance_date
+msgid "Ngày cấp CMND/CCCD"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__passport_issuance_date
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__passport_issuance_date
+msgid "Ngày cấp hộ chiếu"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__date_of_birth
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__date_of_birth
+msgid "Ngày sinh"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields.selection,name:vitech_bds_contact.selection__res_partner__status__demand
+msgid "Nhu cầu"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__calc_user_id
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__calc_user_id
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_partner_bds_tree
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Nhân viên bán hàng"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields.selection,name:vitech_bds_contact.selection__res_partner__priority_contact_bds__2
+msgid "Normal"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_partner_search
+msgid "Not Finalized"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_partner_dashboard__not_finalized_contacts
+msgid "Not Finalized Contacts"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Số lượng hành động"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__message_has_error_counter
+msgid "Number of errors"
+msgstr "Số lượng lỗi"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,help:vitech_bds_contact.field_res_partner__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Số tin nhắn cần xử lý"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,help:vitech_bds_contact.field_res_partner__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Số tin nhắn bị gửi lỗi"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__id_card_number_issuance_location_id
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__id_card_number_issuance_location_id
+msgid "Nơi cấp CMND/CCCD"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__passport_issuance_location_id
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__passport_issuance_location_id
+msgid "Nơi cấp hộ chiếu"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields.selection,name:vitech_bds_contact.selection__res_partner__gender__female
+msgid "Nữ"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.actions.act_window,name:vitech_bds_contact.action_partner_dashboard
+#: model:ir.model,name:vitech_bds_contact.model_partner_dashboard
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_partner_product_graph
+msgid "Partner Dashboard"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_partner_bds_pivot
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Partners"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.actions.act_window,name:vitech_bds_contact.action_partner_pivot
+msgid "Partners Pivot"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Phone:"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__ward_id
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__ward_id
+msgid "Phường/Xã"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__priority_contact_bds
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__priority_contact_bds
+msgid "Priority"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Purchase"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__district_id
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__district_id
+msgid "Quận/Huyện"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__nationality_id
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__nationality_id
+msgid "Quốc tịch"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Reference"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__activity_user_id
+msgid "Responsible User"
+msgstr "Người phụ trách"
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Lỗi gửi SMS"
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Sales"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Sales & Purchase"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_share_customer_wizard_form
+msgid "Share"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_share_customer_wizard_form
+msgid "Share Customers"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "State"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__status
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__status
+msgid "Status"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,help:vitech_bds_contact.field_res_partner__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Trạng thái dựa trên hoạt động\n"
+"Quá hạn: Hạn chót hạn đã qua\n"
+"Hôm nay: Hôm nay là ngày phải thực hiện\n"
+"Kế hoạch: Cần thực hiện trong tương lai."
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Street 2..."
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Street..."
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_partner_bds_tree
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form_mail
+msgid "Số di động"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__invoice_count
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__invoice_count
+msgid "Số hóa đơn"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__home_number
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__home_number
+msgid "Số nhà"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_partner_bds_tree
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form_mail
+msgid "Số điện thoại"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "THÔNG TIN CHI TIẾT"
+msgstr ""
+
+#. module: vitech_bds_contact
+#. odoo-javascript
+#: code:addons/vitech_bds_contact/static/src/xml/vitech_bds_contact_dashboard.xml:0
+#: code:addons/vitech_bds_contact/static/src/xml/vitech_bds_contact_dashboard.xml:0
+#, python-format
+msgid "Thống kê Liên hệ"
+msgstr ""
+
+#. module: vitech_bds_contact
+#. odoo-javascript
+#: code:addons/vitech_bds_contact/static/src/xml/vitech_bds_contact_dashboard.xml:0
+#, python-format
+msgid "Top contact"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_partner_dashboard__total_contacts
+msgid "Total Contacts"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,help:vitech_bds_contact.field_res_partner__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Loại hoạt động ngoại lệ trong tập dữ liệu."
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "Tên"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_partner_dashboard_tree
+msgid "Tên Nhân Viên"
+msgstr ""
+
+#. module: vitech_bds_contact
+#. odoo-javascript
+#: code:addons/vitech_bds_contact/static/src/table_renderer/table_renderer.xml:0
+#, python-format
+msgid "Tên nhân viên"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__auto_share_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__auto_share_contact
+msgid "Tư động chia data cho sale"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__province_id
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__province_id
+msgid "Tỉnh/Thành"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_partner_dashboard_tree
+msgid "Tổng Contact"
+msgstr ""
+
+#. module: vitech_bds_contact
+#. odoo-javascript
+#: code:addons/vitech_bds_contact/static/src/table_renderer/table_renderer.xml:0
+#, python-format
+msgid "Tổng contact"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_partner_dashboard__user_id
+msgid "User"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields.selection,name:vitech_bds_contact.selection__res_partner__priority_contact_bds__4
+msgid "Very High"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields.selection,name:vitech_bds_contact.selection__res_partner__priority_contact_bds__0
+msgid "Very Low"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "ZIP"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "e.g. BE0477472701"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "e.g. Brandom Freeman"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "e.g. Lumber Inc"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "e.g. Mr."
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "e.g. Sales Director"
+msgstr ""
+
+#. module: vitech_bds_contact
+#. odoo-javascript
+#: code:addons/vitech_bds_contact/static/src/total_contact/total_contact.xml:0
+#, python-format
+msgid "last 7 days"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_partner_dashboard_tree
+msgid "Đã Chốt"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields.selection,name:vitech_bds_contact.selection__res_partner__status__meet
+msgid "Đã gặp"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model_terms:ir.ui.view,arch_db:vitech_bds_contact.view_res_partner_bds_form
+msgid "ĐỊA CHỈ"
+msgstr ""
+
+#. module: vitech_bds_contact
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_partner__permanent_address
+#: model:ir.model.fields,field_description:vitech_bds_contact.field_res_users__permanent_address
+msgid "Địa chỉ thường trú"
+msgstr ""
+
+#. module: contacts
+#: model:ir.actions.act_window,name:contacts.action_contacts
+#: model:ir.ui.menu,name:contacts.menu_contacts
+#: model:ir.ui.menu,name:contacts.res_partner_menu_contacts
+msgid "Contacts"
+msgstr "Khách hàng"

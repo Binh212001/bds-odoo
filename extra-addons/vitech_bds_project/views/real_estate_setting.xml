@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+  <data>
+    <record id="res_config_settings_view_estate_form" model="ir.ui.view">
+      <field name="name">real.estate.settings</field>
+      <field name="model">res.config.settings</field>
+      <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+      <field name="arch" type="xml">
+        <xpath expr="//form" position="inside">
+          <app data-string="Cài đặt lock căn - hủy lock căn" string="Cài đặt lock căn - hủy lock căn"
+               name="vitech_bds_project" groups="vitech_real_estate_core.real_estate_group_admin">
+            <block title="Cài đặt lock căn">
+                <div class="row mt16 o_settings_container" id="lock_unlock_unit_management">
+                  <div class="col-12 col-lg-6 o_setting_box d-flex">
+                    <div class="col-lg-6 col-3">
+                      <field name="number_unit_locking"/>
+                    </div>
+                    <div class="col-lg-6 col">
+                      <label for="number_unit_locking"/>
+                    </div>
+                  </div>
+                </div>
+            </block>
+          </app>
+        </xpath>
+        <xpath expr="//div[@id='about']" position="attributes">
+          <attribute name="invisible">1</attribute>
+        </xpath>
+         <xpath expr="//div[@id='contacts_settings']" position="attributes">
+             <attribute name="class" add="d-none" separator=" "/>
+        </xpath>
+        <xpath expr="//setting[@id='inter_company']" position="attributes">
+             <attribute name="class" add="d-none" separator=" "/>
+        </xpath>
+      </field>
+    </record>
+
+    <record id="action_real_estate_settings" model="ir.actions.act_window">
+      <field name="name">Cài đặt</field>
+      <field name="type">ir.actions.act_window</field>
+      <field name="res_model">res.config.settings</field>
+      <field name="view_mode">form</field>
+      <field name="target">inline</field>
+      <field name="context">{'module' : 'real_estate_project', 'bin_size': False}</field>
+    </record>
+
+    <menuitem id="menu_real_estate_settings" name="Cài đặt" parent="vitech_bds_project.menu_root"
+              action="action_real_estate_settings" sequence="100"
+              groups="vitech_real_estate_core.real_estate_group_admin"/>
+  </data>
+</odoo>

@@ -1,0 +1,9 @@
+<data>
+<!--  <record id="seq_real_estate_contact" model="ir.sequence">-->
+<!--    <field name="name">Real Estate Contact Sequence</field>-->
+<!--    <field name="code">res.partner.code</field>-->
+<!--    <field name="prefix">KH</field>-->
+<!--    <field name="padding">6</field>-->
+<!--    <field name="company_id" eval="False"/>-->
+<!--  </record>-->
+</data>

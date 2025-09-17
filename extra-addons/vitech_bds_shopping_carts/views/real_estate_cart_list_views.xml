@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <record id="vitech_real_estate_cart_list_form_view" model="ir.ui.view">
+            <field name="name">vitech.real.estate.cart.list.form</field>
+            <field name="model">vitech.real.estate.cart.list</field>
+            <field name="arch" type="xml">
+                <form string="ModelTitle">
+                    <sheet>
+<!--                        <div class="oe_button_box d-flex " name="button_box">-->
+<!--                            <button name="action_open_lock" type="object" class="oe_stat_button" icon="fa-lock"-->
+<!--                                    groups="">-->
+<!--                                <div class="o_stat_info">-->
+<!--&lt;!&ndash;                                    <field name="lock_count" class="o_stat_value"/>&ndash;&gt;-->
+<!--&lt;!&ndash;                                    <span class="o_stat_text">Lock căn</span>&ndash;&gt;-->
+<!--                                </div>-->
+<!--                            </button>-->
+<!--                        </div>-->
+                        <group>
+                            <group>
+                                <field name="cart_id" invisible="1"/>
+                                <field name="unit_id" invisible="0"/>
+                                <field name="unit_name" invisible="0"/>
+                                <field name="unit_code" invisible="0"/>
+                                <field name="is_select" invisible="0" string="chọn"/>
+                                <field name="price" invisible="0" />
+                                <field name="currency_id"/>
+                            </group>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="vitech_real_estate_cart_list_tree_view" model="ir.ui.view">
+            <field name="name">vitech.real.estate.cart.list.tree</field>
+            <field name="model">vitech.real.estate.cart.list</field>
+            <field name="arch" type="xml">
+                <tree string="ModelTitle" editable="top" create="0">
+                    <field name="is_select" invisible="0" string="chọn"/>
+                    <field name="cart_id" invisible="1"/>
+                    <field name="unit_id" invisible="0"/>
+                    <field name="unit_name" invisible="0"/>
+                    <field name="unit_code" invisible="0"/>
+                    <field name="price" invisible="0" sum="Sum"/>
+                    <field name="state" invisible="0" decoration-success="state in ['deposited', 'purchased']" decoration-danger="state == 'locked'" decoration-muted="state == 'cancelled'" decoration-info=" state in ['open','locking_request' ,'deposit_request','request_purchase']" widget="badge" />
+                </tree>
+            </field>
+        </record>
+        <record id="vitech_real_estate_cart_list_kanban" model="ir.ui.view">
+         <field name="name">vitech.real.estate.cart.list.kanban</field>
+          <field name="model">vitech.real.estate.cart.list</field>
+         <field name="arch" type="xml">
+            <kanban create="0">
+                <field name="is_select"/>
+                <field name="cart_id" />
+                <field name="unit_id" />
+                <field name="unit_name" />
+                <field name="unit_code" />
+                <field name="currency_id"/>
+                <field name="currency_symbol"/>
+                <field name="price" />
+                <field name="state"  decoration-success="state in ['deposited', 'purchased']" decoration-danger="state == 'locked'" decoration-muted="state == 'cancelled'" decoration-info=" state in ['open','locking_request' ,'deposit_request','request_purchase']" widget="badge" />
+                 <templates>
+                    <t t-name="kanban-box">
+                        <button type="object" name="get_form_view_action_button" t-attf-class="oe_kanban_global_click oe_kanban_card border rounded-3 p-2 d-flex justify-content-center align-middle w-100">
+                            <div class="col-2 text-center d-flex flex-column align-items-left m-auto">
+                                <img src="/vitech_bds_shopping_carts/static/img/building-regular.svg" alt="Icon" class="kanban-icon-img" width="30" height="30"/>
+<!--                                <field name="is_select" widget="boolean_toggle" nolabel="1"/>-->
+<!--                                <span t-esc="record.is_select.value ? 'Yes' : 'No'" />-->
+                            </div>
+                            <div class="oe_kanban_details col row">
+                                <div class="row text-start">
+                                    <field name="unit_name"/>
+                                    <field name="unit_code" style="font-size: 0.65rem !important;"/>
+                                    <div class="d-flex ">
+                                        <field name="price"/>
+<!--                                        <field name="currency_symbol"/>-->
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-2 text-center m-auto">
+                                <button type="object"
+                                   name="unlink"
+                                   class="btn border rounded-3 align-middle justify-content-center" string="Xóa">
+                                </button>
+                            </div>
+                        </button>
+                    </t>
+                </templates>
+         </kanban>
+         </field>
+        </record>
+
+        <!--        <record id="vitech.real.estate.cart.list_search_view" model="ir.ui.view">-->
+        <!--            <field name="name">ProjectName.vitech.real.estate.cart.list.search</field>-->
+        <!--            <field name="model">ProjectName.vitech.real.estate.cart.list</field>-->
+        <!--            <field name="arch" type="xml">-->
+        <!--                <search string="ModelTitle">-->
+        <!--                    <group expand="1" string="Group By">-->
+        <!--                        <filter string="Example Field" name="example_field" domain="[]"-->
+        <!--                                context="{'group_by':'example_field'}"/>-->
+        <!--                    </group>-->
+        <!--                </search>-->
+        <!--            </field>-->
+        <!--        </record>-->
+
+        <record id="vitech_real_estate_cart_list_act_window" model="ir.actions.act_window">
+            <field name="name">Sản phẩm quan tâm</field>
+            <field name="type">ir.actions.act_window</field>
+            <field name="res_model">vitech.real.estate.cart.list</field>
+            <field name="target">main</field>
+            <field name="view_mode">kanban,tree</field>
+<!--            <field name="context">{'default_res_id': uid}</field>-->
+            <field name="domain">[('cart_id','=',uid)]</field>
+<!--            <field name="help" type="html">-->
+<!--                <p class="oe_view_nocontent_create">-->
+<!--                    Không có dữ liệu nào Nhấn vào đây để tạo mới.-->
+<!--                </p>-->
+<!--            </field>-->
+        </record>
+
+        <menuitem id="shopping_carts_root" web_icon="vitech_bds_shopping_carts,static/description/clipboard.png" name="Sản phẩm quan tâm" sequence="8"/>
+        <menuitem name="Sản phẩm quan tâm" id="vitech_real_estate_cart_list_menu" parent="shopping_carts_root"
+                  action="vitech_real_estate_cart_list_act_window"/>
+    </data>
+</odoo>

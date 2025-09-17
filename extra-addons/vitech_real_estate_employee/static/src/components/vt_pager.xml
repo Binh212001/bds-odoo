@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="vitech_real_estate_employee.VTPager">
+       <nav aria-label="Page navigation example" class="vt_pagination d-flex justify-content-center flex-column w-full m-auto">
+        <ul class="pagination bg-white border-top m-0 justify-content-center p-2  p-md-3">
+          <t t-set="lengthPage"
+             t-value="Math.floor(props.total/props.limit)==0? 1 : Math.floor(props.total/props.limit)+1 "></t>
+          <t t-set="pageArr"
+             t-value="Array.from({ length:lengthPage }, (_, i) => i +1 )">
+          </t>
+          <li class="page-item">
+                         <span type="button"
+                               class="border page-link  bg-primary text-white o_pager_previous  rounded-start"
+                               aria-label="Previous" data-tooltip="Previous" tabindex="-1"
+                               t-att-data-hotkey="props.withAccessKey ? 'p' : false"
+                               t-att-disabled="state.isDisabled or isSinglePage"
+                               t-on-click.stop="() => this.vt_navigate(-1)">
+                           Previous
+                         </span>
+
+          </li>
+          <t t-foreach="pageArr" t-as="page" t-key="page">
+           <li class="page-item" t-on-click="()=>this.onUpdatePagination(page,props.limit)">
+             <span t-attf-class="{{
+            page ==state.currentPage ?
+            'bg-primary text-white page-link':'page-link'
+            }}" t-out="page"></span>
+           </li>
+          </t>
+          <li class="page-item">
+                            <span type="button"
+                                  class="border page-link  bg-primary text-white o_pager_next rounded-end"
+                                  aria-label="Next" data-tooltip="Next" tabindex="-1"
+                                  t-att-data-hotkey="props.withAccessKey ? 'n' : false"
+                                  t-att-disabled="state.isDisabled or isSinglePage"
+                                  t-on-click.stop="() => this.vt_navigate(1)">
+                              Next
+                            </span>
+          </li>
+        </ul>
+      </nav>
+    </t>
+</templates>

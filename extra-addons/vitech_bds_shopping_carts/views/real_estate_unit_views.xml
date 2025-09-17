@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_real_estate_unit_form_inherit" model="ir.ui.view">
+            <field name="name">view_real_estate_unit_form_inherit</field>
+            <field name="model">vitech.real.estate.unit</field>
+            <field name="inherit_id" ref="vitech_bds_project.view_real_estate_unit_form"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='can_lock']" position="after">
+                    <field name="is_in_cart" invisible="1"/>
+                </xpath>
+            </field>
+        </record>
+
+        <record id="view_real_estate_unit_tree_inherit" model="ir.ui.view">
+            <field name="name">view_real_estate_unit_tree_inherit</field>
+            <field name="model">vitech.real.estate.unit</field>
+            <field name="inherit_id" ref="vitech_bds_project.vitech_real_estate_unit_list_tree"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='company_id']" position="after">
+                    <field name="is_in_cart" invisible="1"/>
+                    <field name="state" invisible="1"/>
+                    <button name="add_unit_to_carts" type="object"
+                            class="oe_highlight btn-cart position-absolute fa fa-cart-plus"
+                            invisible="state == 'purchased' or is_in_cart"
+                            groups="vitech_real_estate_core.real_estate_group_sale"/>
+                </xpath>
+            </field>
+        </record>
+
+        <record id="view_real_estate_unit_mobile_tree_inherit" model="ir.ui.view">
+            <field name="name">view_real_estate_unit_mobile_tree_inherit</field>
+            <field name="model">vitech.real.estate.unit</field>
+            <field name="inherit_id" ref="vitech_bds_project.vitech_real_estate_unit_mobile_tree"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='company_id']" position="after">
+                    <field name="is_in_cart" invisible="1"/>
+                    <field name="state" invisible="1"/>
+                    <button name="add_unit_to_carts" type="object"
+                            class="oe_highlight btn-cart position-absolute fa fa-list-alt"
+                            invisible="state == 'purchased' or is_in_cart"
+                            groups="vitech_real_estate_core.real_estate_group_sale"/>
+                </xpath>
+            </field>
+        </record>
+
+    </data>
+</odoo>

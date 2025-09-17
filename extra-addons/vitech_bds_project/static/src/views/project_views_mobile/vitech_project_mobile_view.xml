@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="vitech.VitechRealEstateProjectMobile" t-inherit="web.ListRenderer" t-inherit-mode="primary">
+      <xpath expr="//div[@t-ref='root']" position="attributes">
+          <attribute name="t-attf-style" add="display: {{ !state.is_group_picker_show or !state.isSmall? 'block': 'none'}}"
+                     separator=" "/>
+      </xpath>
+      <xpath expr="//div[@t-ref='root']" position="before">
+        <div t-if="state.is_group_picker_show and state.isSmall" class="o-content px-2 overflow-auto h-100 w-100">
+            <div class="header-search" style="height: 70px; background-color: white;">
+                <div class="back-page d-flex justify-content-between align-items-center">
+                    <button t-on-click="()=>this.call_back_data()" class="border-0 bg-white" style="height:40px;width:40px"><i class="fa fa-angle-left" style="font-size: 40px;"></i></button>
+                    <div class="d-flex justify-content-right mx-2">
+                        <h1 class="mx-2 fw-bold m-auto"><t t-out="state.title"/></h1>
+                        <button t-on-click="()=>this.create_new_unit()" class="btn btn-primary o_list_button_add rounded-circle border-0 fa fa-plus fa-lg" style="height:40px; width:40px;"></button>
+                    </div>
+                </div>
+            </div>
+            <div class="body p-2 w-100 border-none">
+                <div t-if="state.data_raw.data_return" class="d-flex flex-wrap m-2 mt-2 justify-content-start">
+                    <t class="border-0" style="background-color: #F5F4F8; min-" t-foreach="state.data_raw.data_return" t-as="data"
+                        t-key="data.id">
+                        <button t-on-click="()=>this.get_inside_record(data.id)" class=" border-0 bg-white d-flex justify-content-center col-4 m-0">
+                            <div class="unit-card col-4" style="width:80px">
+                                <div class="row" style="height:80px;">
+                                    <img t-att-src="get_img_src(state.level)" alt=""/>
+                                </div>
+                                <div class="row text-center">
+                                    <label class="form-check-label text-black-50" t-att-for="data.id">
+                                        <span t-esc="data.name"/>
+                                    </label>
+                                </div>
+                            </div>
+                        </button>
+                    </t>
+                </div>
+                <hr/>
+                <div t-if="state.data_raw.data_missing" class="d-flex flex-wrap m-2 mt-2 justify-content-start">
+                    <t class="border-0" style="background-color: #F5F4F8; min-" t-foreach="state.data_raw.data_missing" t-as="data"
+                        t-key="data.id">
+                        <button t-on-click="()=>this.onclick_data_missing(data.id)" class="border-0 bg-white d-flex justify-content-center col-4 m-0">
+                            <div class="col-4 " style="width:80px">
+                                <div class="row" style="height:80px;">
+                                    <img t-attf-src="/vitech_bds_project/static/img/group28540.png" alt=""/>
+                                </div>
+                                <div class="row text-center m-auto w-100">
+                                    <p class="p-0 m-0">Dự án</p>
+                                    <label class="form-check-label text-black-50 w-100 p-0" t-att-for="data.id" style="text-align: center;">
+                                        <span t-esc="data.name" class="text-ellipsis"></span>
+                                    </label>
+                                </div>
+                            </div>
+                        </button>
+                    </t>
+                </div>
+            </div>
+        </div>
+      </xpath>
+    </t>
+</templates>
